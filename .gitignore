@@ -1,0 +1,10 @@
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+# large regenerable artifacts (codes are re-encoded from the cached intralinks; audits are stored in results/)
+artifacts/**/codes*.npz
+artifacts/**/*_init.npz
+artifacts/intralinks/random32*/*.npz
+artifacts/intralinks/cluster32*/*.npz
+artifacts/e04_predictions.npz

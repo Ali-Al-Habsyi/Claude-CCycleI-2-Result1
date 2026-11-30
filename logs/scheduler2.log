@@ -1,0 +1,23 @@
+[13:45:41] started e16_lens.py
+[13:48:26] started e05_nodecount.py
+[13:51:26] finished e16_lens.py exit=0
+[13:51:26] started e10_cluster.py
+[14:01:57] finished e10_cluster.py exit=0
+[14:01:57] started e08_cosmos_general.py
+[14:04:42] started e09_crossdl.py
+[14:17:13] started e15_ooe.py
+[14:26:28] started e17_obscnn.py
+[14:26:58] finished e17_obscnn.py exit=0
+[14:26:58] started e07_cosmos.py
+[14:33:14] finished e09_crossdl.py exit=0
+[14:33:14] started e13_walker.py
+[14:37:14] finished e15_ooe.py exit=0
+[14:37:14] started e14_hypersimplex.py
+[14:38:14] finished e14_hypersimplex.py exit=0
+[14:38:14] started e19_symmetry.py
+[14:38:29] finished e13_walker.py exit=0
+[14:38:29] finished e19_symmetry.py exit=0
+[14:40:29] finished e07_cosmos.py exit=0
+[14:49:29] finished e05_nodecount.py exit=0
+[15:06:30] finished e08_cosmos_general.py exit=0
+[15:06:45] all jobs finished

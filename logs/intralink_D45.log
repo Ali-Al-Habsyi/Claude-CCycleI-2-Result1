@@ -1,0 +1,52 @@
+[13:04:07] training intralink star5/D4
+[D4] step    250 train 0.02149 val 0.00654 lr 1.50e-03
+[D4] step    500 train 0.00283 val 0.00285 lr 1.49e-03
+[D4] step    750 train 0.00179 val 0.00187 lr 1.47e-03
+[D4] step   1000 train 0.00129 val 0.00162 lr 1.43e-03
+[D4] step   1250 train 0.00119 val 0.00180 lr 1.38e-03
+[D4] step   1500 train 0.00109 val 0.00139 lr 1.33e-03
+[D4] step   1750 train 0.00100 val 0.00118 lr 1.26e-03
+[D4] step   2000 train 0.00090 val 0.00117 lr 1.18e-03
+[D4] step   2250 train 0.00088 val 0.00113 lr 1.09e-03
+[D4] step   2500 train 0.00083 val 0.00102 lr 1.00e-03
+[D4] step   2750 train 0.00076 val 0.00096 lr 9.04e-04
+[D4] step   3000 train 0.00073 val 0.00097 lr 8.05e-04
+[D4] step   3250 train 0.00068 val 0.00083 lr 7.06e-04
+[D4] step   3500 train 0.00066 val 0.00081 lr 6.07e-04
+[D4] step   3750 train 0.00064 val 0.00081 lr 5.12e-04
+[D4] step   4000 train 0.00061 val 0.00077 lr 4.21e-04
+[D4] step   4250 train 0.00059 val 0.00074 lr 3.37e-04
+[D4] step   4500 train 0.00058 val 0.00072 lr 2.60e-04
+[D4] step   4750 train 0.00056 val 0.00070 lr 1.92e-04
+[D4] step   5000 train 0.00055 val 0.00069 lr 1.35e-04
+[D4] step   5250 train 0.00054 val 0.00068 lr 9.00e-05
+[D4] step   5500 train 0.00054 val 0.00067 lr 5.69e-05
+[D4] step   5750 train 0.00053 val 0.00067 lr 3.68e-05
+[D4] step   6000 train 0.00053 val 0.00067 lr 3.00e-05
+[13:05:48] done D4: 799760 parameters
+[13:05:48] training intralink star5/D5
+[D5] step    250 train 0.02505 val 0.00591 lr 1.50e-03
+[D5] step    500 train 0.00315 val 0.00263 lr 1.49e-03
+[D5] step    750 train 0.00199 val 0.00191 lr 1.47e-03
+[D5] step   1000 train 0.00205 val 0.00169 lr 1.43e-03
+[D5] step   1250 train 0.00146 val 0.00153 lr 1.38e-03
+[D5] step   1500 train 0.00135 val 0.00127 lr 1.33e-03
+[D5] step   1750 train 0.00153 val 0.00176 lr 1.26e-03
+[D5] step   2000 train 0.00108 val 0.00105 lr 1.18e-03
+[D5] step   2250 train 0.00098 val 0.00095 lr 1.09e-03
+[D5] step   2500 train 0.00094 val 0.00097 lr 1.00e-03
+[D5] step   2750 train 0.00108 val 0.00105 lr 9.04e-04
+[D5] step   3000 train 0.00081 val 0.00087 lr 8.05e-04
+[D5] step   3250 train 0.00090 val 0.00100 lr 7.06e-04
+[D5] step   3500 train 0.00075 val 0.00082 lr 6.07e-04
+[D5] step   3750 train 0.00072 val 0.00077 lr 5.12e-04
+[D5] step   4000 train 0.00072 val 0.00072 lr 4.21e-04
+[D5] step   4250 train 0.00068 val 0.00070 lr 3.37e-04
+[D5] step   4500 train 0.00065 val 0.00066 lr 2.60e-04
+[D5] step   4750 train 0.00064 val 0.00066 lr 1.92e-04
+[D5] step   5000 train 0.00062 val 0.00064 lr 1.35e-04
+[D5] step   5250 train 0.00061 val 0.00064 lr 9.00e-05
+[D5] step   5500 train 0.00060 val 0.00062 lr 5.69e-05
+[D5] step   5750 train 0.00060 val 0.00061 lr 3.68e-05
+[D5] step   6000 train 0.00059 val 0.00061 lr 3.00e-05
+[13:08:00] done D5: 799760 parameters

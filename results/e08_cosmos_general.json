@@ -1,0 +1,340 @@
+{
+ "rows": [
+  {
+   "N": 3,
+   "order": 0,
+   "connectivity": "complete",
+   "nodes": 3,
+   "latent_nodes": 0,
+   "matrices": 6,
+   "params": 1584,
+   "loo_mean_code_nmse": 0.6411656377154928,
+   "loo_per_target": {
+    "D2+D3": {
+     "D1": 0.721367441555459
+    },
+    "D1+D3": {
+     "D2": 0.5563204529704547
+    },
+    "D1+D2": {
+     "D3": 0.6458090186205651
+    }
+   },
+   "solver_iterations": 2.0,
+   "converged_fraction": 1.0,
+   "fallbacks": 0,
+   "seconds": 5.81181526184082,
+   "sensitivity_equations": 18,
+   "val_curve": [
+    0.6730569890202162,
+    0.6470286290945787,
+    0.6391460090145636,
+    0.6368675490793999
+   ],
+   "final_spectral_radius": 0.838759282810544
+  },
+  {
+   "N": 3,
+   "order": 1,
+   "connectivity": "complete",
+   "nodes": 6,
+   "latent_nodes": 3,
+   "matrices": 30,
+   "params": 7776,
+   "loo_mean_code_nmse": 0.6229977362443546,
+   "loo_per_target": {
+    "D2+D3": {
+     "D1": 0.7089617838970749
+    },
+    "D1+D3": {
+     "D2": 0.5356958304664936
+    },
+    "D1+D2": {
+     "D3": 0.6243355943694952
+    }
+   },
+   "solver_iterations": 202.33333333333334,
+   "converged_fraction": 0.6666666666666666,
+   "fallbacks": 57,
+   "seconds": 51.079689502716064,
+   "sensitivity_equations": 180,
+   "val_curve": [
+    0.6388383507351612,
+    0.6253518284983847,
+    0.6224178456151385,
+    0.6192570200242749
+   ],
+   "final_spectral_radius": 0.7916973683927184
+  },
+  {
+   "N": 3,
+   "order": 2,
+   "connectivity": "hierarchical",
+   "nodes": 9,
+   "latent_nodes": 6,
+   "matrices": 42,
+   "params": 10896,
+   "loo_mean_code_nmse": 0.6238865240496934,
+   "loo_per_target": {
+    "D2+D3": {
+     "D1": 0.7113576944111831
+    },
+    "D1+D3": {
+     "D2": 0.5356774725459444
+    },
+    "D1+D2": {
+     "D3": 0.6246244051919525
+    }
+   },
+   "solver_iterations": 215.66666666666666,
+   "converged_fraction": 0.6666666666666666,
+   "fallbacks": 79,
+   "seconds": 98.84128212928772,
+   "sensitivity_equations": 378,
+   "val_curve": [
+    0.6437626482014259,
+    0.6269316794380922,
+    0.6211143119561893,
+    0.6187935196159963
+   ],
+   "final_spectral_radius": 0.7977060291621609
+  },
+  {
+   "N": 4,
+   "order": 0,
+   "connectivity": "complete",
+   "nodes": 4,
+   "latent_nodes": 0,
+   "matrices": 12,
+   "params": 3136,
+   "loo_mean_code_nmse": 0.356628279171116,
+   "loo_per_target": {
+    "D2+D3+D4": {
+     "D1": 0.5589316708786818
+    },
+    "D1+D3+D4": {
+     "D2": 0.21217644327964952
+    },
+    "D1+D2+D4": {
+     "D3": 0.48450880419702086
+    },
+    "D1+D2+D3": {
+     "D4": 0.1708961983291117
+    }
+   },
+   "solver_iterations": 2.0,
+   "converged_fraction": 1.0,
+   "fallbacks": 10,
+   "seconds": 12.886177778244019,
+   "sensitivity_equations": 48,
+   "val_curve": [
+    0.41942616097586405,
+    0.3786911748840709,
+    0.36052981704340653,
+    0.3555125436367454
+   ],
+   "final_spectral_radius": 0.9574821056477594
+  },
+  {
+   "N": 4,
+   "order": 1,
+   "connectivity": "complete",
+   "nodes": 10,
+   "latent_nodes": 6,
+   "matrices": 90,
+   "params": 23200,
+   "loo_mean_code_nmse": 0.31582373167853467,
+   "loo_per_target": {
+    "D2+D3+D4": {
+     "D1": 0.5158254695461686
+    },
+    "D1+D3+D4": {
+     "D2": 0.1649457339417088
+    },
+    "D1+D2+D4": {
+     "D3": 0.4579155269606665
+    },
+    "D1+D2+D3": {
+     "D4": 0.12460819626559469
+    }
+   },
+   "solver_iterations": 154.25,
+   "converged_fraction": 1.0,
+   "fallbacks": 114,
+   "seconds": 307.78744101524353,
+   "sensitivity_equations": 900,
+   "val_curve": [
+    0.3542508278310088,
+    0.3347701072670324,
+    0.3228850912628607,
+    0.31554789930093075
+   ],
+   "final_spectral_radius": 0.9586414664620965
+  },
+  {
+   "N": 4,
+   "order": 2,
+   "connectivity": "hierarchical",
+   "nodes": 22,
+   "latent_nodes": 18,
+   "matrices": 180,
+   "params": 46432,
+   "loo_mean_code_nmse": 0.3203059206604498,
+   "loo_per_target": {
+    "D2+D3+D4": {
+     "D1": 0.5236875266203119
+    },
+    "D1+D3+D4": {
+     "D2": 0.16620344365099668
+    },
+    "D1+D2+D4": {
+     "D3": 0.45916626922023457
+    },
+    "D1+D2+D3": {
+     "D4": 0.1321664431502561
+    }
+   },
+   "solver_iterations": 400.0,
+   "converged_fraction": 0.0,
+   "fallbacks": 167,
+   "seconds": 863.6450479030609,
+   "sensitivity_equations": 3960,
+   "val_curve": [
+    0.35942681600893045,
+    0.337621306604364,
+    0.3246184599465321,
+    0.3209656390809911
+   ],
+   "final_spectral_radius": 0.8099927347257916
+  },
+  {
+   "N": 5,
+   "order": 0,
+   "connectivity": "complete",
+   "nodes": 5,
+   "latent_nodes": 0,
+   "matrices": 20,
+   "params": 5200,
+   "loo_mean_code_nmse": 0.3540189446444645,
+   "loo_per_target": {
+    "D2+D3+D4+D5": {
+     "D1": 0.5447910977296511
+    },
+    "D1+D3+D4+D5": {
+     "D2": 0.20790764341877002
+    },
+    "D1+D2+D4+D5": {
+     "D3": 0.5001814266416461
+    },
+    "D1+D2+D3+D5": {
+     "D4": 0.15210163138153499
+    },
+    "D1+D2+D3+D4": {
+     "D5": 0.3651129240507202
+    }
+   },
+   "solver_iterations": 2.0,
+   "converged_fraction": 1.0,
+   "fallbacks": 26,
+   "seconds": 26.523536205291748,
+   "sensitivity_equations": 100,
+   "val_curve": [
+    0.43110978944820466,
+    0.37220934416977364,
+    0.360179677419939,
+    0.3539221435749992
+   ],
+   "final_spectral_radius": 0.926511048480032
+  },
+  {
+   "N": 5,
+   "order": 1,
+   "connectivity": "complete",
+   "nodes": 15,
+   "latent_nodes": 10,
+   "matrices": 210,
+   "params": 54000,
+   "loo_mean_code_nmse": 0.31435706784068673,
+   "loo_per_target": {
+    "D2+D3+D4+D5": {
+     "D1": 0.5074707202322375
+    },
+    "D1+D3+D4+D5": {
+     "D2": 0.16331829217615107
+    },
+    "D1+D2+D4+D5": {
+     "D3": 0.46005388835745614
+    },
+    "D1+D2+D3+D5": {
+     "D4": 0.1253314509588367
+    },
+    "D1+D2+D3+D4": {
+     "D5": 0.315610987478752
+    }
+   },
+   "solver_iterations": 106.6,
+   "converged_fraction": 1.0,
+   "fallbacks": 410,
+   "seconds": 671.5179107189178,
+   "sensitivity_equations": 3150,
+   "val_curve": [
+    0.35465451410950855,
+    0.3303700669182885,
+    0.3205315023217169,
+    0.3151977240205887
+   ],
+   "final_spectral_radius": 1.0284402562271733
+  },
+  {
+   "N": 5,
+   "order": 2,
+   "connectivity": "hierarchical",
+   "nodes": 45,
+   "latent_nodes": 40,
+   "matrices": 540,
+   "params": 138960,
+   "loo_mean_code_nmse": 0.3455711308863889,
+   "loo_per_target": {
+    "D2+D3+D4+D5": {
+     "D1": 0.5329369554967442
+    },
+    "D1+D3+D4+D5": {
+     "D2": 0.20861256408417458
+    },
+    "D1+D2+D4+D5": {
+     "D3": 0.4756207821213049
+    },
+    "D1+D2+D3+D5": {
+     "D4": 0.16386121843751975
+    },
+    "D1+D2+D3+D4": {
+     "D5": 0.34682413429220116
+    }
+   },
+   "solver_iterations": 115.0,
+   "converged_fraction": 1.0,
+   "fallbacks": 772,
+   "seconds": 1818.4818246364594,
+   "sensitivity_equations": 24300,
+   "val_curve": [
+    0.4120922585812732,
+    0.36382802157579397,
+    0.34843371078276775,
+    0.34591094162376446
+   ],
+   "final_spectral_radius": 1.1623355719269792
+  }
+ ],
+ "audit_summary": {
+  "tensors": 1249,
+  "parameters": 291184,
+  "unchanged_tensors": 0,
+  "unchanged_names": [],
+  "fraction_entries_moved": 1.0,
+  "relative_change_min": 0.005023709524889399,
+  "relative_change_median": 0.6310549897774472,
+  "relative_change_max": 2.5174427997383497
+ },
+ "experiment": "e08_cosmos_general",
+ "timestamp": "2026-11-30 15:06:19"
+}

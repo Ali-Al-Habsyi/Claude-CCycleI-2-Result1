@@ -1,0 +1,1653 @@
+{
+ "rows": [
+  {
+   "target": "D1",
+   "K": 11,
+   "avenues": [
+    "D1<-D2+D3",
+    "D1<-D2+D4",
+    "D1<-D2+D5",
+    "D1<-D3+D4",
+    "D1<-D3+D5",
+    "D1<-D4+D5",
+    "D1<-D2+D3+D4",
+    "D1<-D2+D3+D5",
+    "D1<-D2+D4+D5",
+    "D1<-D3+D4+D5",
+    "D1<-D2+D3+D4+D5"
+   ],
+   "best_single": {
+    "key": "D1<-D2+D3+D4+D5",
+    "val": 0.03535091131925583,
+    "test": 0.03528439253568649
+   },
+   "uniform": {
+    "val": 0.14875276386737823,
+    "test": 0.150051087141037
+   },
+   "oracle_stacking": {
+    "val": 0.03160942212107785,
+    "test": 0.03121524100424019,
+    "weights": [
+     0.0,
+     0.0,
+     0.1531070638083399,
+     0.0,
+     0.0,
+     0.0,
+     0.25605270833449,
+     0.07216206228458641,
+     0.22049546525373762,
+     0.0,
+     0.2981827003188462
+    ]
+   },
+   "hypersimplectic_drl": {
+    "val": 0.03326612479563075,
+    "test": 0.032942712376430046,
+    "weights": [
+     0.0008161240208331,
+     0.0008161240208331,
+     0.0008161240208331,
+     0.0008161240208331,
+     0.0008161240208331,
+     0.0008161240208331,
+     0.3228926816011692,
+     0.0008161240208331,
+     0.0008161240208331,
+     0.0008161240208331,
+     0.6697622022113329
+    ],
+    "curve": [
+     0.042116948630301715,
+     0.03367413719446636,
+     0.03334698623053458,
+     0.034757817497889365,
+     0.03400787862273129,
+     0.03818283264596585,
+     0.12645395811382623,
+     0.03533593795417514,
+     0.03533593795417514,
+     0.03361647099757083,
+     0.03326612479563075,
+     0.04266847093237283,
+     0.12645395811382623,
+     0.0951897694177468,
+     0.05308403417594259,
+     0.07904488618157725,
+     0.07904488618157725,
+     0.04708644988084502,
+     0.058368336851897525,
+     0.04032912681719794,
+     0.0366953745167408,
+     0.038378553418948524,
+     0.04985809942622227,
+     0.03634578618009905,
+     0.03774597898861917,
+     0.03733271651617827,
+     0.039098102749921836,
+     0.11761669038963662,
+     0.05672867554212215,
+     0.058368336851897525
+    ],
+    "curve_iterations": [
+     5,
+     10,
+     15,
+     20,
+     25,
+     30,
+     35,
+     40,
+     45,
+     50,
+     55,
+     60,
+     65,
+     70,
+     75,
+     80,
+     85,
+     90,
+     95,
+     100,
+     105,
+     110,
+     115,
+     120,
+     125,
+     130,
+     135,
+     140,
+     145,
+     150
+    ],
+    "actions": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     6,
+     10,
+     10,
+     6,
+     10,
+     10,
+     10,
+     6,
+     10,
+     10,
+     6,
+     10,
+     10,
+     6,
+     10,
+     10,
+     6,
+     10,
+     10,
+     6,
+     10,
+     10,
+     6,
+     10,
+     6
+    ],
+    "best_iteration": 55,
+    "last_iteration_val": 0.058368336851897525
+   },
+   "data_space_test": {
+    "best_single": 0.036705069252314385,
+    "hypersimplectic_drl": 0.03455804005225674,
+    "oracle_stacking": 0.03307198686471825
+   }
+  },
+  {
+   "target": "D2",
+   "K": 11,
+   "avenues": [
+    "D2<-D1+D3",
+    "D2<-D1+D4",
+    "D2<-D1+D5",
+    "D2<-D3+D4",
+    "D2<-D3+D5",
+    "D2<-D4+D5",
+    "D2<-D1+D3+D4",
+    "D2<-D1+D3+D5",
+    "D2<-D1+D4+D5",
+    "D2<-D3+D4+D5",
+    "D2<-D1+D3+D4+D5"
+   ],
+   "best_single": {
+    "key": "D2<-D1+D3+D4",
+    "val": 0.018331412225961685,
+    "test": 0.018313895910978317
+   },
+   "uniform": {
+    "val": 0.1119028627872467,
+    "test": 0.11034644395112991
+   },
+   "oracle_stacking": {
+    "val": 0.017799564514048606,
+    "test": 0.017684655640629453,
+    "weights": [
+     1.2983306217028765e-05,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.3714864359917865,
+     0.2850780510827618,
+     0.0,
+     0.0,
+     0.3434225296192346
+    ]
+   },
+   "hypersimplectic_drl": {
+    "val": 0.018413336972404146,
+    "test": 0.01822688761160517,
+    "weights": [
+     0.0009610686739669118,
+     0.0009610686739669118,
+     0.0009610686739669118,
+     0.0009610686739669118,
+     0.0009610686739669118,
+     0.0,
+     0.0009610686739669118,
+     0.0009610686739669118,
+     0.0009610686739669118,
+     0.0009610686739669118,
+     0.9913503819342978
+    ],
+    "curve": [
+     0.018413336972404146,
+     0.018795642129674838,
+     0.018940844932351528,
+     0.01941948998062936,
+     0.018940844932351528,
+     0.018940844932351528,
+     0.05818972282158196,
+     0.01841621566840075,
+     0.018931185003144013,
+     0.018940844932351528,
+     0.018940844932351528,
+     0.018940844932351528,
+     0.026467296413165455,
+     0.04405008182875445,
+     0.06728914422096978,
+     0.05379052254384543,
+     0.037023079841737895,
+     0.037023079841737895,
+     0.05379052254384543,
+     0.037023079841737895,
+     0.06728914422096978,
+     0.04405008182875445,
+     0.04405008182875445,
+     0.04405008182875445,
+     0.03662833356457792,
+     0.05352518185093989,
+     0.04405008182875445,
+     0.05348944469092928,
+     0.037023079841737895,
+     0.025667122959357264
+    ],
+    "curve_iterations": [
+     5,
+     10,
+     15,
+     20,
+     25,
+     30,
+     35,
+     40,
+     45,
+     50,
+     55,
+     60,
+     65,
+     70,
+     75,
+     80,
+     85,
+     90,
+     95,
+     100,
+     105,
+     110,
+     115,
+     120,
+     125,
+     130,
+     135,
+     140,
+     145,
+     150
+    ],
+    "actions": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     16,
+     16
+    ],
+    "best_iteration": 5,
+    "last_iteration_val": 0.025667122959357264
+   },
+   "data_space_test": {
+    "best_single": 0.00841842576219457,
+    "hypersimplectic_drl": 0.008425241286432617,
+    "oracle_stacking": 0.008148266956033667
+   }
+  },
+  {
+   "target": "D3",
+   "K": 11,
+   "avenues": [
+    "D3<-D1+D2",
+    "D3<-D1+D4",
+    "D3<-D1+D5",
+    "D3<-D2+D4",
+    "D3<-D2+D5",
+    "D3<-D4+D5",
+    "D3<-D1+D2+D4",
+    "D3<-D1+D2+D5",
+    "D3<-D1+D4+D5",
+    "D3<-D2+D4+D5",
+    "D3<-D1+D2+D4+D5"
+   ],
+   "best_single": {
+    "key": "D3<-D1+D2+D4+D5",
+    "val": 0.020042389631271362,
+    "test": 0.02023216523230076
+   },
+   "uniform": {
+    "val": 0.167321115732193,
+    "test": 0.16828550398349762
+   },
+   "oracle_stacking": {
+    "val": 0.019098872982825893,
+    "test": 0.01916779618904676,
+    "weights": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0007281708636375836,
+     0.0013091465330441858,
+     0.33163488414664616,
+     0.0,
+     0.0,
+     0.3317762817108778,
+     0.3345515167457941
+    ]
+   },
+   "hypersimplectic_drl": {
+    "val": 0.019368443915646353,
+    "test": 0.01938433941225501,
+    "weights": [
+     0.0008161240208331,
+     0.0008161240208331,
+     0.0008161240208331,
+     0.0008161240208331,
+     0.0008161240208331,
+     0.0008161240208331,
+     0.606078122122005,
+     0.0008161240208331,
+     0.0008161240208331,
+     0.38657676169049693,
+     0.0008161240208331
+    ],
+    "curve": [
+     0.020862661654185426,
+     0.020031813408207557,
+     0.020031813408207557,
+     0.020862661654185426,
+     0.020862661654185426,
+     0.020862661654185426,
+     0.020862661654185426,
+     0.020862661654185426,
+     0.020862661654185426,
+     0.020862661654185426,
+     0.020862661654185426,
+     0.020862661654185426,
+     0.02084785717495199,
+     0.019489173871723987,
+     0.019583950100511806,
+     0.019368443915646353,
+     0.01971849245953256,
+     0.020457919594847863,
+     0.020457919594847863,
+     0.020457919594847863,
+     0.020457919594847863,
+     0.020457919594847863,
+     0.020457919594847863,
+     0.020457919594847863,
+     0.020457919594847863,
+     0.020230398162876723,
+     0.01953029335339653,
+     0.019823497900950938,
+     0.019819897753858978,
+     0.01997180218965127
+    ],
+    "curve_iterations": [
+     5,
+     10,
+     15,
+     20,
+     25,
+     30,
+     35,
+     40,
+     45,
+     50,
+     55,
+     60,
+     65,
+     70,
+     75,
+     80,
+     85,
+     90,
+     95,
+     100,
+     105,
+     110,
+     115,
+     120,
+     125,
+     130,
+     135,
+     140,
+     145,
+     150
+    ],
+    "actions": [
+     6,
+     9,
+     6,
+     6,
+     9,
+     6,
+     6,
+     9,
+     6,
+     6,
+     9,
+     6,
+     6,
+     9,
+     6,
+     6,
+     9,
+     6,
+     6,
+     9,
+     6,
+     6,
+     9,
+     6,
+     6,
+     9,
+     6,
+     6,
+     9,
+     6
+    ],
+    "best_iteration": 80,
+    "last_iteration_val": 0.01997180218965127
+   },
+   "data_space_test": {
+    "best_single": 0.017367633107869474,
+    "hypersimplectic_drl": 0.016551431306338914,
+    "oracle_stacking": 0.01645508676138815
+   }
+  },
+  {
+   "target": "D4",
+   "K": 11,
+   "avenues": [
+    "D4<-D1+D2",
+    "D4<-D1+D3",
+    "D4<-D1+D5",
+    "D4<-D2+D3",
+    "D4<-D2+D5",
+    "D4<-D3+D5",
+    "D4<-D1+D2+D3",
+    "D4<-D1+D2+D5",
+    "D4<-D1+D3+D5",
+    "D4<-D2+D3+D5",
+    "D4<-D1+D2+D3+D5"
+   ],
+   "best_single": {
+    "key": "D4<-D3+D5",
+    "val": 0.008966154418885708,
+    "test": 0.008999107405543327
+   },
+   "uniform": {
+    "val": 0.058364734053611755,
+    "test": 0.05897485837340355
+   },
+   "oracle_stacking": {
+    "val": 0.008554627848613416,
+    "test": 0.00859264423881266,
+    "weights": [
+     0.00011527589204087877,
+     0.00040360442773253614,
+     0.0,
+     0.0,
+     0.0,
+     0.23226901851253726,
+     0.19784923540050728,
+     0.0,
+     0.1837397394593254,
+     0.19989369817216276,
+     0.18572942813569374
+    ]
+   },
+   "hypersimplectic_drl": {
+    "val": 0.009001038298730543,
+    "test": 0.009037177063503758,
+    "weights": [
+     0.0008161240208331,
+     0.0008161240208331,
+     0.0008161240208331,
+     0.0008161240208331,
+     0.0008161240208331,
+     0.0008161240208331,
+     0.0008161240208331,
+     0.0008161240208331,
+     0.15417357186507769,
+     0.0008161240208331,
+     0.8384813119474243
+    ],
+    "curve": [
+     0.00916514446199741,
+     0.009232457183611646,
+     0.009232457183611646,
+     0.009001038298730543,
+     0.009232457183611646,
+     0.012625939155663617,
+     0.009415262620701888,
+     0.009123101228239202,
+     0.022881138966976917,
+     0.022467327233593844,
+     0.04632061797746907,
+     0.01807031741476065,
+     0.011310205181894066,
+     0.027266899066223822,
+     0.01541778372089549,
+     0.02185281072092675,
+     0.02185281072092675,
+     0.01807031741476065,
+     0.02185281072092675,
+     0.027266899066223822,
+     0.027266899066223822,
+     0.021849402918404776,
+     0.013620646334550825,
+     0.021849402918404776,
+     0.021914431311249035,
+     0.009425909550591935,
+     0.00933896167376961,
+     0.00916514446199741,
+     0.00916514446199741,
+     0.00916514446199741
+    ],
+    "curve_iterations": [
+     5,
+     10,
+     15,
+     20,
+     25,
+     30,
+     35,
+     40,
+     45,
+     50,
+     55,
+     60,
+     65,
+     70,
+     75,
+     80,
+     85,
+     90,
+     95,
+     100,
+     105,
+     110,
+     115,
+     120,
+     125,
+     130,
+     135,
+     140,
+     145,
+     150
+    ],
+    "actions": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     8,
+     10,
+     10,
+     8,
+     10,
+     10,
+     8,
+     10,
+     10,
+     8,
+     10,
+     10,
+     10,
+     8,
+     10,
+     10,
+     10,
+     10,
+     8,
+     10,
+     10,
+     10,
+     10,
+     10
+    ],
+    "best_iteration": 20,
+    "last_iteration_val": 0.00916514446199741
+   },
+   "data_space_test": {
+    "best_single": 0.00304468539705077,
+    "hypersimplectic_drl": 0.0030952068071444915,
+    "oracle_stacking": 0.002894159894705115
+   }
+  },
+  {
+   "target": "D5",
+   "K": 11,
+   "avenues": [
+    "D5<-D1+D2",
+    "D5<-D1+D3",
+    "D5<-D1+D4",
+    "D5<-D2+D3",
+    "D5<-D2+D4",
+    "D5<-D3+D4",
+    "D5<-D1+D2+D3",
+    "D5<-D1+D2+D4",
+    "D5<-D1+D3+D4",
+    "D5<-D2+D3+D4",
+    "D5<-D1+D2+D3+D4"
+   ],
+   "best_single": {
+    "key": "D5<-D3+D4",
+    "val": 0.0038137398660182953,
+    "test": 0.0038917050696909428
+   },
+   "uniform": {
+    "val": 0.021917983889579773,
+    "test": 0.022033117711544037
+   },
+   "oracle_stacking": {
+    "val": 0.003054994798022187,
+    "test": 0.0031409964890981345,
+    "weights": [
+     0.09334905213419842,
+     0.0,
+     0.14123677186448422,
+     0.0,
+     0.0,
+     0.16763251165672757,
+     0.07114864916613213,
+     0.1272779488600466,
+     0.12724437913773354,
+     0.14494251961444912,
+     0.12716816756622834
+    ]
+   },
+   "hypersimplectic_drl": {
+    "val": 0.003263311618311227,
+    "test": 0.0033477003762876654,
+    "weights": [
+     0.0008161240208331,
+     0.0008161240208331,
+     0.0024003647671561753,
+     0.0008161240208331,
+     0.0008161240208331,
+     0.4768810752012392,
+     0.0008161240208331,
+     0.5141895678649397,
+     0.0008161240208331,
+     0.0008161240208331,
+     0.0008161240208331
+    ],
+    "curve": [
+     0.0039805740189937724,
+     0.0039544690293264505,
+     0.017155591761519748,
+     0.003984324531803335,
+     0.003984324531803335,
+     0.003984324531803335,
+     0.0036145655520738174,
+     0.003335427750877272,
+     0.0038029104913186876,
+     0.0037659526508930703,
+     0.003390273135529513,
+     0.008432843225535981,
+     0.013261250344399922,
+     0.006855668980801731,
+     0.00459115029731511,
+     0.004721737672509245,
+     0.004732292706842814,
+     0.00474448440096136,
+     0.00474448440096136,
+     0.005656018915117,
+     0.01912020804718292,
+     0.009196232011968477,
+     0.011362543983861778,
+     0.005847318335112897,
+     0.004692432721540951,
+     0.014473688445177305,
+     0.003263311618311227,
+     0.0032684965045401172,
+     0.005214769304161263,
+     0.0034866947835092556
+    ],
+    "curve_iterations": [
+     5,
+     10,
+     15,
+     20,
+     25,
+     30,
+     35,
+     40,
+     45,
+     50,
+     55,
+     60,
+     65,
+     70,
+     75,
+     80,
+     85,
+     90,
+     95,
+     100,
+     105,
+     110,
+     115,
+     120,
+     125,
+     130,
+     135,
+     140,
+     145,
+     150
+    ],
+    "actions": [
+     2,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     7,
+     5,
+     5,
+     7,
+     5,
+     7,
+     5,
+     5,
+     7,
+     5,
+     7,
+     5,
+     7,
+     5,
+     7,
+     5,
+     7,
+     5,
+     7,
+     5,
+     7,
+     5
+    ],
+    "best_iteration": 135,
+    "last_iteration_val": 0.0034866947835092556
+   },
+   "data_space_test": {
+    "best_single": 0.0034693881943235684,
+    "hypersimplectic_drl": 0.003049283876736969,
+    "oracle_stacking": 0.002956308906171461
+   }
+  }
+ ],
+ "audit_summary": {
+  "tensors": 55,
+  "parameters": 213240,
+  "unchanged_tensors": 0,
+  "unchanged_names": [],
+  "fraction_entries_moved": 0.9999906208966423,
+  "relative_change_min": 0.005273453018800877,
+  "relative_change_median": 0.08494836538885775,
+  "relative_change_max": 0.41467808405370143
+ },
+ "audit": [
+  {
+   "model": "ppo-hypersimplex:D1",
+   "name": "actor.layers.0.weight",
+   "shape": [
+    24,
+    128
+   ],
+   "size": 3072,
+   "init_norm": 6.390609131679924,
+   "final_norm": 6.5043300326490465,
+   "relative_change": 0.1822968732349835,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 23.37612354470403,
+   "spectral_norm": 1.8334578842395293,
+   "init_effective_rank": 23.402107880652505
+  },
+  {
+   "model": "ppo-hypersimplex:D1",
+   "name": "actor.layers.0.bias",
+   "shape": [
+    128
+   ],
+   "size": 128,
+   "init_norm": 0.0,
+   "final_norm": 0.21459264266413178,
+   "relative_change": 0.21459264266413178,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D1",
+   "name": "actor.layers.1.weight",
+   "shape": [
+    128,
+    128
+   ],
+   "size": 16384,
+   "init_norm": 11.351222983694493,
+   "final_norm": 11.69143587287831,
+   "relative_change": 0.246887513306519,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 101.82834795814259,
+   "spectral_norm": 2.9538066870032536,
+   "init_effective_rank": 102.88742307190844
+  },
+  {
+   "model": "ppo-hypersimplex:D1",
+   "name": "actor.layers.1.bias",
+   "shape": [
+    128
+   ],
+   "size": 128,
+   "init_norm": 0.0,
+   "final_norm": 0.24304307362779143,
+   "relative_change": 0.24304307362779143,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D1",
+   "name": "actor.layers.2.weight",
+   "shape": [
+    128,
+    24
+   ],
+   "size": 3072,
+   "init_norm": 6.289036281469502,
+   "final_norm": 6.485728402818208,
+   "relative_change": 0.25712910027982055,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 23.215096338107184,
+   "spectral_norm": 2.296555505613016,
+   "init_effective_rank": 23.42737605441702
+  },
+  {
+   "model": "ppo-hypersimplex:D1",
+   "name": "actor.layers.2.bias",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.13268670443769165,
+   "relative_change": 0.13268670443769165,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D1",
+   "name": "critic.layers.0.weight",
+   "shape": [
+    24,
+    128
+   ],
+   "size": 3072,
+   "init_norm": 6.227209803555938,
+   "final_norm": 6.214594270997203,
+   "relative_change": 0.04951692249907233,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 23.343666537079326,
+   "spectral_norm": 1.7864975983860412,
+   "init_effective_rank": 23.351069474078237
+  },
+  {
+   "model": "ppo-hypersimplex:D1",
+   "name": "critic.layers.0.bias",
+   "shape": [
+    128
+   ],
+   "size": 128,
+   "init_norm": 0.0,
+   "final_norm": 0.042258236980636465,
+   "relative_change": 0.042258236980636465,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D1",
+   "name": "critic.layers.1.weight",
+   "shape": [
+    128,
+    128
+   ],
+   "size": 16384,
+   "init_norm": 11.28279069959431,
+   "final_norm": 11.282104306903056,
+   "relative_change": 0.053248047447431716,
+   "fraction_moved": 0.99993896484375,
+   "unchanged": false,
+   "effective_rank": 102.97482400022965,
+   "spectral_norm": 1.951095744250345,
+   "init_effective_rank": 102.942757149978
+  },
+  {
+   "model": "ppo-hypersimplex:D1",
+   "name": "critic.layers.1.bias",
+   "shape": [
+    128
+   ],
+   "size": 128,
+   "init_norm": 0.0,
+   "final_norm": 0.005273453018800877,
+   "relative_change": 0.005273453018800877,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D1",
+   "name": "critic.layers.2.weight",
+   "shape": [
+    128,
+    1
+   ],
+   "size": 128,
+   "init_norm": 1.3442304434484398,
+   "final_norm": 1.315013095028979,
+   "relative_change": 0.05128860416544521,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D2",
+   "name": "actor.layers.0.weight",
+   "shape": [
+    24,
+    128
+   ],
+   "size": 3072,
+   "init_norm": 6.390609131679924,
+   "final_norm": 6.4170969276070124,
+   "relative_change": 0.07749203277447118,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 23.402337113176344,
+   "spectral_norm": 1.7779557492670237,
+   "init_effective_rank": 23.402107880652505
+  },
+  {
+   "model": "ppo-hypersimplex:D2",
+   "name": "actor.layers.0.bias",
+   "shape": [
+    128
+   ],
+   "size": 128,
+   "init_norm": 0.0,
+   "final_norm": 0.09743969665232528,
+   "relative_change": 0.09743969665232528,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D2",
+   "name": "actor.layers.1.weight",
+   "shape": [
+    128,
+    128
+   ],
+   "size": 16384,
+   "init_norm": 11.351222983694493,
+   "final_norm": 11.417499424902434,
+   "relative_change": 0.10185600741741595,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 102.91164253528633,
+   "spectral_norm": 2.021857530103316,
+   "init_effective_rank": 102.88742307190844
+  },
+  {
+   "model": "ppo-hypersimplex:D2",
+   "name": "actor.layers.1.bias",
+   "shape": [
+    128
+   ],
+   "size": 128,
+   "init_norm": 0.0,
+   "final_norm": 0.10196744581848771,
+   "relative_change": 0.10196744581848771,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D2",
+   "name": "actor.layers.2.weight",
+   "shape": [
+    128,
+    24
+   ],
+   "size": 3072,
+   "init_norm": 6.289036281469502,
+   "final_norm": 6.307647799253553,
+   "relative_change": 0.08494836538885775,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 23.442691557174104,
+   "spectral_norm": 1.7912256723777396,
+   "init_effective_rank": 23.42737605441702
+  },
+  {
+   "model": "ppo-hypersimplex:D2",
+   "name": "actor.layers.2.bias",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.0469278768347249,
+   "relative_change": 0.0469278768347249,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D2",
+   "name": "critic.layers.0.weight",
+   "shape": [
+    24,
+    128
+   ],
+   "size": 3072,
+   "init_norm": 6.227209803555938,
+   "final_norm": 6.213278283274847,
+   "relative_change": 0.03381792313640275,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 23.342108555054587,
+   "spectral_norm": 1.7828434598429501,
+   "init_effective_rank": 23.351069474078237
+  },
+  {
+   "model": "ppo-hypersimplex:D2",
+   "name": "critic.layers.0.bias",
+   "shape": [
+    128
+   ],
+   "size": 128,
+   "init_norm": 0.0,
+   "final_norm": 0.03480907380442377,
+   "relative_change": 0.03480907380442377,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D2",
+   "name": "critic.layers.1.weight",
+   "shape": [
+    128,
+    128
+   ],
+   "size": 16384,
+   "init_norm": 11.28279069959431,
+   "final_norm": 11.279420602171855,
+   "relative_change": 0.03509295112714642,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 102.9736781530957,
+   "spectral_norm": 1.9510140667080071,
+   "init_effective_rank": 102.942757149978
+  },
+  {
+   "model": "ppo-hypersimplex:D2",
+   "name": "critic.layers.1.bias",
+   "shape": [
+    128
+   ],
+   "size": 128,
+   "init_norm": 0.0,
+   "final_norm": 0.008101103167931358,
+   "relative_change": 0.008101103167931358,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D2",
+   "name": "critic.layers.2.weight",
+   "shape": [
+    128,
+    1
+   ],
+   "size": 128,
+   "init_norm": 1.3442304434484398,
+   "final_norm": 1.3207051427119576,
+   "relative_change": 0.032933642125224066,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D3",
+   "name": "actor.layers.0.weight",
+   "shape": [
+    24,
+    128
+   ],
+   "size": 3072,
+   "init_norm": 6.390609131679924,
+   "final_norm": 6.548785025216007,
+   "relative_change": 0.2223687457733552,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 23.317788639449645,
+   "spectral_norm": 2.012613429142149,
+   "init_effective_rank": 23.402107880652505
+  },
+  {
+   "model": "ppo-hypersimplex:D3",
+   "name": "actor.layers.0.bias",
+   "shape": [
+    128
+   ],
+   "size": 128,
+   "init_norm": 0.0,
+   "final_norm": 0.21594126420641122,
+   "relative_change": 0.21594126420641122,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D3",
+   "name": "actor.layers.1.weight",
+   "shape": [
+    128,
+    128
+   ],
+   "size": 16384,
+   "init_norm": 11.351222983694493,
+   "final_norm": 11.752773553279104,
+   "relative_change": 0.2618894693412581,
+   "fraction_moved": 0.99993896484375,
+   "unchanged": false,
+   "effective_rank": 101.90281787506136,
+   "spectral_norm": 3.0625588532233428,
+   "init_effective_rank": 102.88742307190844
+  },
+  {
+   "model": "ppo-hypersimplex:D3",
+   "name": "actor.layers.1.bias",
+   "shape": [
+    128
+   ],
+   "size": 128,
+   "init_norm": 0.0,
+   "final_norm": 0.2373383483443478,
+   "relative_change": 0.2373383483443478,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D3",
+   "name": "actor.layers.2.weight",
+   "shape": [
+    128,
+    24
+   ],
+   "size": 3072,
+   "init_norm": 6.289036281469502,
+   "final_norm": 6.495585138435881,
+   "relative_change": 0.24140410654850142,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 23.1853179694944,
+   "spectral_norm": 2.329156640008996,
+   "init_effective_rank": 23.42737605441702
+  },
+  {
+   "model": "ppo-hypersimplex:D3",
+   "name": "actor.layers.2.bias",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.11383545295166776,
+   "relative_change": 0.11383545295166776,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D3",
+   "name": "critic.layers.0.weight",
+   "shape": [
+    24,
+    128
+   ],
+   "size": 3072,
+   "init_norm": 6.227209803555938,
+   "final_norm": 6.215025371541463,
+   "relative_change": 0.04843254402614615,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 23.33663529134562,
+   "spectral_norm": 1.7803415729161018,
+   "init_effective_rank": 23.351069474078237
+  },
+  {
+   "model": "ppo-hypersimplex:D3",
+   "name": "critic.layers.0.bias",
+   "shape": [
+    128
+   ],
+   "size": 128,
+   "init_norm": 0.0,
+   "final_norm": 0.03802394645220921,
+   "relative_change": 0.03802394645220921,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D3",
+   "name": "critic.layers.1.weight",
+   "shape": [
+    128,
+    128
+   ],
+   "size": 16384,
+   "init_norm": 11.28279069959431,
+   "final_norm": 11.27916895000103,
+   "relative_change": 0.04304300773765875,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 102.95259044831776,
+   "spectral_norm": 1.948287721626035,
+   "init_effective_rank": 102.942757149978
+  },
+  {
+   "model": "ppo-hypersimplex:D3",
+   "name": "critic.layers.1.bias",
+   "shape": [
+    128
+   ],
+   "size": 128,
+   "init_norm": 0.0,
+   "final_norm": 0.00940851340299315,
+   "relative_change": 0.00940851340299315,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D3",
+   "name": "critic.layers.2.weight",
+   "shape": [
+    128,
+    1
+   ],
+   "size": 128,
+   "init_norm": 1.3442304434484398,
+   "final_norm": 1.3069321081884109,
+   "relative_change": 0.05512479298450089,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D4",
+   "name": "actor.layers.0.weight",
+   "shape": [
+    24,
+    128
+   ],
+   "size": 3072,
+   "init_norm": 6.390609131679924,
+   "final_norm": 6.535839086323722,
+   "relative_change": 0.1904112687354339,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 23.36501312993663,
+   "spectral_norm": 1.9195523460501693,
+   "init_effective_rank": 23.402107880652505
+  },
+  {
+   "model": "ppo-hypersimplex:D4",
+   "name": "actor.layers.0.bias",
+   "shape": [
+    128
+   ],
+   "size": 128,
+   "init_norm": 0.0,
+   "final_norm": 0.2559602367080236,
+   "relative_change": 0.2559602367080236,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D4",
+   "name": "actor.layers.1.weight",
+   "shape": [
+    128,
+    128
+   ],
+   "size": 16384,
+   "init_norm": 11.351222983694493,
+   "final_norm": 11.682069212177577,
+   "relative_change": 0.23017831438653766,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 102.10925433101889,
+   "spectral_norm": 2.8556010957268096,
+   "init_effective_rank": 102.88742307190844
+  },
+  {
+   "model": "ppo-hypersimplex:D4",
+   "name": "actor.layers.1.bias",
+   "shape": [
+    128
+   ],
+   "size": 128,
+   "init_norm": 0.0,
+   "final_norm": 0.25164402165430594,
+   "relative_change": 0.25164402165430594,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D4",
+   "name": "actor.layers.2.weight",
+   "shape": [
+    128,
+    24
+   ],
+   "size": 3072,
+   "init_norm": 6.289036281469502,
+   "final_norm": 6.441543202992405,
+   "relative_change": 0.1798981062886095,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 23.299521747770143,
+   "spectral_norm": 2.0982436551950654,
+   "init_effective_rank": 23.42737605441702
+  },
+  {
+   "model": "ppo-hypersimplex:D4",
+   "name": "actor.layers.2.bias",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.09321956468495031,
+   "relative_change": 0.09321956468495031,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D4",
+   "name": "critic.layers.0.weight",
+   "shape": [
+    24,
+    128
+   ],
+   "size": 3072,
+   "init_norm": 6.227209803555938,
+   "final_norm": 6.209468531691621,
+   "relative_change": 0.03768866857357713,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 23.34245211085704,
+   "spectral_norm": 1.775934827298029,
+   "init_effective_rank": 23.351069474078237
+  },
+  {
+   "model": "ppo-hypersimplex:D4",
+   "name": "critic.layers.0.bias",
+   "shape": [
+    128
+   ],
+   "size": 128,
+   "init_norm": 0.0,
+   "final_norm": 0.037501956475454165,
+   "relative_change": 0.037501956475454165,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D4",
+   "name": "critic.layers.1.weight",
+   "shape": [
+    128,
+    128
+   ],
+   "size": 16384,
+   "init_norm": 11.28279069959431,
+   "final_norm": 11.27505180106801,
+   "relative_change": 0.051235631249355644,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 102.94525273192026,
+   "spectral_norm": 1.9459215166297186,
+   "init_effective_rank": 102.942757149978
+  },
+  {
+   "model": "ppo-hypersimplex:D4",
+   "name": "critic.layers.1.bias",
+   "shape": [
+    128
+   ],
+   "size": 128,
+   "init_norm": 0.0,
+   "final_norm": 0.0067993046626797235,
+   "relative_change": 0.0067993046626797235,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D4",
+   "name": "critic.layers.2.weight",
+   "shape": [
+    128,
+    1
+   ],
+   "size": 128,
+   "init_norm": 1.3442304434484398,
+   "final_norm": 1.309692114399965,
+   "relative_change": 0.04867860506012254,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D5",
+   "name": "actor.layers.0.weight",
+   "shape": [
+    24,
+    128
+   ],
+   "size": 3072,
+   "init_norm": 6.390609131679924,
+   "final_norm": 7.012096293944761,
+   "relative_change": 0.38675814407001463,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 22.919109301620132,
+   "spectral_norm": 2.9442919066379916,
+   "init_effective_rank": 23.402107880652505
+  },
+  {
+   "model": "ppo-hypersimplex:D5",
+   "name": "actor.layers.0.bias",
+   "shape": [
+    128
+   ],
+   "size": 128,
+   "init_norm": 0.0,
+   "final_norm": 0.2819256609815786,
+   "relative_change": 0.2819256609815786,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D5",
+   "name": "actor.layers.1.weight",
+   "shape": [
+    128,
+    128
+   ],
+   "size": 16384,
+   "init_norm": 11.351222983694493,
+   "final_norm": 12.39983775369946,
+   "relative_change": 0.41467808405370143,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 99.83054334752572,
+   "spectral_norm": 3.8708855682501837,
+   "init_effective_rank": 102.88742307190844
+  },
+  {
+   "model": "ppo-hypersimplex:D5",
+   "name": "actor.layers.1.bias",
+   "shape": [
+    128
+   ],
+   "size": 128,
+   "init_norm": 0.0,
+   "final_norm": 0.3456839144543737,
+   "relative_change": 0.3456839144543737,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D5",
+   "name": "actor.layers.2.weight",
+   "shape": [
+    128,
+    24
+   ],
+   "size": 3072,
+   "init_norm": 6.289036281469502,
+   "final_norm": 6.856807706466347,
+   "relative_change": 0.3845037880144637,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 22.764335619941424,
+   "spectral_norm": 3.0165365437417386,
+   "init_effective_rank": 23.42737605441702
+  },
+  {
+   "model": "ppo-hypersimplex:D5",
+   "name": "actor.layers.2.bias",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.17136221889758252,
+   "relative_change": 0.17136221889758252,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D5",
+   "name": "critic.layers.0.weight",
+   "shape": [
+    24,
+    128
+   ],
+   "size": 3072,
+   "init_norm": 6.227209803555938,
+   "final_norm": 6.211844475400238,
+   "relative_change": 0.037600954708258104,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 23.34722700698741,
+   "spectral_norm": 1.7833941453899094,
+   "init_effective_rank": 23.351069474078237
+  },
+  {
+   "model": "ppo-hypersimplex:D5",
+   "name": "critic.layers.0.bias",
+   "shape": [
+    128
+   ],
+   "size": 128,
+   "init_norm": 0.0,
+   "final_norm": 0.03697850887607251,
+   "relative_change": 0.03697850887607251,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D5",
+   "name": "critic.layers.1.weight",
+   "shape": [
+    128,
+    128
+   ],
+   "size": 16384,
+   "init_norm": 11.28279069959431,
+   "final_norm": 11.28042802855153,
+   "relative_change": 0.04298619625323627,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 102.95347848301911,
+   "spectral_norm": 1.9547255895965883,
+   "init_effective_rank": 102.942757149978
+  },
+  {
+   "model": "ppo-hypersimplex:D5",
+   "name": "critic.layers.1.bias",
+   "shape": [
+    128
+   ],
+   "size": 128,
+   "init_norm": 0.0,
+   "final_norm": 0.008865251739215494,
+   "relative_change": 0.008865251739215494,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "ppo-hypersimplex:D5",
+   "name": "critic.layers.2.weight",
+   "shape": [
+    128,
+    1
+   ],
+   "size": 128,
+   "init_norm": 1.3442304434484398,
+   "final_norm": 1.3033036874965358,
+   "relative_change": 0.06126634036729781,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  }
+ ],
+ "experiment": "e14_hypersimplex",
+ "timestamp": "2026-11-30 15:15:29"
+}

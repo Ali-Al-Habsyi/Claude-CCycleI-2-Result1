@@ -1,0 +1,136 @@
+{
+ "summary": {
+  "intralinks/star5": {
+   "tensors": 100,
+   "parameters": 3782898,
+   "unchanged_tensors": 0,
+   "unchanged_names": [],
+   "fraction_entries_moved": 0.9999933913100485,
+   "relative_change_min": 0.0026799123734235764,
+   "relative_change_median": 0.22840760905899726,
+   "relative_change_max": 0.7681070839138484
+  },
+  "intralinks/random32": {
+   "tensors": 640,
+   "parameters": 17195520,
+   "unchanged_tensors": 0,
+   "unchanged_names": [],
+   "fraction_entries_moved": 0.9999916838804526,
+   "relative_change_min": 0.011042794000567817,
+   "relative_change_median": 0.1986332096680981,
+   "relative_change_max": 1.3702005580361185
+  },
+  "intralinks/cluster32": {
+   "tensors": 640,
+   "parameters": 17195520,
+   "unchanged_tensors": 0,
+   "unchanged_names": [],
+   "fraction_entries_moved": 0.999994184531785,
+   "relative_change_min": 0.012395431583966755,
+   "relative_change_median": 0.26168737861329194,
+   "relative_change_max": 3.3375646390398916
+  },
+  "e02_intralinks": {
+   "tensors": 100,
+   "parameters": 3782898,
+   "unchanged_tensors": 0,
+   "unchanged_names": [],
+   "fraction_entries_moved": 0.9999933913100485,
+   "relative_change_min": 0.0026799123734235764,
+   "relative_change_median": 0.22840760905899815,
+   "relative_change_max": 0.7681070839138477
+  },
+  "e03_interlinks": {
+   "tensors": 1120,
+   "parameters": 17722880,
+   "unchanged_tensors": 0,
+   "unchanged_names": [],
+   "fraction_entries_moved": 0.9999932855156723,
+   "relative_change_min": 0.0016079976442692039,
+   "relative_change_median": 0.4110088470875608,
+   "relative_change_max": 2.720088837195331
+  },
+  "e04_combinatorics": {
+   "tensors": 400,
+   "parameters": 3175040,
+   "unchanged_tensors": 0,
+   "unchanged_names": [],
+   "fraction_entries_moved": 0.9999955906067325,
+   "relative_change_min": 0.01510225777453716,
+   "relative_change_median": 0.5096477902659593,
+   "relative_change_max": 2.0796909920791378
+  },
+  "e07_cosmos": {
+   "tensors": 450,
+   "parameters": 85476,
+   "unchanged_tensors": 0,
+   "unchanged_names": [],
+   "fraction_entries_moved": 0.999988300809584,
+   "relative_change_min": 0.01028638294485293,
+   "relative_change_median": 1.1550987477009578,
+   "relative_change_max": 8.32113966104931
+  },
+  "e07b_cosmos_capacity": {
+   "tensors": 270,
+   "parameters": 118452,
+   "unchanged_tensors": 0,
+   "unchanged_names": [],
+   "fraction_entries_moved": 1.0,
+   "relative_change_min": 0.011552104955246216,
+   "relative_change_median": 1.1191153328322068,
+   "relative_change_max": 2.5306851399819026
+  },
+  "e12_starsystemization": {
+   "tensors": 200,
+   "parameters": 7997600,
+   "unchanged_tensors": 0,
+   "unchanged_names": [],
+   "fraction_entries_moved": 0.9999783685105532,
+   "relative_change_min": 0.0014216628714933334,
+   "relative_change_median": 0.11226956899850798,
+   "relative_change_max": 1.7715081180666796
+  },
+  "e13_walker": {
+   "tensors": 550,
+   "parameters": 1792250,
+   "unchanged_tensors": 0,
+   "unchanged_names": [],
+   "fraction_entries_moved": 0.9999910726740131,
+   "relative_change_min": 0.017228961178117466,
+   "relative_change_median": 0.1744368491901428,
+   "relative_change_max": 0.6236474765249982
+  },
+  "e14_hypersimplex": {
+   "tensors": 55,
+   "parameters": 213240,
+   "unchanged_tensors": 0,
+   "unchanged_names": [],
+   "fraction_entries_moved": 0.9999906208966423,
+   "relative_change_min": 0.005273453018800877,
+   "relative_change_median": 0.08494836538885775,
+   "relative_change_max": 0.41467808405370143
+  },
+  "e15_ooe": {
+   "tensors": 132,
+   "parameters": 742272,
+   "unchanged_tensors": 0,
+   "unchanged_names": [],
+   "fraction_entries_moved": 0.9834413799793068,
+   "relative_change_min": 0.03271644880749076,
+   "relative_change_median": 0.18566802722254028,
+   "relative_change_max": 0.3627373657265914
+  }
+ },
+ "total": {
+  "tensors": 4657,
+  "parameters": 73804046,
+  "unchanged_tensors": 0,
+  "unchanged_names": [],
+  "fraction_entries_moved": 0.9998250908900035,
+  "relative_change_min": 0.0014216628714933334,
+  "relative_change_median": 0.2941261878104497,
+  "relative_change_max": 8.32113966104931
+ },
+ "experiment": "e20_audit",
+ "timestamp": "2026-11-30 15:23:21"
+}

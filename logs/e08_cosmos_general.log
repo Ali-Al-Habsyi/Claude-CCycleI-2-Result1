@@ -1,0 +1,10 @@
+[14:02:07] N=3 m=0: nodes 3 matrices 6 LOO NMSE 0.6412 (6s)
+[14:02:58] N=3 m=1: nodes 6 matrices 30 LOO NMSE 0.6230 (51s)
+[14:04:37] N=3 m=2: nodes 9 matrices 42 LOO NMSE 0.6239 (99s)
+[14:04:50] N=4 m=0: nodes 4 matrices 12 LOO NMSE 0.3566 (13s)
+[14:09:58] N=4 m=1: nodes 10 matrices 90 LOO NMSE 0.3158 (308s)
+[14:24:22] N=4 m=2: nodes 22 matrices 180 LOO NMSE 0.3203 (864s)
+[14:24:48] N=5 m=0: nodes 5 matrices 20 LOO NMSE 0.3540 (27s)
+[14:36:00] N=5 m=1: nodes 15 matrices 210 LOO NMSE 0.3144 (672s)
+[15:06:18] N=5 m=2: nodes 45 matrices 540 LOO NMSE 0.3456 (1818s)
+[15:06:19] done

@@ -1,0 +1,2336 @@
+{
+ "rows": [
+  {
+   "aggregator": "sum",
+   "width": 16,
+   "params": 10152,
+   "seconds": 141.89726448059082,
+   "mean_code_nmse": 0.6269310079655211,
+   "code_nmse_loo": {
+    "C+E": {
+     "A": 0.5724724147978177,
+     "G": 0.8113318549256567
+    },
+    "A+E": {
+     "C": 0.43341594707972886,
+     "H": 0.8304038734374852
+    },
+    "A+C": {
+     "E": 0.35605514037385233,
+     "I": 0.7579068171785859
+    }
+   },
+   "data_nmse": {
+    "D1": 0.6094049394288,
+    "D2": 0.4703539383397672,
+    "D5": 0.42247985464586435
+   },
+   "fallbacks": 68,
+   "final_spectral_radius": 0.8438020884787109,
+   "curve": {
+    "step": [
+     250,
+     500,
+     750,
+     1000,
+     1250,
+     1500
+    ],
+    "val_nmse": [
+     0.6744972688173488,
+     0.6559826436851687,
+     0.6450378740826901,
+     0.6365467235179277,
+     0.6319313554676782,
+     0.6289392967634014
+    ]
+   },
+   "converged_fraction": 1.0
+  },
+  {
+   "aggregator": "sum",
+   "width": 30,
+   "params": 18090,
+   "seconds": 190.79203581809998,
+   "mean_code_nmse": 0.616097167068483,
+   "code_nmse_loo": {
+    "C+E": {
+     "A": 0.5660644753390579,
+     "G": 0.805696718205028
+    },
+    "A+E": {
+     "C": 0.43357354493800315,
+     "H": 0.8258928826762202
+    },
+    "A+C": {
+     "E": 0.3297969194747123,
+     "I": 0.7355584617778765
+    }
+   },
+   "data_nmse": {
+    "D1": 0.6034154120529767,
+    "D2": 0.47242594826166295,
+    "D5": 0.38883718513073756
+   },
+   "fallbacks": 160,
+   "final_spectral_radius": 0.9626966083738303,
+   "curve": {
+    "step": [
+     250,
+     500,
+     750,
+     1000,
+     1250,
+     1500
+    ],
+    "val_nmse": [
+     0.6731261630072735,
+     0.647414176778771,
+     0.6436445699369671,
+     0.6285263889187894,
+     0.6209281617037958,
+     0.6181261437504674
+    ]
+   },
+   "converged_fraction": 0.0
+  },
+  {
+   "aggregator": "sum",
+   "width": 64,
+   "params": 47160,
+   "seconds": 260.71312832832336,
+   "mean_code_nmse": 0.6196462656557818,
+   "code_nmse_loo": {
+    "C+E": {
+     "A": 0.5637226180877953,
+     "G": 0.8008484185497399
+    },
+    "A+E": {
+     "C": 0.436444699821377,
+     "H": 0.8223450655455263
+    },
+    "A+C": {
+     "E": 0.35133845209674497,
+     "I": 0.7431783398335081
+    }
+   },
+   "data_nmse": {
+    "D1": 0.5964096972818258,
+    "D2": 0.47321937638202094,
+    "D5": 0.4186341095995751
+   },
+   "fallbacks": 380,
+   "final_spectral_radius": 0.9658713828246683,
+   "curve": {
+    "step": [
+     250,
+     500,
+     750,
+     1000,
+     1250,
+     1500
+    ],
+    "val_nmse": [
+     0.6696396687483123,
+     0.6507730471823673,
+     0.6400093639775036,
+     0.6294377640514275,
+     0.6229717731655073,
+     0.620310806348707
+    ]
+   },
+   "converged_fraction": 0.6666666666666666
+  }
+ ],
+ "audit": [
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_A->B",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8952301615026268,
+   "final_norm": 1.2064250422952003,
+   "relative_change": 1.002781270020063,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.500209296115672,
+   "spectral_norm": 0.6182675469046269,
+   "init_effective_rank": 12.863262613348313
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_A->C",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.7610846419346787,
+   "final_norm": 0.9299936896730152,
+   "relative_change": 1.2944920469997503,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 8.828095403828122,
+   "spectral_norm": 0.6534598466883094,
+   "init_effective_rank": 13.099875587049432
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_A->D",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8819924836766768,
+   "final_norm": 1.2036751284086153,
+   "relative_change": 0.972181754089537,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 11.729976993420314,
+   "spectral_norm": 0.6662850349817302,
+   "init_effective_rank": 12.355073072164616
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_A->E",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8084371903861786,
+   "final_norm": 1.0163406187204176,
+   "relative_change": 1.3104055669060382,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 10.787698280937898,
+   "spectral_norm": 0.606989791559462,
+   "init_effective_rank": 12.579787802512278
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_A->F",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.9134357081587589,
+   "final_norm": 1.1509522744535874,
+   "relative_change": 0.9517186697432432,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 11.903196715133252,
+   "spectral_norm": 0.5870655570345716,
+   "init_effective_rank": 12.66485432159119
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_A->G",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.391121342126813,
+   "final_norm": 3.4903652037188073,
+   "relative_change": 1.311500217837309,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.194701763761792,
+   "spectral_norm": 1.7482094507809232,
+   "init_effective_rank": 14.236138174032895
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_B->A",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.7567166924985913,
+   "final_norm": 1.2155040001643096,
+   "relative_change": 1.2634772549491742,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 11.6034165802533,
+   "spectral_norm": 0.6415355989571863,
+   "init_effective_rank": 12.633195676433518
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_B->C",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8231031373207185,
+   "final_norm": 1.252803783054732,
+   "relative_change": 1.1790430920928863,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.016523384140628,
+   "spectral_norm": 0.7365444503173655,
+   "init_effective_rank": 12.859877739331752
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_B->D",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8681177502019952,
+   "final_norm": 1.3999798857579933,
+   "relative_change": 1.2550728960762794,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 11.678954544538922,
+   "spectral_norm": 0.739473246705726,
+   "init_effective_rank": 12.347322590000772
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_B->E",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8504349687881694,
+   "final_norm": 1.241484790653708,
+   "relative_change": 1.0930075926350002,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 11.851177730537536,
+   "spectral_norm": 0.646106764465937,
+   "init_effective_rank": 13.047334417737417
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_B->F",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8437848987154967,
+   "final_norm": 1.6063180657321618,
+   "relative_change": 1.4671210670084107,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 10.977188921916028,
+   "spectral_norm": 0.8034999427510625,
+   "init_effective_rank": 12.12789721587044
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_C->A",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8169049875421708,
+   "final_norm": 1.0101863289974067,
+   "relative_change": 1.139926874820901,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 10.011214334282942,
+   "spectral_norm": 0.7173925741160768,
+   "init_effective_rank": 12.32808612120185
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_C->B",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8876566291525126,
+   "final_norm": 1.208809831434775,
+   "relative_change": 0.9885373726818499,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.219135251888641,
+   "spectral_norm": 0.5332545235375954,
+   "init_effective_rank": 12.639628715276771
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_C->D",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.9524473677279398,
+   "final_norm": 1.3246681578312416,
+   "relative_change": 1.0150575907545414,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 11.477073675852635,
+   "spectral_norm": 0.7887475697735081,
+   "init_effective_rank": 12.962856093144854
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_C->E",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8779922939997787,
+   "final_norm": 1.148918284626065,
+   "relative_change": 1.0827800419189118,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 10.495686671943075,
+   "spectral_norm": 0.6762441097796981,
+   "init_effective_rank": 12.35566071800163
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_C->F",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8924220092634482,
+   "final_norm": 1.1999247433868367,
+   "relative_change": 0.9683470673694605,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 11.80078566203932,
+   "spectral_norm": 0.6988801006279327,
+   "init_effective_rank": 12.771421878123315
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_C->H",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.3522895917507136,
+   "final_norm": 3.326369268510645,
+   "relative_change": 1.204495533238282,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.864168459854115,
+   "spectral_norm": 1.7885904558057277,
+   "init_effective_rank": 14.19184054868644
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_D->A",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8330320708220254,
+   "final_norm": 1.1616884540875767,
+   "relative_change": 1.1462869946057503,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.01515399221895,
+   "spectral_norm": 0.5834897077268958,
+   "init_effective_rank": 12.665534140546741
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_D->B",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.9567938702916083,
+   "final_norm": 1.4543300828057393,
+   "relative_change": 1.1166489278176952,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 11.951678127113617,
+   "spectral_norm": 0.6941852679627352,
+   "init_effective_rank": 13.283831419045676
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_D->C",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8010531654360561,
+   "final_norm": 1.2568481469693098,
+   "relative_change": 1.2149508996401803,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 11.86543107553932,
+   "spectral_norm": 0.676191145793588,
+   "init_effective_rank": 13.232990046648936
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_D->E",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.7838559774273124,
+   "final_norm": 1.2849794103910503,
+   "relative_change": 1.2507777210539504,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.486846475582622,
+   "spectral_norm": 0.6275174867326033,
+   "init_effective_rank": 12.656258647680671
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_D->F",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8369785494677929,
+   "final_norm": 1.4292409249575302,
+   "relative_change": 1.3368715480022255,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.084295217794082,
+   "spectral_norm": 0.7227993348546894,
+   "init_effective_rank": 12.628707045540205
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_E->A",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8899019092877977,
+   "final_norm": 1.4263539176064295,
+   "relative_change": 1.4256753058707843,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 10.346527861407274,
+   "spectral_norm": 0.8644139641580835,
+   "init_effective_rank": 12.937115937790313
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_E->B",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.9377128763430619,
+   "final_norm": 1.555598273744722,
+   "relative_change": 1.1877200329486717,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.002537395783682,
+   "spectral_norm": 0.8088073224769711,
+   "init_effective_rank": 12.724470468214486
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_E->C",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.7700778966738705,
+   "final_norm": 1.064425565129118,
+   "relative_change": 1.330025123607047,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 10.674508923684762,
+   "spectral_norm": 0.5768779277674166,
+   "init_effective_rank": 12.350466967082125
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_E->D",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.9988275617464557,
+   "final_norm": 1.5314025602576624,
+   "relative_change": 1.1151897998315135,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.757233459035168,
+   "spectral_norm": 0.7720573188936832,
+   "init_effective_rank": 12.59743731927549
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_E->F",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.990640801236873,
+   "final_norm": 1.5197830225414342,
+   "relative_change": 1.0423717145532032,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.610583952110044,
+   "spectral_norm": 0.7927869677376712,
+   "init_effective_rank": 13.190347239442684
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_E->I",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.3032901255322593,
+   "final_norm": 3.8501017912892195,
+   "relative_change": 1.462184139868997,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.9140766188218,
+   "spectral_norm": 1.9076535324033936,
+   "init_effective_rank": 13.990094074239614
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_F->A",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.7815563870175193,
+   "final_norm": 1.1173298112640235,
+   "relative_change": 1.164200653054031,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.076014311811656,
+   "spectral_norm": 0.5355645068784106,
+   "init_effective_rank": 12.996442396561847
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_F->B",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.9388488458135631,
+   "final_norm": 1.6023754778961221,
+   "relative_change": 1.3189485955833036,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.079289233453007,
+   "spectral_norm": 0.8314918467178052,
+   "init_effective_rank": 12.380800883770727
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_F->C",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.7906268240222395,
+   "final_norm": 1.1411476070801556,
+   "relative_change": 1.1215113306359084,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 11.89945307334898,
+   "spectral_norm": 0.5837352896530006,
+   "init_effective_rank": 13.126123480259286
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_F->D",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8765551569399866,
+   "final_norm": 1.3562959685620306,
+   "relative_change": 1.2371412056233755,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.113786412547883,
+   "spectral_norm": 0.6770785682120577,
+   "init_effective_rank": 12.390993964624638
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_F->E",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8028459569290389,
+   "final_norm": 1.1549092334131044,
+   "relative_change": 1.0562310978571825,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.339191504745662,
+   "spectral_norm": 0.5780539149731507,
+   "init_effective_rank": 12.694232325296525
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_G->A",
+   "shape": [
+    24,
+    16
+   ],
+   "size": 384,
+   "init_norm": 0.8020870104615857,
+   "final_norm": 1.4897677355170793,
+   "relative_change": 1.6067109526826617,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.400337110732373,
+   "spectral_norm": 0.960211957942188,
+   "init_effective_rank": 13.954632343103011
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_H->C",
+   "shape": [
+    24,
+    16
+   ],
+   "size": 384,
+   "init_norm": 0.8239234083989838,
+   "final_norm": 1.1705459054262688,
+   "relative_change": 1.2471459962339893,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.649822010499731,
+   "spectral_norm": 0.5296176510531057,
+   "init_effective_rank": 13.913671078113945
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "M_I->E",
+   "shape": [
+    24,
+    16
+   ],
+   "size": 384,
+   "init_norm": 0.8453138735909589,
+   "final_norm": 1.050573719246913,
+   "relative_change": 1.0775274623101379,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.915218052911339,
+   "spectral_norm": 0.46504682120825624,
+   "init_effective_rank": 14.415967087029964
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "b_A",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.04541634445777326,
+   "relative_change": 0.04541634445777326,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "b_B",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.10195321662175424,
+   "relative_change": 0.10195321662175424,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "b_C",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.04864506098735859,
+   "relative_change": 0.04864506098735859,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "b_D",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.09252650971670393,
+   "relative_change": 0.09252650971670393,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "b_E",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.05742812935008472,
+   "relative_change": 0.05742812935008472,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "b_F",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.09542501205698595,
+   "relative_change": 0.09542501205698595,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "b_G",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.018874087287135494,
+   "relative_change": 0.018874087287135494,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "b_H",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.030967728809950915,
+   "relative_change": 0.030967728809950915,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w16",
+   "name": "b_I",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.013012302324675398,
+   "relative_change": 0.013012302324675398,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_A->B",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.274608334892322,
+   "final_norm": 1.4212474945455122,
+   "relative_change": 0.7576608291934893,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.17394388096815,
+   "spectral_norm": 0.6846792737272921,
+   "init_effective_rank": 14.399041776158397
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_A->C",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8108564991579967,
+   "final_norm": 0.9344473376466391,
+   "relative_change": 1.147063589091576,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 9.118601784696333,
+   "spectral_norm": 0.7253142736220191,
+   "init_effective_rank": 12.480635934335675
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_A->D",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.188344911292681,
+   "final_norm": 1.4149252307624944,
+   "relative_change": 0.8056559176644632,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.782248151706428,
+   "spectral_norm": 0.6532534091722426,
+   "init_effective_rank": 14.284032544254382
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_A->E",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.7756935618162673,
+   "final_norm": 0.9243849138867701,
+   "relative_change": 1.180720981395851,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 10.566243672899457,
+   "spectral_norm": 0.4984267470060798,
+   "init_effective_rank": 12.573872593033716
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_A->F",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.2330587833004047,
+   "final_norm": 1.5511882217125001,
+   "relative_change": 0.8370842088433993,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.109668375407736,
+   "spectral_norm": 0.6770677781996153,
+   "init_effective_rank": 14.917022063089597
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_A->G",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.398087156269372,
+   "final_norm": 3.3888579808321593,
+   "relative_change": 1.3261707613345175,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.25839674488221,
+   "spectral_norm": 1.833319582744732,
+   "init_effective_rank": 14.207185959546356
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_B->A",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.793476502424068,
+   "final_norm": 1.1611118480600584,
+   "relative_change": 1.1793599496596032,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.368412100221631,
+   "spectral_norm": 0.508559227501886,
+   "init_effective_rank": 14.67928380100218
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_B->C",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.8225712629551439,
+   "final_norm": 1.246056449188496,
+   "relative_change": 1.2119664660081118,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.80572784710996,
+   "spectral_norm": 0.6094749564382193,
+   "init_effective_rank": 14.56060963789906
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_B->D",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.2399010292137114,
+   "final_norm": 1.969157824567232,
+   "relative_change": 1.2031873260608406,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 22.491532860135436,
+   "spectral_norm": 0.7236377270731364,
+   "init_effective_rank": 24.09062897931893
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_B->E",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.8110247260497594,
+   "final_norm": 1.223456789801156,
+   "relative_change": 1.2670167060441726,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.317732781972401,
+   "spectral_norm": 0.5443728984979188,
+   "init_effective_rank": 14.66897741353469
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_B->F",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.209728942201875,
+   "final_norm": 1.9883766271318335,
+   "relative_change": 1.3381275676901376,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 22.826326579006,
+   "spectral_norm": 0.767229848691783,
+   "init_effective_rank": 24.122729304686263
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_C->A",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.834926169932647,
+   "final_norm": 0.951400806038397,
+   "relative_change": 0.8891689452450285,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 11.288719129622939,
+   "spectral_norm": 0.6072978408830968,
+   "init_effective_rank": 12.622150013863259
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_C->B",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.2161155388132996,
+   "final_norm": 1.7134048929834838,
+   "relative_change": 1.0150791229222482,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.292384877663423,
+   "spectral_norm": 0.9460075407801387,
+   "init_effective_rank": 14.574361464146754
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_C->D",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.1449752553676462,
+   "final_norm": 1.6124140743485365,
+   "relative_change": 0.997011074302464,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.573586479418923,
+   "spectral_norm": 0.8836786007201544,
+   "init_effective_rank": 14.962941166222874
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_C->E",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8063715776918086,
+   "final_norm": 0.9448139295432202,
+   "relative_change": 1.0766639502834667,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 10.636033265661998,
+   "spectral_norm": 0.5336164086764651,
+   "init_effective_rank": 12.585202188836258
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_C->F",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.2097681734125236,
+   "final_norm": 1.6461378156028927,
+   "relative_change": 0.9558303499307412,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.058507073484193,
+   "spectral_norm": 0.7671044119094743,
+   "init_effective_rank": 14.747963487055397
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_C->H",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.4300824637438088,
+   "final_norm": 3.5099095595441483,
+   "relative_change": 1.168061268051746,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.221649981193174,
+   "spectral_norm": 1.9920713963847072,
+   "init_effective_rank": 14.528055245893553
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_D->A",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.8405432923850605,
+   "final_norm": 1.1841691753475156,
+   "relative_change": 1.1686566621451508,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.263420020651273,
+   "spectral_norm": 0.5289313420638933,
+   "init_effective_rank": 14.500096496260143
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_D->B",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.180326487493292,
+   "final_norm": 2.0386365993677096,
+   "relative_change": 1.4196264664550369,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 22.246737145991307,
+   "spectral_norm": 0.9710098607767991,
+   "init_effective_rank": 24.304281545224907
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_D->C",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.8370833516409347,
+   "final_norm": 1.3093383648676837,
+   "relative_change": 1.2009812359326597,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.784028581580849,
+   "spectral_norm": 0.6494481408533104,
+   "init_effective_rank": 14.680000853809368
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_D->E",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.8258466649634063,
+   "final_norm": 1.1580073238998316,
+   "relative_change": 1.0808396303931296,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.128571165696169,
+   "spectral_norm": 0.48582369527851266,
+   "init_effective_rank": 14.745272390669045
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_D->F",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.2154919761981149,
+   "final_norm": 1.9851975299658988,
+   "relative_change": 1.3128048945329174,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 22.394859589538054,
+   "spectral_norm": 0.8052825102164429,
+   "init_effective_rank": 24.089252155323948
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_E->A",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8259292549726531,
+   "final_norm": 1.1533226524260054,
+   "relative_change": 1.31799003928042,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 11.356148092641057,
+   "spectral_norm": 0.6977622192419238,
+   "init_effective_rank": 12.290475131986467
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_E->B",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.208825481540764,
+   "final_norm": 2.037920986818434,
+   "relative_change": 1.2452602966861397,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.452167169254832,
+   "spectral_norm": 1.1115639789672698,
+   "init_effective_rank": 14.835032959100255
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_E->C",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8110694415002191,
+   "final_norm": 1.0168993472212005,
+   "relative_change": 1.120460824304952,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 11.429883343054616,
+   "spectral_norm": 0.5910439568575728,
+   "init_effective_rank": 12.425465392711365
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_E->D",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.267384514293175,
+   "final_norm": 1.9915200724993911,
+   "relative_change": 1.0910870164731366,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.968020138104176,
+   "spectral_norm": 0.9126780832618895,
+   "init_effective_rank": 14.720981548648979
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_E->F",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.2933466311298858,
+   "final_norm": 2.0529142801970757,
+   "relative_change": 1.1635940099595727,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.486873764354689,
+   "spectral_norm": 1.0578897749293203,
+   "init_effective_rank": 14.55463432474507
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_E->I",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.336998978947105,
+   "final_norm": 4.040072326654466,
+   "relative_change": 1.5192573460330328,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.967506509559998,
+   "spectral_norm": 1.9831434488045583,
+   "init_effective_rank": 13.997302215996386
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_F->A",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.8017709490063196,
+   "final_norm": 1.2363744823597735,
+   "relative_change": 1.241133654719803,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.8591696936422,
+   "spectral_norm": 0.5582709280244214,
+   "init_effective_rank": 14.675241206871492
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_F->B",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.2876142139016584,
+   "final_norm": 2.0931514284643695,
+   "relative_change": 1.3254848692299774,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 22.92863434000569,
+   "spectral_norm": 0.7990269371364744,
+   "init_effective_rank": 24.149968775862337
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_F->C",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.8358662691421854,
+   "final_norm": 1.2649181401618101,
+   "relative_change": 1.1671646572189758,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.632959940556672,
+   "spectral_norm": 0.6170856913275642,
+   "init_effective_rank": 14.623672850509974
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_F->D",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.2109589792399773,
+   "final_norm": 1.909891609420007,
+   "relative_change": 1.2437155098076096,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 22.79239443255472,
+   "spectral_norm": 0.7263109290596435,
+   "init_effective_rank": 23.68159711393866
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_F->E",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.8032463240186132,
+   "final_norm": 1.1817909370439041,
+   "relative_change": 1.1378492346688083,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.183079178198264,
+   "spectral_norm": 0.5141388004918327,
+   "init_effective_rank": 14.432123007859623
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_G->A",
+   "shape": [
+    24,
+    16
+   ],
+   "size": 384,
+   "init_norm": 0.8329152756436342,
+   "final_norm": 1.1886151245205792,
+   "relative_change": 1.2256231939093445,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.609697934865652,
+   "spectral_norm": 0.5518369647673899,
+   "init_effective_rank": 14.30014390785501
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_H->C",
+   "shape": [
+    24,
+    16
+   ],
+   "size": 384,
+   "init_norm": 0.8167645871020479,
+   "final_norm": 1.3082810113016892,
+   "relative_change": 1.3723580713004109,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.559939078314352,
+   "spectral_norm": 0.7010852844436816,
+   "init_effective_rank": 14.204212863119462
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "M_I->E",
+   "shape": [
+    24,
+    16
+   ],
+   "size": 384,
+   "init_norm": 0.8400394356141623,
+   "final_norm": 1.066355604535907,
+   "relative_change": 1.0432789799188404,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.431639623770586,
+   "spectral_norm": 0.5101713550392211,
+   "init_effective_rank": 14.22164628525193
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "b_A",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.04663266027495468,
+   "relative_change": 0.04663266027495468,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "b_B",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.21882739637776277,
+   "relative_change": 0.21882739637776277,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "b_C",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.06741164989904669,
+   "relative_change": 0.06741164989904669,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "b_D",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.1011795881155161,
+   "relative_change": 0.1011795881155161,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "b_E",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.08077012620785316,
+   "relative_change": 0.08077012620785316,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "b_F",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.17349494838139054,
+   "relative_change": 0.17349494838139054,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "b_G",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.019422224464598337,
+   "relative_change": 0.019422224464598337,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "b_H",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.05486177594300241,
+   "relative_change": 0.05486177594300241,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w30",
+   "name": "b_I",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.015313458013048646,
+   "relative_change": 0.015313458013048646,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_A->B",
+   "shape": [
+    16,
+    64
+   ],
+   "size": 1024,
+   "init_norm": 1.7803258906871247,
+   "final_norm": 1.8019314112485805,
+   "relative_change": 0.6436099348623994,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.812956050487253,
+   "spectral_norm": 0.7003696131838594,
+   "init_effective_rank": 15.476149820929416
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_A->C",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.7970469094568073,
+   "final_norm": 0.9611148993851102,
+   "relative_change": 1.2018723404284664,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 9.079993755812549,
+   "spectral_norm": 0.7613968591505483,
+   "init_effective_rank": 12.71389640812406
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_A->D",
+   "shape": [
+    16,
+    64
+   ],
+   "size": 1024,
+   "init_norm": 1.724625592582704,
+   "final_norm": 1.771162383106269,
+   "relative_change": 0.6588029691656079,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.887111527550255,
+   "spectral_norm": 0.715851226212869,
+   "init_effective_rank": 15.428956353807456
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_A->E",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8180579651952763,
+   "final_norm": 0.9857905721432393,
+   "relative_change": 1.2847018088384494,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 9.952338610448358,
+   "spectral_norm": 0.6250883586552413,
+   "init_effective_rank": 11.835625345375826
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_A->F",
+   "shape": [
+    16,
+    64
+   ],
+   "size": 1024,
+   "init_norm": 1.7816498239190146,
+   "final_norm": 1.7223630007740256,
+   "relative_change": 0.6342098848259301,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.759610053887085,
+   "spectral_norm": 0.7069025876771593,
+   "init_effective_rank": 15.465807528166613
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_A->G",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.5904443118413596,
+   "final_norm": 3.424574926111338,
+   "relative_change": 1.3077932405666677,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.575494702965011,
+   "spectral_norm": 1.7582251686469017,
+   "init_effective_rank": 14.046480394647551
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_B->A",
+   "shape": [
+    64,
+    16
+   ],
+   "size": 1024,
+   "init_norm": 0.8255031421123394,
+   "final_norm": 1.3476442632952559,
+   "relative_change": 1.4269536203168018,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.584983038628703,
+   "spectral_norm": 0.6024648725315024,
+   "init_effective_rank": 15.501671926149319
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_B->C",
+   "shape": [
+    64,
+    16
+   ],
+   "size": 1024,
+   "init_norm": 0.8311738524917809,
+   "final_norm": 1.293915450310077,
+   "relative_change": 1.3606467838971703,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.381102808253258,
+   "spectral_norm": 0.6231037065464718,
+   "init_effective_rank": 15.535770141790152
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_B->D",
+   "shape": [
+    64,
+    64
+   ],
+   "size": 4096,
+   "init_norm": 1.7935725831239087,
+   "final_norm": 2.846513618843157,
+   "relative_change": 1.3377182945963972,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 48.398830984572136,
+   "spectral_norm": 0.9414018119153748,
+   "init_effective_rank": 51.43290630048596
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_B->E",
+   "shape": [
+    64,
+    16
+   ],
+   "size": 1024,
+   "init_norm": 0.8249137173592301,
+   "final_norm": 1.3001716624372623,
+   "relative_change": 1.3335821620123804,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.053507427719865,
+   "spectral_norm": 0.5106398272035719,
+   "init_effective_rank": 15.331940405078644
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_B->F",
+   "shape": [
+    64,
+    64
+   ],
+   "size": 4096,
+   "init_norm": 1.7913087210466943,
+   "final_norm": 2.842382807730094,
+   "relative_change": 1.3619057677116106,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 48.42126944250832,
+   "spectral_norm": 0.9899773674707653,
+   "init_effective_rank": 51.7328004984476
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_C->A",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.7815563870175193,
+   "final_norm": 0.8942401809288129,
+   "relative_change": 0.9654809970115249,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 11.158452198366504,
+   "spectral_norm": 0.5456879495064437,
+   "init_effective_rank": 12.996442396561847
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_C->B",
+   "shape": [
+    16,
+    64
+   ],
+   "size": 1024,
+   "init_norm": 1.8510482093087939,
+   "final_norm": 2.259811921515699,
+   "relative_change": 0.7328057755924531,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.376840435043336,
+   "spectral_norm": 1.0546315349348507,
+   "init_effective_rank": 15.517547868208478
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_C->D",
+   "shape": [
+    16,
+    64
+   ],
+   "size": 1024,
+   "init_norm": 1.7997166515053875,
+   "final_norm": 2.18922394167426,
+   "relative_change": 0.7472423601032685,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.437059538520172,
+   "spectral_norm": 1.0683732800904,
+   "init_effective_rank": 15.526282044583642
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_C->E",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.7968705006502029,
+   "final_norm": 0.9938253858420116,
+   "relative_change": 1.1887346191388772,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 10.47098513193775,
+   "spectral_norm": 0.5868089548120095,
+   "init_effective_rank": 12.436929552988145
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_C->F",
+   "shape": [
+    16,
+    64
+   ],
+   "size": 1024,
+   "init_norm": 1.7410593889168269,
+   "final_norm": 2.195934953829127,
+   "relative_change": 0.7746863915422393,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.533157591409392,
+   "spectral_norm": 0.9534025182443713,
+   "init_effective_rank": 15.427921034863221
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_C->H",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.3841480947180247,
+   "final_norm": 3.596855668033758,
+   "relative_change": 1.2305929991737854,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.83736151509108,
+   "spectral_norm": 2.0279497513085922,
+   "init_effective_rank": 13.914519414540797
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_D->A",
+   "shape": [
+    64,
+    16
+   ],
+   "size": 1024,
+   "init_norm": 0.8243537097530768,
+   "final_norm": 1.2668001221386647,
+   "relative_change": 1.3587654166918266,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.763919281900044,
+   "spectral_norm": 0.5270970250312661,
+   "init_effective_rank": 15.284241895397386
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_D->B",
+   "shape": [
+    64,
+    64
+   ],
+   "size": 4096,
+   "init_norm": 1.7817657032007579,
+   "final_norm": 2.7784802639847075,
+   "relative_change": 1.2984531571602125,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 47.471193243711205,
+   "spectral_norm": 0.9979990638216308,
+   "init_effective_rank": 51.24626800212807
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_D->C",
+   "shape": [
+    64,
+    16
+   ],
+   "size": 1024,
+   "init_norm": 0.8149844465745358,
+   "final_norm": 1.2794970498829998,
+   "relative_change": 1.3801834708093388,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.467586662589575,
+   "spectral_norm": 0.5844534733747937,
+   "init_effective_rank": 15.435671188969902
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_D->E",
+   "shape": [
+    64,
+    16
+   ],
+   "size": 1024,
+   "init_norm": 0.8221588833212803,
+   "final_norm": 1.2641035194865051,
+   "relative_change": 1.3450914872759454,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.926655053202683,
+   "spectral_norm": 0.516476160428217,
+   "init_effective_rank": 15.376354641163239
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_D->F",
+   "shape": [
+    64,
+    64
+   ],
+   "size": 4096,
+   "init_norm": 1.7952489951780233,
+   "final_norm": 2.7404947234515102,
+   "relative_change": 1.2900766506442873,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 48.359224218917625,
+   "spectral_norm": 0.8936273918949675,
+   "init_effective_rank": 51.76183576497839
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_E->A",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.803187517129042,
+   "final_norm": 1.1750560582720733,
+   "relative_change": 1.3146445101406203,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 10.392453489625781,
+   "spectral_norm": 0.7118677693481544,
+   "init_effective_rank": 12.362548596146489
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_E->B",
+   "shape": [
+    16,
+    64
+   ],
+   "size": 1024,
+   "init_norm": 1.8207743069125268,
+   "final_norm": 2.648604307872342,
+   "relative_change": 0.9659553478847415,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.037862057972351,
+   "spectral_norm": 1.2730679577195798,
+   "init_effective_rank": 15.289487904327302
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_E->C",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.7561184625169736,
+   "final_norm": 1.0059614759636655,
+   "relative_change": 1.258192090652871,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 10.714255428444522,
+   "spectral_norm": 0.6299338810399633,
+   "init_effective_rank": 12.610134145483505
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_E->D",
+   "shape": [
+    16,
+    64
+   ],
+   "size": 1024,
+   "init_norm": 1.752030648467286,
+   "final_norm": 2.5447297820432966,
+   "relative_change": 0.9747001937047816,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.937530383948209,
+   "spectral_norm": 1.3077453025836838,
+   "init_effective_rank": 15.42810179725821
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_E->F",
+   "shape": [
+    16,
+    64
+   ],
+   "size": 1024,
+   "init_norm": 1.8152488727396219,
+   "final_norm": 2.6198459970256636,
+   "relative_change": 0.980345168845143,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.135727808275686,
+   "spectral_norm": 1.411582295141777,
+   "init_effective_rank": 15.51324546722697
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_E->I",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.4789693605386747,
+   "final_norm": 4.065823125158378,
+   "relative_change": 1.4302651396731005,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.278815697490252,
+   "spectral_norm": 2.0297392119111404,
+   "init_effective_rank": 14.490159458068357
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_F->A",
+   "shape": [
+    64,
+    16
+   ],
+   "size": 1024,
+   "init_norm": 0.8250882645107818,
+   "final_norm": 1.271577507652011,
+   "relative_change": 1.3880328062054703,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.504231250392568,
+   "spectral_norm": 0.5541038195771943,
+   "init_effective_rank": 15.403490977987927
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_F->B",
+   "shape": [
+    64,
+    64
+   ],
+   "size": 4096,
+   "init_norm": 1.778515503046807,
+   "final_norm": 2.7518844941994884,
+   "relative_change": 1.3081539971015181,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 48.61230777363493,
+   "spectral_norm": 0.880132401598423,
+   "init_effective_rank": 51.412613107750936
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_F->C",
+   "shape": [
+    64,
+    16
+   ],
+   "size": 1024,
+   "init_norm": 0.8026265493067408,
+   "final_norm": 1.284479301546099,
+   "relative_change": 1.4190145844567688,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.28193725021429,
+   "spectral_norm": 0.587700115259806,
+   "init_effective_rank": 15.501246149497534
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_F->D",
+   "shape": [
+    64,
+    64
+   ],
+   "size": 4096,
+   "init_norm": 1.7835529109796948,
+   "final_norm": 2.831359469708572,
+   "relative_change": 1.3273579610659736,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 48.084578416328235,
+   "spectral_norm": 1.0210025094611486,
+   "init_effective_rank": 51.35411300409529
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_F->E",
+   "shape": [
+    64,
+    16
+   ],
+   "size": 1024,
+   "init_norm": 0.8314595959928172,
+   "final_norm": 1.2637277269045153,
+   "relative_change": 1.350590958875945,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.779249502933407,
+   "spectral_norm": 0.5480742686536277,
+   "init_effective_rank": 15.421403129435195
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_G->A",
+   "shape": [
+    24,
+    16
+   ],
+   "size": 384,
+   "init_norm": 0.7851460801968145,
+   "final_norm": 1.1767426015167421,
+   "relative_change": 1.3270726829435813,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.901458861769736,
+   "spectral_norm": 0.6113156414605987,
+   "init_effective_rank": 13.99410715611861
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_H->C",
+   "shape": [
+    24,
+    16
+   ],
+   "size": 384,
+   "init_norm": 0.8412809953739652,
+   "final_norm": 1.2417982167751627,
+   "relative_change": 1.2526922534571727,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.869450364860286,
+   "spectral_norm": 0.750324433209899,
+   "init_effective_rank": 14.143833412638786
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "M_I->E",
+   "shape": [
+    24,
+    16
+   ],
+   "size": 384,
+   "init_norm": 0.8290875911125171,
+   "final_norm": 1.0365540047843211,
+   "relative_change": 1.1398571237515938,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.712901799742072,
+   "spectral_norm": 0.4475923120722239,
+   "init_effective_rank": 13.978019214141984
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "b_A",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.03337171556647097,
+   "relative_change": 0.03337171556647097,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "b_B",
+   "shape": [
+    64
+   ],
+   "size": 64,
+   "init_norm": 0.0,
+   "final_norm": 0.086567254711986,
+   "relative_change": 0.086567254711986,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "b_C",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.04686014429055127,
+   "relative_change": 0.04686014429055127,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "b_D",
+   "shape": [
+    64
+   ],
+   "size": 64,
+   "init_norm": 0.0,
+   "final_norm": 0.08732862135280438,
+   "relative_change": 0.08732862135280438,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "b_E",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.039505707289601295,
+   "relative_change": 0.039505707289601295,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "b_F",
+   "shape": [
+    64
+   ],
+   "size": 64,
+   "init_norm": 0.0,
+   "final_norm": 0.15926823264477283,
+   "relative_change": 0.15926823264477283,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "b_G",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.01878808632906611,
+   "relative_change": 0.01878808632906611,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "b_H",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.0293494020946946,
+   "relative_change": 0.0293494020946946,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos-capacity:sum/w64",
+   "name": "b_I",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.017485865932545974,
+   "relative_change": 0.017485865932545974,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  }
+ ],
+ "experiment": "e07b_part_sum",
+ "timestamp": "2026-11-30 15:14:37"
+}

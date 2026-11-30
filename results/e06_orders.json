@@ -1,0 +1,1022 @@
+{
+ "rows": [
+  {
+   "topology": "chain",
+   "order": 0,
+   "n_labelled": 100,
+   "feature_dim": 64,
+   "interlink_nodes": 0,
+   "latent_nmse_test": 0.8609923124313354,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "chain",
+   "order": 0,
+   "n_labelled": 300,
+   "feature_dim": 64,
+   "interlink_nodes": 0,
+   "latent_nmse_test": 0.6031942963600159,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "chain",
+   "order": 0,
+   "n_labelled": 1000,
+   "feature_dim": 64,
+   "interlink_nodes": 0,
+   "latent_nmse_test": 0.40507471561431885,
+   "data_nmse_test": 0.407838112579253
+  },
+  {
+   "topology": "chain",
+   "order": 0,
+   "n_labelled": 3000,
+   "feature_dim": 64,
+   "interlink_nodes": 0,
+   "latent_nmse_test": 0.19548217952251434,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "chain",
+   "order": 0,
+   "n_labelled": 20000,
+   "feature_dim": 64,
+   "interlink_nodes": 0,
+   "latent_nmse_test": 0.04986949637532234,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "chain",
+   "order": 0,
+   "n_labelled": 100000,
+   "feature_dim": 64,
+   "interlink_nodes": 0,
+   "latent_nmse_test": 0.047330934554338455,
+   "data_nmse_test": 0.04744163408087644
+  },
+  {
+   "topology": "chain",
+   "order": 1,
+   "n_labelled": 100,
+   "feature_dim": 112,
+   "interlink_nodes": 3,
+   "latent_nmse_test": 0.914138674736023,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "chain",
+   "order": 1,
+   "n_labelled": 300,
+   "feature_dim": 112,
+   "interlink_nodes": 3,
+   "latent_nmse_test": 0.6106618642807007,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "chain",
+   "order": 1,
+   "n_labelled": 1000,
+   "feature_dim": 112,
+   "interlink_nodes": 3,
+   "latent_nmse_test": 0.40550240874290466,
+   "data_nmse_test": 0.41251278669985203
+  },
+  {
+   "topology": "chain",
+   "order": 1,
+   "n_labelled": 3000,
+   "feature_dim": 112,
+   "interlink_nodes": 3,
+   "latent_nmse_test": 0.2035513073205948,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "chain",
+   "order": 1,
+   "n_labelled": 20000,
+   "feature_dim": 112,
+   "interlink_nodes": 3,
+   "latent_nmse_test": 0.05287477374076843,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "chain",
+   "order": 1,
+   "n_labelled": 100000,
+   "feature_dim": 112,
+   "interlink_nodes": 3,
+   "latent_nmse_test": 0.048006996512413025,
+   "data_nmse_test": 0.04779193421017911
+  },
+  {
+   "topology": "chain",
+   "order": 2,
+   "n_labelled": 100,
+   "feature_dim": 144,
+   "interlink_nodes": 5,
+   "latent_nmse_test": 0.8993709087371826,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "chain",
+   "order": 2,
+   "n_labelled": 300,
+   "feature_dim": 144,
+   "interlink_nodes": 5,
+   "latent_nmse_test": 0.6138994693756104,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "chain",
+   "order": 2,
+   "n_labelled": 1000,
+   "feature_dim": 144,
+   "interlink_nodes": 5,
+   "latent_nmse_test": 0.3960368037223816,
+   "data_nmse_test": 0.40071586151684263
+  },
+  {
+   "topology": "chain",
+   "order": 2,
+   "n_labelled": 3000,
+   "feature_dim": 144,
+   "interlink_nodes": 5,
+   "latent_nmse_test": 0.19267840683460236,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "chain",
+   "order": 2,
+   "n_labelled": 20000,
+   "feature_dim": 144,
+   "interlink_nodes": 5,
+   "latent_nmse_test": 0.05000011622905731,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "chain",
+   "order": 2,
+   "n_labelled": 100000,
+   "feature_dim": 144,
+   "interlink_nodes": 5,
+   "latent_nmse_test": 0.04758388176560402,
+   "data_nmse_test": 0.04770784758809993
+  },
+  {
+   "topology": "chain",
+   "order": 3,
+   "n_labelled": 100,
+   "feature_dim": 160,
+   "interlink_nodes": 6,
+   "latent_nmse_test": 0.860183596611023,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "chain",
+   "order": 3,
+   "n_labelled": 300,
+   "feature_dim": 160,
+   "interlink_nodes": 6,
+   "latent_nmse_test": 0.6117188334465027,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "chain",
+   "order": 3,
+   "n_labelled": 1000,
+   "feature_dim": 160,
+   "interlink_nodes": 6,
+   "latent_nmse_test": 0.394741952419281,
+   "data_nmse_test": 0.3994385875744937
+  },
+  {
+   "topology": "chain",
+   "order": 3,
+   "n_labelled": 3000,
+   "feature_dim": 160,
+   "interlink_nodes": 6,
+   "latent_nmse_test": 0.19340573251247406,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "chain",
+   "order": 3,
+   "n_labelled": 20000,
+   "feature_dim": 160,
+   "interlink_nodes": 6,
+   "latent_nmse_test": 0.04942464828491211,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "chain",
+   "order": 3,
+   "n_labelled": 100000,
+   "feature_dim": 160,
+   "interlink_nodes": 6,
+   "latent_nmse_test": 0.04475200176239014,
+   "data_nmse_test": 0.04518179186280623
+  },
+  {
+   "topology": "ring",
+   "order": 0,
+   "n_labelled": 100,
+   "feature_dim": 64,
+   "interlink_nodes": 0,
+   "latent_nmse_test": 0.8609923124313354,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "ring",
+   "order": 0,
+   "n_labelled": 300,
+   "feature_dim": 64,
+   "interlink_nodes": 0,
+   "latent_nmse_test": 0.6031942963600159,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "ring",
+   "order": 0,
+   "n_labelled": 1000,
+   "feature_dim": 64,
+   "interlink_nodes": 0,
+   "latent_nmse_test": 0.40507471561431885,
+   "data_nmse_test": 0.407838112579253
+  },
+  {
+   "topology": "ring",
+   "order": 0,
+   "n_labelled": 3000,
+   "feature_dim": 64,
+   "interlink_nodes": 0,
+   "latent_nmse_test": 0.19548217952251434,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "ring",
+   "order": 0,
+   "n_labelled": 20000,
+   "feature_dim": 64,
+   "interlink_nodes": 0,
+   "latent_nmse_test": 0.04986949637532234,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "ring",
+   "order": 0,
+   "n_labelled": 100000,
+   "feature_dim": 64,
+   "interlink_nodes": 0,
+   "latent_nmse_test": 0.047330934554338455,
+   "data_nmse_test": 0.04744163408087644
+  },
+  {
+   "topology": "ring",
+   "order": 1,
+   "n_labelled": 100,
+   "feature_dim": 128,
+   "interlink_nodes": 4,
+   "latent_nmse_test": 0.9034895896911621,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "ring",
+   "order": 1,
+   "n_labelled": 300,
+   "feature_dim": 128,
+   "interlink_nodes": 4,
+   "latent_nmse_test": 0.608453094959259,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "ring",
+   "order": 1,
+   "n_labelled": 1000,
+   "feature_dim": 128,
+   "interlink_nodes": 4,
+   "latent_nmse_test": 0.40617161989212036,
+   "data_nmse_test": 0.40793958410937153
+  },
+  {
+   "topology": "ring",
+   "order": 1,
+   "n_labelled": 3000,
+   "feature_dim": 128,
+   "interlink_nodes": 4,
+   "latent_nmse_test": 0.20270609855651855,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "ring",
+   "order": 1,
+   "n_labelled": 20000,
+   "feature_dim": 128,
+   "interlink_nodes": 4,
+   "latent_nmse_test": 0.04826970025897026,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "ring",
+   "order": 1,
+   "n_labelled": 100000,
+   "feature_dim": 128,
+   "interlink_nodes": 4,
+   "latent_nmse_test": 0.04786150902509689,
+   "data_nmse_test": 0.047903567508928054
+  },
+  {
+   "topology": "ring",
+   "order": 2,
+   "n_labelled": 100,
+   "feature_dim": 192,
+   "interlink_nodes": 8,
+   "latent_nmse_test": 0.8824125528335571,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "ring",
+   "order": 2,
+   "n_labelled": 300,
+   "feature_dim": 192,
+   "interlink_nodes": 8,
+   "latent_nmse_test": 0.6044999957084656,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "ring",
+   "order": 2,
+   "n_labelled": 1000,
+   "feature_dim": 192,
+   "interlink_nodes": 8,
+   "latent_nmse_test": 0.38778242468833923,
+   "data_nmse_test": 0.3911780456262053
+  },
+  {
+   "topology": "ring",
+   "order": 2,
+   "n_labelled": 3000,
+   "feature_dim": 192,
+   "interlink_nodes": 8,
+   "latent_nmse_test": 0.17924374341964722,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "ring",
+   "order": 2,
+   "n_labelled": 20000,
+   "feature_dim": 192,
+   "interlink_nodes": 8,
+   "latent_nmse_test": 0.05017559230327606,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "ring",
+   "order": 2,
+   "n_labelled": 100000,
+   "feature_dim": 192,
+   "interlink_nodes": 8,
+   "latent_nmse_test": 0.04688963294029236,
+   "data_nmse_test": 0.04688474343866339
+  },
+  {
+   "topology": "ring",
+   "order": 3,
+   "n_labelled": 100,
+   "feature_dim": 256,
+   "interlink_nodes": 12,
+   "latent_nmse_test": 0.8933443427085876,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "ring",
+   "order": 3,
+   "n_labelled": 300,
+   "feature_dim": 256,
+   "interlink_nodes": 12,
+   "latent_nmse_test": 0.5960756540298462,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "ring",
+   "order": 3,
+   "n_labelled": 1000,
+   "feature_dim": 256,
+   "interlink_nodes": 12,
+   "latent_nmse_test": 0.37835514545440674,
+   "data_nmse_test": 0.3816034774752256
+  },
+  {
+   "topology": "ring",
+   "order": 3,
+   "n_labelled": 3000,
+   "feature_dim": 256,
+   "interlink_nodes": 12,
+   "latent_nmse_test": 0.17048589885234833,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "ring",
+   "order": 3,
+   "n_labelled": 20000,
+   "feature_dim": 256,
+   "interlink_nodes": 12,
+   "latent_nmse_test": 0.04756058752536774,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "ring",
+   "order": 3,
+   "n_labelled": 100000,
+   "feature_dim": 256,
+   "interlink_nodes": 12,
+   "latent_nmse_test": 0.043563149869441986,
+   "data_nmse_test": 0.04420689549146063
+  },
+  {
+   "topology": "complete",
+   "order": 0,
+   "n_labelled": 100,
+   "feature_dim": 64,
+   "interlink_nodes": 0,
+   "latent_nmse_test": 0.8609923124313354,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "complete",
+   "order": 0,
+   "n_labelled": 300,
+   "feature_dim": 64,
+   "interlink_nodes": 0,
+   "latent_nmse_test": 0.6031942963600159,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "complete",
+   "order": 0,
+   "n_labelled": 1000,
+   "feature_dim": 64,
+   "interlink_nodes": 0,
+   "latent_nmse_test": 0.40507471561431885,
+   "data_nmse_test": 0.407838112579253
+  },
+  {
+   "topology": "complete",
+   "order": 0,
+   "n_labelled": 3000,
+   "feature_dim": 64,
+   "interlink_nodes": 0,
+   "latent_nmse_test": 0.19548217952251434,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "complete",
+   "order": 0,
+   "n_labelled": 20000,
+   "feature_dim": 64,
+   "interlink_nodes": 0,
+   "latent_nmse_test": 0.04986949637532234,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "complete",
+   "order": 0,
+   "n_labelled": 100000,
+   "feature_dim": 64,
+   "interlink_nodes": 0,
+   "latent_nmse_test": 0.047330934554338455,
+   "data_nmse_test": 0.04744163408087644
+  },
+  {
+   "topology": "complete",
+   "order": 1,
+   "n_labelled": 100,
+   "feature_dim": 160,
+   "interlink_nodes": 6,
+   "latent_nmse_test": 0.8788862824440002,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "complete",
+   "order": 1,
+   "n_labelled": 300,
+   "feature_dim": 160,
+   "interlink_nodes": 6,
+   "latent_nmse_test": 0.6168721914291382,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "complete",
+   "order": 1,
+   "n_labelled": 1000,
+   "feature_dim": 160,
+   "interlink_nodes": 6,
+   "latent_nmse_test": 0.3997787833213806,
+   "data_nmse_test": 0.4048285921369501
+  },
+  {
+   "topology": "complete",
+   "order": 1,
+   "n_labelled": 3000,
+   "feature_dim": 160,
+   "interlink_nodes": 6,
+   "latent_nmse_test": 0.17099525034427643,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "complete",
+   "order": 1,
+   "n_labelled": 20000,
+   "feature_dim": 160,
+   "interlink_nodes": 6,
+   "latent_nmse_test": 0.04658281058073044,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "complete",
+   "order": 1,
+   "n_labelled": 100000,
+   "feature_dim": 160,
+   "interlink_nodes": 6,
+   "latent_nmse_test": 0.04378553107380867,
+   "data_nmse_test": 0.04466317819937105
+  },
+  {
+   "topology": "complete",
+   "order": 2,
+   "n_labelled": 100,
+   "feature_dim": 352,
+   "interlink_nodes": 18,
+   "latent_nmse_test": 0.8810709118843079,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "complete",
+   "order": 2,
+   "n_labelled": 300,
+   "feature_dim": 352,
+   "interlink_nodes": 18,
+   "latent_nmse_test": 0.611507773399353,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "complete",
+   "order": 2,
+   "n_labelled": 1000,
+   "feature_dim": 352,
+   "interlink_nodes": 18,
+   "latent_nmse_test": 0.37464097142219543,
+   "data_nmse_test": 0.377339190231261
+  },
+  {
+   "topology": "complete",
+   "order": 2,
+   "n_labelled": 3000,
+   "feature_dim": 352,
+   "interlink_nodes": 18,
+   "latent_nmse_test": 0.14997854828834534,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "complete",
+   "order": 2,
+   "n_labelled": 20000,
+   "feature_dim": 352,
+   "interlink_nodes": 18,
+   "latent_nmse_test": 0.044440627098083496,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "complete",
+   "order": 2,
+   "n_labelled": 100000,
+   "feature_dim": 352,
+   "interlink_nodes": 18,
+   "latent_nmse_test": 0.04109932482242584,
+   "data_nmse_test": 0.04225593055304621
+  },
+  {
+   "topology": "complete",
+   "order": 3,
+   "n_labelled": 100,
+   "feature_dim": 736,
+   "interlink_nodes": 42,
+   "latent_nmse_test": 0.8661104440689087,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "complete",
+   "order": 3,
+   "n_labelled": 300,
+   "feature_dim": 736,
+   "interlink_nodes": 42,
+   "latent_nmse_test": 0.5847284197807312,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "complete",
+   "order": 3,
+   "n_labelled": 1000,
+   "feature_dim": 736,
+   "interlink_nodes": 42,
+   "latent_nmse_test": 0.3605266511440277,
+   "data_nmse_test": 0.3684946786143824
+  },
+  {
+   "topology": "complete",
+   "order": 3,
+   "n_labelled": 3000,
+   "feature_dim": 736,
+   "interlink_nodes": 42,
+   "latent_nmse_test": 0.15255789458751678,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "complete",
+   "order": 3,
+   "n_labelled": 20000,
+   "feature_dim": 736,
+   "interlink_nodes": 42,
+   "latent_nmse_test": 0.045663055032491684,
+   "data_nmse_test": null
+  },
+  {
+   "topology": "complete",
+   "order": 3,
+   "n_labelled": 100000,
+   "feature_dim": 736,
+   "interlink_nodes": 42,
+   "latent_nmse_test": 0.042385805398225784,
+   "data_nmse_test": 0.04405328803625893
+  }
+ ],
+ "hierarchies": {
+  "chain": {
+   "nodes_per_order": [
+    4,
+    3,
+    2,
+    1
+   ],
+   "fit_seconds": 47.53522062301636,
+   "recon_by_order": {
+    "1": 0.009685511235147715,
+    "2": 0.01171501586213708,
+    "3": 0.011120731011033058
+   }
+  },
+  "ring": {
+   "nodes_per_order": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "fit_seconds": 89.01562309265137,
+   "recon_by_order": {
+    "1": 0.009068214101716876,
+    "2": 0.011837047059088945,
+    "3": 0.010727590648457408
+   }
+  },
+  "complete": {
+   "nodes_per_order": [
+    4,
+    6,
+    12,
+    24
+   ],
+   "fit_seconds": 261.86829471588135,
+   "recon_by_order": {
+    "1": 0.009411745006218553,
+    "2": 0.011886689268673459,
+    "3": 0.01017802495819827
+   }
+  }
+ },
+ "line_graph_growth": {
+  "2": [
+   {
+    "order": 0,
+    "vertices": 2,
+    "undirected_edges": 1,
+    "degree": 1,
+    "complete": true,
+    "directed_links": 2
+   },
+   {
+    "order": 1,
+    "vertices": 1,
+    "undirected_edges": 0,
+    "degree": 0,
+    "complete": true,
+    "directed_links": 0
+   },
+   {
+    "order": 2,
+    "vertices": 0,
+    "undirected_edges": 0,
+    "degree": 0,
+    "complete": true,
+    "directed_links": 0
+   }
+  ],
+  "3": [
+   {
+    "order": 0,
+    "vertices": 3,
+    "undirected_edges": 3,
+    "degree": 2,
+    "complete": true,
+    "directed_links": 6
+   },
+   {
+    "order": 1,
+    "vertices": 3,
+    "undirected_edges": 3,
+    "degree": 2,
+    "complete": true,
+    "directed_links": 6
+   },
+   {
+    "order": 2,
+    "vertices": 3,
+    "undirected_edges": 3,
+    "degree": 2,
+    "complete": true,
+    "directed_links": 6
+   },
+   {
+    "order": 3,
+    "vertices": 3,
+    "undirected_edges": 3,
+    "degree": 2,
+    "complete": true,
+    "directed_links": 6
+   },
+   {
+    "order": 4,
+    "vertices": 3,
+    "undirected_edges": 3,
+    "degree": 2,
+    "complete": true,
+    "directed_links": 6
+   },
+   {
+    "order": 5,
+    "vertices": 3,
+    "undirected_edges": 3,
+    "degree": 2,
+    "complete": true,
+    "directed_links": 6
+   },
+   {
+    "order": 6,
+    "vertices": 3,
+    "undirected_edges": 3,
+    "degree": 2,
+    "complete": true,
+    "directed_links": 6
+   }
+  ],
+  "4": [
+   {
+    "order": 0,
+    "vertices": 4,
+    "undirected_edges": 6,
+    "degree": 3,
+    "complete": true,
+    "directed_links": 12
+   },
+   {
+    "order": 1,
+    "vertices": 6,
+    "undirected_edges": 12,
+    "degree": 4,
+    "complete": false,
+    "directed_links": 24
+   },
+   {
+    "order": 2,
+    "vertices": 12,
+    "undirected_edges": 36,
+    "degree": 6,
+    "complete": false,
+    "directed_links": 72
+   },
+   {
+    "order": 3,
+    "vertices": 36,
+    "undirected_edges": 180,
+    "degree": 10,
+    "complete": false,
+    "directed_links": 360
+   },
+   {
+    "order": 4,
+    "vertices": 180,
+    "undirected_edges": 1620,
+    "degree": 18,
+    "complete": false,
+    "directed_links": 3240
+   },
+   {
+    "order": 5,
+    "vertices": 1620,
+    "undirected_edges": 27540,
+    "degree": 34,
+    "complete": false,
+    "directed_links": 55080
+   },
+   {
+    "order": 6,
+    "vertices": 27540,
+    "undirected_edges": 908820,
+    "degree": 66,
+    "complete": false,
+    "directed_links": 1817640
+   }
+  ],
+  "5": [
+   {
+    "order": 0,
+    "vertices": 5,
+    "undirected_edges": 10,
+    "degree": 4,
+    "complete": true,
+    "directed_links": 20
+   },
+   {
+    "order": 1,
+    "vertices": 10,
+    "undirected_edges": 30,
+    "degree": 6,
+    "complete": false,
+    "directed_links": 60
+   },
+   {
+    "order": 2,
+    "vertices": 30,
+    "undirected_edges": 150,
+    "degree": 10,
+    "complete": false,
+    "directed_links": 300
+   },
+   {
+    "order": 3,
+    "vertices": 150,
+    "undirected_edges": 1350,
+    "degree": 18,
+    "complete": false,
+    "directed_links": 2700
+   },
+   {
+    "order": 4,
+    "vertices": 1350,
+    "undirected_edges": 22950,
+    "degree": 34,
+    "complete": false,
+    "directed_links": 45900
+   },
+   {
+    "order": 5,
+    "vertices": 22950,
+    "undirected_edges": 757350,
+    "degree": 66,
+    "complete": false,
+    "directed_links": 1514700
+   },
+   {
+    "order": 6,
+    "vertices": 757350,
+    "undirected_edges": 49227750,
+    "degree": 130,
+    "complete": false,
+    "directed_links": 98455500
+   }
+  ],
+  "6": [
+   {
+    "order": 0,
+    "vertices": 6,
+    "undirected_edges": 15,
+    "degree": 5,
+    "complete": true,
+    "directed_links": 30
+   },
+   {
+    "order": 1,
+    "vertices": 15,
+    "undirected_edges": 60,
+    "degree": 8,
+    "complete": false,
+    "directed_links": 120
+   },
+   {
+    "order": 2,
+    "vertices": 60,
+    "undirected_edges": 420,
+    "degree": 14,
+    "complete": false,
+    "directed_links": 840
+   },
+   {
+    "order": 3,
+    "vertices": 420,
+    "undirected_edges": 5460,
+    "degree": 26,
+    "complete": false,
+    "directed_links": 10920
+   },
+   {
+    "order": 4,
+    "vertices": 5460,
+    "undirected_edges": 136500,
+    "degree": 50,
+    "complete": false,
+    "directed_links": 273000
+   },
+   {
+    "order": 5,
+    "vertices": 136500,
+    "undirected_edges": 6688500,
+    "degree": 98,
+    "complete": false,
+    "directed_links": 13377000
+   },
+   {
+    "order": 6,
+    "vertices": 6688500,
+    "undirected_edges": 648784500,
+    "degree": 194,
+    "complete": false,
+    "directed_links": 1297569000
+   }
+  ],
+  "7": [
+   {
+    "order": 0,
+    "vertices": 7,
+    "undirected_edges": 21,
+    "degree": 6,
+    "complete": true,
+    "directed_links": 42
+   },
+   {
+    "order": 1,
+    "vertices": 21,
+    "undirected_edges": 105,
+    "degree": 10,
+    "complete": false,
+    "directed_links": 210
+   },
+   {
+    "order": 2,
+    "vertices": 105,
+    "undirected_edges": 945,
+    "degree": 18,
+    "complete": false,
+    "directed_links": 1890
+   },
+   {
+    "order": 3,
+    "vertices": 945,
+    "undirected_edges": 16065,
+    "degree": 34,
+    "complete": false,
+    "directed_links": 32130
+   },
+   {
+    "order": 4,
+    "vertices": 16065,
+    "undirected_edges": 530145,
+    "degree": 66,
+    "complete": false,
+    "directed_links": 1060290
+   },
+   {
+    "order": 5,
+    "vertices": 530145,
+    "undirected_edges": 34459425,
+    "degree": 130,
+    "complete": false,
+    "directed_links": 68918850
+   },
+   {
+    "order": 6,
+    "vertices": 34459425,
+    "undirected_edges": 4445265825,
+    "degree": 258,
+    "complete": false,
+    "directed_links": 8890531650
+   }
+  ]
+ },
+ "explicit_construction_verified": {
+  "2": true,
+  "3": true,
+  "4": true,
+  "5": true
+ },
+ "experiment": "e06_orders",
+ "timestamp": "2026-11-30 14:04:30"
+}

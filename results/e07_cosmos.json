@@ -1,0 +1,8347 @@
+{
+ "results": {
+  "derivatives": {
+   "fd_max_abs_error": 6.42804426088375e-11,
+   "fd_max_abs_grad": 0.00862837445936293,
+   "jvp_vs_adjoint_abs_error": 9.035341919094719e-13,
+   "jvp_value": -0.05206901513264568,
+   "adjoint_value": -0.05206901513174215,
+   "forward_iterations": 29,
+   "adjoint_iterations": 26,
+   "inner_convergence_iterations": 28,
+   "spectral_radius": 0.4001662888870666,
+   "worm": [
+    {
+     "loops": true,
+     "length": 2,
+     "cosine": 0.9147964399517693,
+     "rel_error": 0.40239434308457117,
+     "updates": 3
+    },
+    {
+     "loops": true,
+     "length": 4,
+     "cosine": 0.9180884669155835,
+     "rel_error": 0.3950462480070533,
+     "updates": 5
+    },
+    {
+     "loops": true,
+     "length": 8,
+     "cosine": 0.9546894429151163,
+     "rel_error": 0.29081021662559375,
+     "updates": 8
+    },
+    {
+     "loops": true,
+     "length": 16,
+     "cosine": 0.9843415434279185,
+     "rel_error": 0.16290551667686545,
+     "updates": 14
+    },
+    {
+     "loops": true,
+     "length": 32,
+     "cosine": 0.9965164622833568,
+     "rel_error": 0.07001966458220885,
+     "updates": 23
+    },
+    {
+     "loops": true,
+     "length": 64,
+     "cosine": 0.998415959113871,
+     "rel_error": 0.03474707675770685,
+     "updates": 47
+    },
+    {
+     "loops": true,
+     "length": 128,
+     "cosine": 0.9999528121084031,
+     "rel_error": 0.006837796724379661,
+     "updates": 82
+    },
+    {
+     "loops": true,
+     "length": 256,
+     "cosine": 0.9999998428781446,
+     "rel_error": 0.0002348985501166265,
+     "updates": 160
+    },
+    {
+     "loops": false,
+     "length": 2,
+     "cosine": 0.9147964399517693,
+     "rel_error": 0.40239434308457117,
+     "updates": 3
+    },
+    {
+     "loops": false,
+     "length": 4,
+     "cosine": 0.9256330284506439,
+     "rel_error": 0.37601300710363245,
+     "updates": 4
+    },
+    {
+     "loops": false,
+     "length": 8,
+     "cosine": 0.9491939716294366,
+     "rel_error": 0.29265338414839553,
+     "updates": 4
+    },
+    {
+     "loops": false,
+     "length": 16,
+     "cosine": 0.9491939716294366,
+     "rel_error": 0.29265338414839553,
+     "updates": 4
+    },
+    {
+     "loops": false,
+     "length": 32,
+     "cosine": 0.9491939716294366,
+     "rel_error": 0.29265338414839553,
+     "updates": 4
+    },
+    {
+     "loops": false,
+     "length": 64,
+     "cosine": 0.9491939716294366,
+     "rel_error": 0.29265338414839553,
+     "updates": 4
+    },
+    {
+     "loops": false,
+     "length": 128,
+     "cosine": 0.9491939716294366,
+     "rel_error": 0.29265338414839553,
+     "updates": 4
+    },
+    {
+     "loops": false,
+     "length": 256,
+     "cosine": 0.9491939716294366,
+     "rel_error": 0.29265338414839553,
+     "updates": 4
+    }
+   ]
+  },
+  "latent_relaxation": [
+   {
+    "relax_steps": 0,
+    "energy": 1.844532094214295,
+    "grad_norm_into_latent": 4.574440722296273e-14,
+    "grad_norm_into_data": 0.3034660698188948
+   },
+   {
+    "relax_steps": 1,
+    "energy": 1.7840454253618694,
+    "grad_norm_into_latent": 0.01656651360657141,
+    "grad_norm_into_data": 0.3007505100323961
+   },
+   {
+    "relax_steps": 3,
+    "energy": 1.7497090191566087,
+    "grad_norm_into_latent": 0.032994739018408534,
+    "grad_norm_into_data": 0.30164033015668007
+   },
+   {
+    "relax_steps": 10,
+    "energy": 1.7369758559288153,
+    "grad_norm_into_latent": 0.04568898495955272,
+    "grad_norm_into_data": 0.30399793139603387
+   },
+   {
+    "relax_steps": 30,
+    "energy": 1.7358988234209884,
+    "grad_norm_into_latent": 0.04819452207464695,
+    "grad_norm_into_data": 0.3048547239535286
+   }
+  ],
+  "linear": {
+   "closed_form_max_abs_diff": 1.741162769519633e-12,
+   "mean_code_nmse": 0.8723673933600353,
+   "history": [
+    0.8800916182702784,
+    0.8764553602489121,
+    0.8802914662768403,
+    0.8779394697534385
+   ]
+  },
+  "symbolic": {
+   "counts": {
+    "doc_exact": {
+     "nodes": 9,
+     "matrices": 36,
+     "node_equations": 9,
+     "sensitivity_equations": 324,
+     "sensitivity_terms": 1296,
+     "loss_derivatives_per_target": 36,
+     "written_sensitivities": 324,
+     "characters": 128594
+    },
+    "first_order_n3": {
+     "nodes": 6,
+     "matrices": 30,
+     "node_equations": 6,
+     "sensitivity_equations": 180,
+     "sensitivity_terms": 900,
+     "loss_derivatives_per_target": 30,
+     "written_sensitivities": 180,
+     "characters": 91796
+    },
+    "first_order_n4": {
+     "nodes": 10,
+     "matrices": 90,
+     "node_equations": 10,
+     "sensitivity_equations": 900,
+     "sensitivity_terms": 8100,
+     "loss_derivatives_per_target": 90,
+     "written_sensitivities": 60,
+     "characters": 62074
+    },
+    "first_order_n5": {
+     "nodes": 15,
+     "matrices": 210,
+     "node_equations": 15,
+     "sensitivity_equations": 3150,
+     "sensitivity_terms": 44100,
+     "loss_derivatives_per_target": 210,
+     "written_sensitivities": 60,
+     "characters": 91934
+    },
+    "first_order_n6": {
+     "nodes": 21,
+     "matrices": 420,
+     "node_equations": 21,
+     "sensitivity_equations": 8820,
+     "sensitivity_terms": 176400,
+     "loss_derivatives_per_target": 420,
+     "written_sensitivities": 63,
+     "characters": 136953
+    },
+    "first_order_n7": {
+     "nodes": 28,
+     "matrices": 756,
+     "node_equations": 28,
+     "sensitivity_equations": 21168,
+     "sensitivity_terms": 571536,
+     "loss_derivatives_per_target": 756,
+     "written_sensitivities": 84,
+     "characters": 236239
+    },
+    "second_order_n3": {
+     "nodes": 9,
+     "matrices": 72,
+     "node_equations": 9,
+     "sensitivity_equations": 648,
+     "sensitivity_terms": 5184,
+     "loss_derivatives_per_target": 72,
+     "written_sensitivities": 648,
+     "characters": 596337
+    }
+   },
+   "family": [
+    {
+     "data_nodes": 3,
+     "nodes": 6,
+     "matrices": 30,
+     "node_equations": 6,
+     "sensitivity_equations": 180,
+     "sensitivity_terms": 900,
+     "loss_derivatives_per_target": 30
+    },
+    {
+     "data_nodes": 4,
+     "nodes": 10,
+     "matrices": 90,
+     "node_equations": 10,
+     "sensitivity_equations": 900,
+     "sensitivity_terms": 8100,
+     "loss_derivatives_per_target": 90
+    },
+    {
+     "data_nodes": 5,
+     "nodes": 15,
+     "matrices": 210,
+     "node_equations": 15,
+     "sensitivity_equations": 3150,
+     "sensitivity_terms": 44100,
+     "loss_derivatives_per_target": 210
+    },
+    {
+     "data_nodes": 6,
+     "nodes": 21,
+     "matrices": 420,
+     "node_equations": 21,
+     "sensitivity_equations": 8820,
+     "sensitivity_terms": 176400,
+     "loss_derivatives_per_target": 420
+    },
+    {
+     "data_nodes": 7,
+     "nodes": 28,
+     "matrices": 756,
+     "node_equations": 28,
+     "sensitivity_equations": 21168,
+     "sensitivity_terms": 571536,
+     "loss_derivatives_per_target": 756
+    }
+   ]
+  }
+ },
+ "final": {
+  "concat/implicit": {
+   "code_nmse_loo": {
+    "C+E": {
+     "A": 0.6629340294749007,
+     "G": 0.8186170858909383
+    },
+    "A+E": {
+     "C": 0.5258853019887525,
+     "H": 0.8377909136365638
+    },
+    "A+C": {
+     "E": 0.5138520539877548,
+     "I": 0.7690872290011781
+    }
+   },
+   "mean_code_nmse": 0.6880277689966814,
+   "data_nmse": {
+    "D1": 0.6903120020458942,
+    "D2": 0.5159821236326176,
+    "D5": 0.49815253686584415
+   },
+   "seconds": 116.41484498977661,
+   "fallbacks": 0,
+   "solver_iterations": 46.333333333333336,
+   "converged_fraction": 1.0,
+   "final_spectral_radius": 0.897865313358555,
+   "params": 4458
+  },
+  "concat/worm": {
+   "code_nmse_loo": {
+    "C+E": {
+     "A": 0.6636373788989868,
+     "G": 0.8179998580821384
+    },
+    "A+E": {
+     "C": 0.5233425533596975,
+     "H": 0.8288852863501703
+    },
+    "A+C": {
+     "E": 0.5049952506123235,
+     "I": 0.7627656475375522
+    }
+   },
+   "mean_code_nmse": 0.6836043291401448,
+   "data_nmse": {
+    "D1": 0.6917701463925972,
+    "D2": 0.5149367895601286,
+    "D5": 0.4869443353898406
+   },
+   "seconds": 40.10754466056824,
+   "fallbacks": 0,
+   "solver_iterations": 22.333333333333332,
+   "converged_fraction": 1.0,
+   "final_spectral_radius": 0.9563489816459285,
+   "params": 4458
+  },
+  "concat/worm_loopless": {
+   "code_nmse_loo": {
+    "C+E": {
+     "A": 0.7492775644600445,
+     "G": 0.8239915741280907
+    },
+    "A+E": {
+     "C": 0.604356321061214,
+     "H": 0.8304012813575901
+    },
+    "A+C": {
+     "E": 0.5962662662981293,
+     "I": 0.7753511205649554
+    }
+   },
+   "mean_code_nmse": 0.7299406879783371,
+   "data_nmse": {
+    "D1": 0.7884106624583176,
+    "D2": 0.557014168723829,
+    "D5": 0.5454522256614731
+   },
+   "seconds": 21.85950469970703,
+   "fallbacks": 0,
+   "solver_iterations": 17.333333333333332,
+   "converged_fraction": 1.0,
+   "final_spectral_radius": 0.9735909273028591,
+   "params": 4458
+  },
+  "concat/unrolled": {
+   "code_nmse_loo": {
+    "C+E": {
+     "A": 0.6629472918057315,
+     "G": 0.8186151386603902
+    },
+    "A+E": {
+     "C": 0.5258464656543371,
+     "H": 0.8369345030902116
+    },
+    "A+C": {
+     "E": 0.507603499487591,
+     "I": 0.7658130109075851
+    }
+   },
+   "mean_code_nmse": 0.6862933182676411,
+   "data_nmse": {
+    "D1": 0.689154072574633,
+    "D2": 0.5179402347892313,
+    "D5": 0.4913214107837932
+   },
+   "seconds": 26.07123327255249,
+   "fallbacks": 0,
+   "solver_iterations": 30.333333333333332,
+   "converged_fraction": 1.0,
+   "final_spectral_radius": 0.9764029301458155,
+   "params": 4458
+  },
+  "concat/starprop": {
+   "code_nmse_loo": {
+    "C+E": {
+     "A": 1.4276424131790226,
+     "G": 1.2751267660235968
+    },
+    "A+E": {
+     "C": 0.9785877804470491,
+     "H": 1.0246129300231246
+    },
+    "A+C": {
+     "E": 0.7818321167483961,
+     "I": 0.9794825896435941
+    }
+   },
+   "mean_code_nmse": 1.0778807660107972,
+   "data_nmse": {
+    "D1": 1.2157847020920887,
+    "D2": 0.8224656538497881,
+    "D5": 0.8900917904583256
+   },
+   "seconds": 106.18837308883667,
+   "fallbacks": 0,
+   "solver_iterations": 326.0,
+   "converged_fraction": 0.3333333333333333,
+   "final_spectral_radius": 1.0176089303009899,
+   "params": 4458
+  },
+  "concat/consistency": {
+   "code_nmse_loo": {
+    "C+E": {
+     "A": 1.4091940289826936,
+     "G": 1.2628064407677815
+    },
+    "A+E": {
+     "C": 0.9918349970765804,
+     "H": 1.028008151110965
+    },
+    "A+C": {
+     "E": 0.780872812387697,
+     "I": 0.9801627754047288
+    }
+   },
+   "mean_code_nmse": 1.075479867621741,
+   "data_nmse": {
+    "D1": 1.2152335353762,
+    "D2": 0.8226389555720709,
+    "D5": 0.8786418581286397
+   },
+   "seconds": 159.17067432403564,
+   "fallbacks": 0,
+   "solver_iterations": 330.0,
+   "converged_fraction": 0.3333333333333333,
+   "final_spectral_radius": 1.0046529192128821,
+   "params": 4458
+  },
+  "sum/implicit": {
+   "code_nmse_loo": {
+    "C+E": {
+     "A": 0.5293686189194025,
+     "G": 0.7836620582699015
+    },
+    "A+E": {
+     "C": 0.43896885464035607,
+     "H": 0.819113129303782
+    },
+    "A+C": {
+     "E": 0.3313117090053665,
+     "I": 0.7285044713583501
+    }
+   },
+   "mean_code_nmse": 0.605154806916193,
+   "data_nmse": {
+    "D1": 0.5565970296818288,
+    "D2": 0.4725177829657018,
+    "D5": 0.41164541575524427
+   },
+   "seconds": 275.747615814209,
+   "fallbacks": 416,
+   "solver_iterations": 325.3333333333333,
+   "converged_fraction": 0.3333333333333333,
+   "final_spectral_radius": 0.8386164348208818,
+   "params": 18090
+  },
+  "sum/worm": {
+   "code_nmse_loo": {
+    "C+E": {
+     "A": 0.5627179259083304,
+     "G": 0.7986424099716952
+    },
+    "A+E": {
+     "C": 0.4363513372805234,
+     "H": 0.8213284551739829
+    },
+    "A+C": {
+     "E": 0.34955253839874606,
+     "I": 0.7418468078256856
+    }
+   },
+   "mean_code_nmse": 0.6184065790931607,
+   "data_nmse": {
+    "D1": 0.5967768456120115,
+    "D2": 0.4731226774677814,
+    "D5": 0.41842128302284926
+   },
+   "seconds": 32.02356505393982,
+   "fallbacks": 0,
+   "solver_iterations": 36.666666666666664,
+   "converged_fraction": 1.0,
+   "final_spectral_radius": 0.9678802360845457,
+   "params": 18090
+  },
+  "sum/consistency": {
+   "code_nmse_loo": {
+    "C+E": {
+     "A": 2.2200470012899998,
+     "G": 1.5570296054103063
+    },
+    "A+E": {
+     "C": 1.566963763031593,
+     "H": 1.0901680119010342
+    },
+    "A+C": {
+     "E": 1.2109102894512962,
+     "I": 1.1006792359504147
+    }
+   },
+   "mean_code_nmse": 1.457632984505774,
+   "data_nmse": {
+    "D1": 1.8006065372324902,
+    "D2": 1.3132542078648923,
+    "D5": 1.2558140568403717
+   },
+   "seconds": 74.46442580223083,
+   "fallbacks": 0,
+   "solver_iterations": 400.0,
+   "converged_fraction": 0.0,
+   "final_spectral_radius": 1.0125378634753786,
+   "params": 18090
+  },
+  "concat/gauss_newton": {
+   "mean_code_nmse": 4.1016287464400065,
+   "consistency_curve": [
+    0.6230138377416841,
+    0.5740413486034636,
+    0.5682391022590584,
+    0.5545292842641967,
+    0.5556507023677819,
+    0.5396629966095642
+   ],
+   "val_loo_curve": [
+    1.0608286191204024,
+    1.206155210881702,
+    1.518238987557244,
+    2.088083055305747,
+    2.9807155859941337,
+    3.401673177281541,
+    4.075188489411417
+   ],
+   "converged_fraction_curve": [
+    1.0,
+    0.6666666666666666,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "converged_fraction": 0.0
+  }
+ },
+ "baseline_direct_fusion": {
+  "D1": 0.040551046523475395,
+  "D2": 0.4410503301875096,
+  "D5": 0.004297090292932249
+ },
+ "curves": {
+  "concat/implicit": {
+   "step": [
+    150,
+    300,
+    450,
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500
+   ],
+   "val_nmse": [
+    0.76457620473091,
+    0.7266888026759712,
+    0.7117701695098178,
+    0.7038108393726898,
+    0.6965659081763981,
+    0.6938698176960671,
+    0.692023204925,
+    0.6914089733905159,
+    0.6900176298652628,
+    0.6895410948491
+   ],
+   "spectral_radius": [
+    0.8238813003369532,
+    0.8726760236783629,
+    0.8824568653576432,
+    0.8834818934204162,
+    0.8804604689174994,
+    0.8833267791484553,
+    0.8894331466413072,
+    0.8928430691320017,
+    0.8956795536831936,
+    0.897865313358555
+   ],
+   "time": [
+    8.786154508590698,
+    20.30748963356018,
+    32.05928945541382,
+    43.53774571418762,
+    54.765520095825195,
+    66.55622386932373,
+    78.85691475868225,
+    91.86642241477966,
+    103.31466722488403,
+    116.41460466384888
+   ]
+  },
+  "concat/worm": {
+   "step": [
+    150,
+    300,
+    450,
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500
+   ],
+   "val_nmse": [
+    0.7447334002038128,
+    0.7130509060307846,
+    0.7036594451260156,
+    0.6965885286763731,
+    0.6934241904814065,
+    0.6903089218222789,
+    0.6871716014875594,
+    0.6864067124854518,
+    0.6852682426007942,
+    0.6853520320018238
+   ],
+   "spectral_radius": [
+    0.9651346585295557,
+    0.9733087828439991,
+    0.9708920123324543,
+    0.9598241269632439,
+    0.9810190899535846,
+    0.993375637224204,
+    0.94355976873716,
+    0.9779324552262657,
+    0.9601929513399565,
+    0.9563489816459285
+   ],
+   "time": [
+    4.076260566711426,
+    7.982808828353882,
+    11.314501762390137,
+    15.859889268875122,
+    19.79357647895813,
+    24.21852469444275,
+    28.200321912765503,
+    32.75479340553284,
+    36.655795097351074,
+    40.107401609420776
+   ]
+  },
+  "concat/worm_loopless": {
+   "step": [
+    150,
+    300,
+    450,
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500
+   ],
+   "val_nmse": [
+    0.7814815133808639,
+    0.7526738517735699,
+    0.7440388956450322,
+    0.7394493694885561,
+    0.7370738889557048,
+    0.7354965268729895,
+    0.7333407648532236,
+    0.7321401297754505,
+    0.7312256697731406,
+    0.7313288969176607
+   ],
+   "spectral_radius": [
+    0.9193941012490102,
+    0.9302001742270688,
+    0.9444026765177325,
+    0.9364990551638634,
+    0.9337325036678484,
+    0.9505924039536329,
+    0.9624923722999266,
+    0.9751385360401814,
+    0.9727091648389693,
+    0.9735909273028591
+   ],
+   "time": [
+    3.274796485900879,
+    5.681471109390259,
+    7.472332000732422,
+    9.097134590148926,
+    11.0778169631958,
+    13.315744400024414,
+    15.675869941711426,
+    17.828799724578857,
+    19.544687032699585,
+    21.85928511619568
+   ]
+  },
+  "concat/unrolled": {
+   "step": [
+    150,
+    300,
+    450,
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500
+   ],
+   "val_nmse": [
+    0.7433415301948946,
+    0.7187328044603459,
+    0.7065961189871101,
+    0.6987081607566837,
+    0.6959128322551366,
+    0.6921865127234342,
+    0.6905463973404639,
+    0.6893098175439166,
+    0.68876777197571,
+    0.6881021386681878
+   ],
+   "spectral_radius": [
+    0.961297964027718,
+    0.966866151730785,
+    0.9752957589375708,
+    0.9752176947373103,
+    0.9793959468744906,
+    0.9835109089944487,
+    0.9854728514628699,
+    1.0035234579123713,
+    0.9976045523332475,
+    0.9764029301458155
+   ],
+   "time": [
+    2.986227512359619,
+    5.553674221038818,
+    7.747788667678833,
+    10.050220251083374,
+    12.16183090209961,
+    15.048785924911499,
+    17.80151104927063,
+    20.747090816497803,
+    23.795504570007324,
+    26.07095503807068
+   ]
+  },
+  "concat/starprop": {
+   "step": [
+    150,
+    300,
+    450,
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500
+   ],
+   "val_nmse": [
+    1.074017112687141,
+    1.405650157703798,
+    1.5661834504593743,
+    1.622556992081444,
+    1.6511605840645158,
+    1.6759498415124854,
+    1.6795690220558284,
+    1.684686200379091,
+    1.687085721474628,
+    1.687641551230735
+   ],
+   "spectral_radius": [
+    0.9483992247611687,
+    0.9635817464709122,
+    0.9942157473638352,
+    1.012439797901272,
+    0.9965741436281397,
+    1.0162434454088105,
+    1.000939728437721,
+    1.0186685728598115,
+    1.0162815219251975,
+    1.0176089303009899
+   ],
+   "time": [
+    8.768223285675049,
+    20.99652099609375,
+    31.599714756011963,
+    43.281060457229614,
+    53.21960496902466,
+    63.11478638648987,
+    73.29887580871582,
+    84.29758286476135,
+    95.13085341453552,
+    106.18811655044556
+   ]
+  },
+  "concat/consistency": {
+   "step": [
+    150,
+    300,
+    450,
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500
+   ],
+   "val_nmse": [
+    1.0736703590945338,
+    1.4148844471247861,
+    1.5820572029551803,
+    1.6091141025106612,
+    1.6271746060448977,
+    1.6512670359853459,
+    1.6707284983486381,
+    1.673547681052807,
+    1.6791318799933783,
+    1.6806744827584528
+   ],
+   "spectral_radius": [
+    0.9455498563495892,
+    0.9703738003212082,
+    0.9955443763684088,
+    1.0073061113568222,
+    1.0036968731742746,
+    1.0008425940334562,
+    0.9999145943040533,
+    1.0171188243514293,
+    1.0163002770344183,
+    1.0046529192128821
+   ],
+   "time": [
+    13.68938422203064,
+    30.569252490997314,
+    48.2532000541687,
+    66.62109780311584,
+    84.82716512680054,
+    101.72884106636047,
+    116.96286296844482,
+    134.48800539970398,
+    147.48269820213318,
+    159.1704456806183
+   ]
+  },
+  "sum/implicit": {
+   "step": [
+    150,
+    300,
+    450,
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500
+   ],
+   "val_nmse": [
+    0.6863449875100488,
+    0.6578530572312568,
+    0.644171826735507,
+    0.6371213189360242,
+    0.6272090160702425,
+    0.6206747279764002,
+    0.6170940755142874,
+    0.6088816571301158,
+    0.6117335787670023,
+    0.608357839365366
+   ],
+   "spectral_radius": [
+    0.9553588335478637,
+    1.032749217261265,
+    0.9965045269929663,
+    0.9647799441070498,
+    0.8602365013049103,
+    0.8513969533198293,
+    0.8531483054066114,
+    0.8271805191639066,
+    0.8276326896697149,
+    0.8386164348208818
+   ],
+   "time": [
+    13.89260220527649,
+    39.29971694946289,
+    71.0994713306427,
+    99.79323244094849,
+    127.73377275466919,
+    158.68558597564697,
+    188.6400661468506,
+    220.31062054634094,
+    251.84704494476318,
+    275.7473449707031
+   ]
+  },
+  "sum/worm": {
+   "step": [
+    150,
+    300,
+    450,
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500
+   ],
+   "val_nmse": [
+    0.6807005092910003,
+    0.6556598727688293,
+    0.6449480077495875,
+    0.6411216382409585,
+    0.6374557220779913,
+    0.6287344014101393,
+    0.6234866308762542,
+    0.6224198651425655,
+    0.6203284917043469,
+    0.619669779899391
+   ],
+   "spectral_radius": [
+    0.8732265963038699,
+    0.910765800181187,
+    0.8503302295484179,
+    0.8156955525229306,
+    0.8594947209300974,
+    0.9452750771772835,
+    0.9532785247683826,
+    0.9836017686622809,
+    0.9542633449924255,
+    0.9678802360845457
+   ],
+   "time": [
+    3.302053928375244,
+    6.339981555938721,
+    9.378535270690918,
+    12.353753805160522,
+    15.427832841873169,
+    18.53728985786438,
+    21.73696279525757,
+    25.062146425247192,
+    28.457918167114258,
+    32.023168325424194
+   ]
+  },
+  "sum/consistency": {
+   "step": [
+    150,
+    300,
+    450,
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500
+   ],
+   "val_nmse": [
+    1.4576688443698902,
+    1.889072539711683,
+    2.320591830081103,
+    2.5989703538137867,
+    2.8879311751221564,
+    2.967588039785378,
+    3.114928139973975,
+    3.132131654927545,
+    3.186117348991027,
+    3.2527686699050307
+   ],
+   "spectral_radius": [
+    1.004896130890154,
+    1.009126055870525,
+    1.009455713153492,
+    1.0037238745472103,
+    1.0029947357316997,
+    1.013236204837968,
+    1.0049988566220418,
+    1.0097006939320505,
+    1.010756746378034,
+    1.0125378634753786
+   ],
+   "time": [
+    7.203746795654297,
+    14.25108027458191,
+    21.55562734603882,
+    28.892441987991333,
+    36.16937613487244,
+    43.77695417404175,
+    51.17731070518494,
+    58.857818841934204,
+    66.67186760902405,
+    74.46427702903748
+   ]
+  }
+ },
+ "dims": {
+  "A": 16,
+  "C": 16,
+  "E": 16,
+  "B": 30,
+  "D": 30,
+  "F": 30,
+  "G": 24,
+  "H": 24,
+  "I": 24
+ },
+ "audit_summary": {
+  "tensors": 450,
+  "parameters": 85476,
+  "unchanged_tensors": 0,
+  "unchanged_names": [],
+  "fraction_entries_moved": 0.999988300809584,
+  "relative_change_min": 0.01028638294485293,
+  "relative_change_median": 1.1550987477009578,
+  "relative_change_max": 8.32113966104931
+ },
+ "audit": [
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_A->B",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1698598677806062,
+   "final_norm": 1.7983512496156095,
+   "relative_change": 1.3293911355324357,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.253484336879455,
+   "spectral_norm": 1.1242252381230995,
+   "init_effective_rank": 5.6520062011399155
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_A->C",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.9675427732245865,
+   "final_norm": 0.867588148834381,
+   "relative_change": 1.3212551226383669,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.1416412711053416,
+   "spectral_norm": 0.8387804709780292,
+   "init_effective_rank": 2.9533857382366233
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_A->D",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.3607447076505976,
+   "final_norm": 1.5800922927495153,
+   "relative_change": 0.7469706720199686,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.6941896405524774,
+   "spectral_norm": 0.9629802436310687,
+   "init_effective_rank": 5.668291361505284
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_A->E",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.9264454659858146,
+   "final_norm": 0.8398232116820268,
+   "relative_change": 1.3048725677826971,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.9695526548326754,
+   "spectral_norm": 0.5594655322992652,
+   "init_effective_rank": 2.887151682757436
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_A->F",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.2580863562285833,
+   "final_norm": 1.880148635904825,
+   "relative_change": 1.0938490941675683,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.5715938218537975,
+   "spectral_norm": 1.1083216279890655,
+   "init_effective_rank": 5.484040540510944
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_A->G",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.3164435874653306,
+   "final_norm": 3.903841212586995,
+   "relative_change": 1.5916378327909608,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.51506659855724,
+   "spectral_norm": 2.1570707609246633,
+   "init_effective_rank": 14.240757603853499
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_B->A",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.7572554747350067,
+   "final_norm": 1.6461390306037724,
+   "relative_change": 1.7574231945665837,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.9143415262606593,
+   "spectral_norm": 1.1974044185619448,
+   "init_effective_rank": 2.992146326115975
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_B->C",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.8369044279749365,
+   "final_norm": 1.2704734338470889,
+   "relative_change": 1.0245499918731469,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.9584965295648944,
+   "spectral_norm": 0.8663852689507233,
+   "init_effective_rank": 2.9892416031868247
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_B->D",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.1909709263727954,
+   "final_norm": 1.6839474491695927,
+   "relative_change": 0.8862460480901807,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.750283890748453,
+   "spectral_norm": 0.9711129523724938,
+   "init_effective_rank": 5.849758453784136
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_B->E",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.8680678840472202,
+   "final_norm": 1.40754780043743,
+   "relative_change": 1.194745503962845,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.933749788451079,
+   "spectral_norm": 0.9813665770364144,
+   "init_effective_rank": 2.9399792298659824
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_B->F",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.2407744451117722,
+   "final_norm": 1.9305710994029912,
+   "relative_change": 1.1138540787891509,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.729794534855277,
+   "spectral_norm": 1.1394114712737742,
+   "init_effective_rank": 5.903573179443607
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_C->A",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.8384982515502543,
+   "final_norm": 1.0056231397387139,
+   "relative_change": 1.2555178698150828,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.750700901431838,
+   "spectral_norm": 0.8008267715454113,
+   "init_effective_rank": 2.8147387484340203
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_C->B",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1421187831354218,
+   "final_norm": 1.5271709071093929,
+   "relative_change": 0.9616281261923563,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.470765089222817,
+   "spectral_norm": 1.069644007896766,
+   "init_effective_rank": 5.646563500999056
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_C->D",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.2629616511030264,
+   "final_norm": 1.6290161283278408,
+   "relative_change": 0.7292566622112809,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.5459065590218755,
+   "spectral_norm": 1.0455457201675111,
+   "init_effective_rank": 5.828157928586355
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_C->E",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.9708876669627621,
+   "final_norm": 1.202624746168106,
+   "relative_change": 0.92166866846983,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.840325714200667,
+   "spectral_norm": 0.9454765731754227,
+   "init_effective_rank": 2.959911727375588
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_C->F",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1906576838116811,
+   "final_norm": 1.837175451902678,
+   "relative_change": 1.1409983999685867,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.513685224745863,
+   "spectral_norm": 1.1788810622029633,
+   "init_effective_rank": 5.622781948417429
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_C->H",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.463541999044688,
+   "final_norm": 3.5696437849958342,
+   "relative_change": 1.3177190457107304,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.532940824391746,
+   "spectral_norm": 1.9748928900313245,
+   "init_effective_rank": 13.931559683029121
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_D->A",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.7814957116728349,
+   "final_norm": 1.3272900379707022,
+   "relative_change": 1.4214070558641902,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.951501637132995,
+   "spectral_norm": 0.902504421982774,
+   "init_effective_rank": 2.905200694390995
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_D->B",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.2006823694086375,
+   "final_norm": 1.8846969334975296,
+   "relative_change": 1.0754322795598976,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.713829679072064,
+   "spectral_norm": 1.1515321269117489,
+   "init_effective_rank": 5.856198096565252
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_D->C",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.8378922631773009,
+   "final_norm": 1.304655269465658,
+   "relative_change": 1.1730404240369363,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.8883054350303206,
+   "spectral_norm": 0.9905018066431187,
+   "init_effective_rank": 2.917833539044195
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_D->E",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.7824534565128598,
+   "final_norm": 1.2964412971252388,
+   "relative_change": 1.2241529308119268,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.925115046209859,
+   "spectral_norm": 0.9645257491668724,
+   "init_effective_rank": 2.9517472392470196
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_D->F",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.2634140715716893,
+   "final_norm": 1.8970172136385801,
+   "relative_change": 0.955738116427007,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.715847759273412,
+   "spectral_norm": 1.1813196701999111,
+   "init_effective_rank": 5.80590776671354
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_E->A",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.905924032739392,
+   "final_norm": 1.233822878978149,
+   "relative_change": 1.3552697756851535,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.8630958555154384,
+   "spectral_norm": 0.9215634681331412,
+   "init_effective_rank": 2.9464309247504925
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_E->B",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1796690712496818,
+   "final_norm": 1.962566314425973,
+   "relative_change": 1.2270894883730592,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.369513010490972,
+   "spectral_norm": 1.1634417818652405,
+   "init_effective_rank": 5.634500004100459
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_E->C",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.8417164436306263,
+   "final_norm": 1.040266048778187,
+   "relative_change": 1.0689947813495002,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.7264976760912054,
+   "spectral_norm": 0.8948600229224162,
+   "init_effective_rank": 2.934271161191951
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_E->D",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1946863175183902,
+   "final_norm": 1.844178690208207,
+   "relative_change": 1.0563272200243223,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.444158119866801,
+   "spectral_norm": 1.1045721685439551,
+   "init_effective_rank": 5.639420045029005
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_E->F",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.305532234324783,
+   "final_norm": 1.7785508270391988,
+   "relative_change": 1.0473728533952902,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.682486947048745,
+   "spectral_norm": 1.0479599669183284,
+   "init_effective_rank": 5.344336276871244
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_E->I",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.468922853573248,
+   "final_norm": 4.359059335411352,
+   "relative_change": 1.6377230395562585,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.928959512948191,
+   "spectral_norm": 2.2519247370488307,
+   "init_effective_rank": 14.417803693693672
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_F->A",
+   "shape": [
+    30,
+    2
+   ],
+   "size": 60,
+   "init_norm": 0.6226795136072913,
+   "final_norm": 1.275432442470102,
+   "relative_change": 1.6942978441017507,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9926713769047202,
+   "spectral_norm": 0.9755266593376123,
+   "init_effective_rank": 1.9923683958652494
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_F->B",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.1656909890485871,
+   "final_norm": 1.8145927334987026,
+   "relative_change": 1.1099862919970556,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.770969605620742,
+   "spectral_norm": 1.076119216997963,
+   "init_effective_rank": 5.821476502089174
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_F->C",
+   "shape": [
+    30,
+    2
+   ],
+   "size": 60,
+   "init_norm": 0.780120677288713,
+   "final_norm": 1.2755005980047318,
+   "relative_change": 1.1831893873503676,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9803422605057603,
+   "spectral_norm": 1.018494217082918,
+   "init_effective_rank": 1.994758770586439
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_F->D",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.1870278732417232,
+   "final_norm": 2.15629669253347,
+   "relative_change": 1.3736951765574865,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.5942983928893115,
+   "spectral_norm": 1.2886847690332044,
+   "init_effective_rank": 5.7766229060380185
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_F->E",
+   "shape": [
+    30,
+    2
+   ],
+   "size": 60,
+   "init_norm": 0.742284646366002,
+   "final_norm": 1.2025928515402677,
+   "relative_change": 1.030373530317771,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.998360490206988,
+   "spectral_norm": 0.8840712594313086,
+   "init_effective_rank": 1.9767794072792124
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_G->A",
+   "shape": [
+    24,
+    2
+   ],
+   "size": 48,
+   "init_norm": 0.6893454008824084,
+   "final_norm": 1.5977897899416578,
+   "relative_change": 1.9196381879143432,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9625875696676192,
+   "spectral_norm": 1.3240611965616766,
+   "init_effective_rank": 1.9729013206680424
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_H->C",
+   "shape": [
+    24,
+    2
+   ],
+   "size": 48,
+   "init_norm": 0.9022504920813561,
+   "final_norm": 1.7097515157697916,
+   "relative_change": 1.3403965811877314,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.888670743157514,
+   "spectral_norm": 1.5305142159538891,
+   "init_effective_rank": 1.9961140560761694
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "M_I->E",
+   "shape": [
+    24,
+    2
+   ],
+   "size": 48,
+   "init_norm": 0.6535943690635998,
+   "final_norm": 1.6928118604012525,
+   "relative_change": 2.2121702535817542,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.8426109973953173,
+   "spectral_norm": 1.5555054660974663,
+   "init_effective_rank": 1.9488911207592403
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "b_A",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.05167838272316742,
+   "relative_change": 0.05167838272316742,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "b_B",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.1548245618225276,
+   "relative_change": 0.1548245618225276,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "b_C",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.05775586214812542,
+   "relative_change": 0.05775586214812542,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "b_D",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.1597910001548544,
+   "relative_change": 0.1597910001548544,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "b_E",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.045955863262485956,
+   "relative_change": 0.045955863262485956,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "b_F",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.2404570287271487,
+   "relative_change": 0.2404570287271487,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "b_G",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.01487204741604954,
+   "relative_change": 0.01487204741604954,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "b_H",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.024853279067690533,
+   "relative_change": 0.024853279067690533,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/implicit",
+   "name": "b_I",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.014462671948850493,
+   "relative_change": 0.014462671948850493,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_A->B",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1698598677806062,
+   "final_norm": 2.0902367528708754,
+   "relative_change": 1.6468405537388702,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.544699161185036,
+   "spectral_norm": 1.210397284236551,
+   "init_effective_rank": 5.6520062011399155
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_A->C",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.9675427732245865,
+   "final_norm": 0.862211327008052,
+   "relative_change": 1.3411323283921333,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.086417002033913,
+   "spectral_norm": 0.8375886340586868,
+   "init_effective_rank": 2.9533857382366233
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_A->D",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.3607447076505976,
+   "final_norm": 1.8644275648294033,
+   "relative_change": 1.0255386126291588,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.705755287422818,
+   "spectral_norm": 1.0777034193255903,
+   "init_effective_rank": 5.668291361505284
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_A->E",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.9264454659858146,
+   "final_norm": 0.8686521049983666,
+   "relative_change": 1.3141892922403196,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.9748079830870457,
+   "spectral_norm": 0.5791832708752455,
+   "init_effective_rank": 2.887151682757436
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_A->F",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.2580863562285833,
+   "final_norm": 1.7801270486164407,
+   "relative_change": 1.1194994225301873,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.624003146273707,
+   "spectral_norm": 1.0493502014049012,
+   "init_effective_rank": 5.484040540510944
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_A->G",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.3164435874653306,
+   "final_norm": 3.8008261161747576,
+   "relative_change": 1.6808054330773439,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 11.152483593118692,
+   "spectral_norm": 2.1037013255685637,
+   "init_effective_rank": 14.240757603853499
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_B->A",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.7572554747350067,
+   "final_norm": 1.580527687774302,
+   "relative_change": 1.807518963037821,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.939784060525486,
+   "spectral_norm": 1.130734965642382,
+   "init_effective_rank": 2.992146326115975
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_B->C",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.8369044279749365,
+   "final_norm": 1.2446176214277855,
+   "relative_change": 1.1277288418043894,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.9681020745553015,
+   "spectral_norm": 0.8226728169932302,
+   "init_effective_rank": 2.9892416031868247
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_B->D",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.1909709263727954,
+   "final_norm": 1.7012710512197364,
+   "relative_change": 1.0792452323244774,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.824534157647044,
+   "spectral_norm": 0.9430684327307116,
+   "init_effective_rank": 5.849758453784136
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_B->E",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.8680678840472202,
+   "final_norm": 1.3508165640142509,
+   "relative_change": 1.1671147964280335,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.915589877571812,
+   "spectral_norm": 0.9619383385065616,
+   "init_effective_rank": 2.9399792298659824
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_B->F",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.2407744451117722,
+   "final_norm": 1.6798561534024625,
+   "relative_change": 1.0858953181965763,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.810852553332001,
+   "spectral_norm": 0.962268525266613,
+   "init_effective_rank": 5.903573179443607
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_C->A",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.8384982515502543,
+   "final_norm": 0.9916759748903057,
+   "relative_change": 1.26006671411728,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.744725580443573,
+   "spectral_norm": 0.7612719139435171,
+   "init_effective_rank": 2.8147387484340203
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_C->B",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1421187831354218,
+   "final_norm": 1.7284024981484374,
+   "relative_change": 1.2705614785491817,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.449132028668183,
+   "spectral_norm": 1.2064601105745953,
+   "init_effective_rank": 5.646563500999056
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_C->D",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.2629616511030264,
+   "final_norm": 1.9792566073566822,
+   "relative_change": 1.2035299833190591,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.250683111718005,
+   "spectral_norm": 1.4520515523221595,
+   "init_effective_rank": 5.828157928586355
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_C->E",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.9708876669627621,
+   "final_norm": 1.4522489878504656,
+   "relative_change": 1.248229901640408,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.7888281456217467,
+   "spectral_norm": 1.1940650920284583,
+   "init_effective_rank": 2.959911727375588
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_C->F",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1906576838116811,
+   "final_norm": 2.1345425109889993,
+   "relative_change": 1.5233616587941954,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.594034315053158,
+   "spectral_norm": 1.2770012279729472,
+   "init_effective_rank": 5.622781948417429
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_C->H",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.463541999044688,
+   "final_norm": 3.627236457137099,
+   "relative_change": 1.4775264746066379,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 11.132439777021588,
+   "spectral_norm": 2.077216194203038,
+   "init_effective_rank": 13.931559683029121
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_D->A",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.7814957116728349,
+   "final_norm": 1.2310394305262957,
+   "relative_change": 1.3497019789867526,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.95417371561616,
+   "spectral_norm": 0.837276126782721,
+   "init_effective_rank": 2.905200694390995
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_D->B",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.2006823694086375,
+   "final_norm": 1.8069601138351368,
+   "relative_change": 1.1310406858892506,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.642334149423046,
+   "spectral_norm": 1.089516707160801,
+   "init_effective_rank": 5.856198096565252
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_D->C",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.8378922631773009,
+   "final_norm": 1.4171528162560818,
+   "relative_change": 1.3159555244832866,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.8805104160588786,
+   "spectral_norm": 1.084845534275243,
+   "init_effective_rank": 2.917833539044195
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_D->E",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.7824534565128598,
+   "final_norm": 1.3291757572793117,
+   "relative_change": 1.409623451417981,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.9513119643768926,
+   "spectral_norm": 0.9505958102966923,
+   "init_effective_rank": 2.9517472392470196
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_D->F",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.2634140715716893,
+   "final_norm": 1.729366583425371,
+   "relative_change": 0.9907357675721786,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.799770122279993,
+   "spectral_norm": 0.9393045543451207,
+   "init_effective_rank": 5.80590776671354
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_E->A",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.905924032739392,
+   "final_norm": 1.2216531891263223,
+   "relative_change": 1.4136848636561303,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.813738338885363,
+   "spectral_norm": 0.9433197810339983,
+   "init_effective_rank": 2.9464309247504925
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_E->B",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1796690712496818,
+   "final_norm": 2.1339456800078915,
+   "relative_change": 1.4672858798153654,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.434973200608787,
+   "spectral_norm": 1.2951401818340844,
+   "init_effective_rank": 5.634500004100459
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_E->C",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.8417164436306263,
+   "final_norm": 1.1240889718649167,
+   "relative_change": 1.2578621696660373,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.560936709845463,
+   "spectral_norm": 1.0049657731272088,
+   "init_effective_rank": 2.934271161191951
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_E->D",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1946863175183902,
+   "final_norm": 2.027192140694478,
+   "relative_change": 1.2418144352173304,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.41224777150675,
+   "spectral_norm": 1.210420898185531,
+   "init_effective_rank": 5.639420045029005
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_E->F",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.305532234324783,
+   "final_norm": 1.988744345383286,
+   "relative_change": 1.304671045204811,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.715507957732517,
+   "spectral_norm": 1.0643953890137534,
+   "init_effective_rank": 5.344336276871244
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_E->I",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.468922853573248,
+   "final_norm": 4.297065516224953,
+   "relative_change": 1.7734825969859005,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 11.712858810631882,
+   "spectral_norm": 2.286629459601981,
+   "init_effective_rank": 14.417803693693672
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_F->A",
+   "shape": [
+    30,
+    2
+   ],
+   "size": 60,
+   "init_norm": 0.6226795136072913,
+   "final_norm": 1.1252023217204603,
+   "relative_change": 1.492733681537052,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9934528643177944,
+   "spectral_norm": 0.8572311504989238,
+   "init_effective_rank": 1.9923683958652494
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_F->B",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.1656909890485871,
+   "final_norm": 1.6600963894564078,
+   "relative_change": 1.178281051674327,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.797158680218993,
+   "spectral_norm": 0.8617785833767236,
+   "init_effective_rank": 5.821476502089174
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_F->C",
+   "shape": [
+    30,
+    2
+   ],
+   "size": 60,
+   "init_norm": 0.780120677288713,
+   "final_norm": 1.1910996434368548,
+   "relative_change": 1.1786113724465954,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9637888371081706,
+   "spectral_norm": 0.9850174859821783,
+   "init_effective_rank": 1.994758770586439
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_F->D",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.1870278732417232,
+   "final_norm": 1.8068845922279566,
+   "relative_change": 1.1873084153326903,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.858495270210444,
+   "spectral_norm": 0.9252960961829845,
+   "init_effective_rank": 5.7766229060380185
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_F->E",
+   "shape": [
+    30,
+    2
+   ],
+   "size": 60,
+   "init_norm": 0.742284646366002,
+   "final_norm": 1.1960985482819682,
+   "relative_change": 1.214032998607664,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9890774932561184,
+   "spectral_norm": 0.9291365309189163,
+   "init_effective_rank": 1.9767794072792124
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_G->A",
+   "shape": [
+    24,
+    2
+   ],
+   "size": 48,
+   "init_norm": 0.6893454008824084,
+   "final_norm": 1.7117199950825066,
+   "relative_change": 2.1167849239345284,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9667774800939322,
+   "spectral_norm": 1.4080256608579105,
+   "init_effective_rank": 1.9729013206680424
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_H->C",
+   "shape": [
+    24,
+    2
+   ],
+   "size": 48,
+   "init_norm": 0.9022504920813561,
+   "final_norm": 2.002778340347116,
+   "relative_change": 1.8048737849976373,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.7700120411971982,
+   "spectral_norm": 1.8916544329002654,
+   "init_effective_rank": 1.9961140560761694
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "M_I->E",
+   "shape": [
+    24,
+    2
+   ],
+   "size": 48,
+   "init_norm": 0.6535943690635998,
+   "final_norm": 1.7273141837984487,
+   "relative_change": 2.4022882019666736,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.8063737028143514,
+   "spectral_norm": 1.611660404325878,
+   "init_effective_rank": 1.9488911207592403
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "b_A",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.042139869831316,
+   "relative_change": 0.042139869831316,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "b_B",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.3428532020354099,
+   "relative_change": 0.3428532020354099,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "b_C",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.05223856302930465,
+   "relative_change": 0.05223856302930465,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "b_D",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.3115556903519461,
+   "relative_change": 0.3115556903519461,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "b_E",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.03760562915168347,
+   "relative_change": 0.03760562915168347,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "b_F",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.3880746001964785,
+   "relative_change": 0.3880746001964785,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "b_G",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.011133175004764032,
+   "relative_change": 0.011133175004764032,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "b_H",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.013856062217619204,
+   "relative_change": 0.013856062217619204,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/worm",
+   "name": "b_I",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.016234362268853036,
+   "relative_change": 0.016234362268853036,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_A->B",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1698598677806062,
+   "final_norm": 2.1400137166629576,
+   "relative_change": 1.852998503644093,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.731489025431369,
+   "spectral_norm": 1.2819756082038858,
+   "init_effective_rank": 5.6520062011399155
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_A->C",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.9675427732245865,
+   "final_norm": 0.8995128011535032,
+   "relative_change": 1.403942588845341,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.3150903854552465,
+   "spectral_norm": 0.8510784276778195,
+   "init_effective_rank": 2.9533857382366233
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_A->D",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.3607447076505976,
+   "final_norm": 2.0407395917227253,
+   "relative_change": 1.317775469890642,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.721876288974139,
+   "spectral_norm": 1.1868638850237139,
+   "init_effective_rank": 5.668291361505284
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_A->E",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.9264454659858146,
+   "final_norm": 0.8476618122235605,
+   "relative_change": 1.375490643505022,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.9358662357367256,
+   "spectral_norm": 0.6070187284638043,
+   "init_effective_rank": 2.887151682757436
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_A->F",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.2580863562285833,
+   "final_norm": 1.7266070885338678,
+   "relative_change": 1.2222711745001136,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.619350329190712,
+   "spectral_norm": 1.000875350164531,
+   "init_effective_rank": 5.484040540510944
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_A->G",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.3164435874653306,
+   "final_norm": 3.9419961662364917,
+   "relative_change": 1.8095625071500205,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 10.603968032448712,
+   "spectral_norm": 1.8989563768136897,
+   "init_effective_rank": 14.240757603853499
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_B->A",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.7572554747350067,
+   "final_norm": 1.6890007304537529,
+   "relative_change": 1.876685494924915,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.899054363254069,
+   "spectral_norm": 1.271562222884861,
+   "init_effective_rank": 2.992146326115975
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_B->C",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.8369044279749365,
+   "final_norm": 1.172806197512935,
+   "relative_change": 1.1933411288760887,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.929046638967724,
+   "spectral_norm": 0.8073122138522285,
+   "init_effective_rank": 2.9892416031868247
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_B->D",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.1909709263727954,
+   "final_norm": 1.4976871893282622,
+   "relative_change": 1.01952546198354,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.844713153175398,
+   "spectral_norm": 0.8346104135985509,
+   "init_effective_rank": 5.849758453784136
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_B->E",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.8680678840472202,
+   "final_norm": 1.4309343335140712,
+   "relative_change": 1.3956184335512158,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.9196864653590744,
+   "spectral_norm": 1.031344502402273,
+   "init_effective_rank": 2.9399792298659824
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_B->F",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.2407744451117722,
+   "final_norm": 1.388418453992793,
+   "relative_change": 0.8677429609394972,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.813009160389031,
+   "spectral_norm": 0.7652017320373846,
+   "init_effective_rank": 5.903573179443607
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_C->A",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.8384982515502543,
+   "final_norm": 0.9587312194009707,
+   "relative_change": 1.2122002036822064,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.663406823884962,
+   "spectral_norm": 0.7951274634881246,
+   "init_effective_rank": 2.8147387484340203
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_C->B",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1421187831354218,
+   "final_norm": 2.2007508094820523,
+   "relative_change": 1.7877067005207128,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.360500691681823,
+   "spectral_norm": 1.5450692335789482,
+   "init_effective_rank": 5.646563500999056
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_C->D",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.2629616511030264,
+   "final_norm": 2.118220682340761,
+   "relative_change": 1.3300198780222987,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.113520824098943,
+   "spectral_norm": 1.594683611249186,
+   "init_effective_rank": 5.828157928586355
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_C->E",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.9708876669627621,
+   "final_norm": 0.9836296276977886,
+   "relative_change": 1.1734219701332178,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.8551874343361754,
+   "spectral_norm": 0.7562176932407172,
+   "init_effective_rank": 2.959911727375588
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_C->F",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1906576838116811,
+   "final_norm": 2.268840598496467,
+   "relative_change": 1.671749406246983,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.406669332876805,
+   "spectral_norm": 1.4583841514932745,
+   "init_effective_rank": 5.622781948417429
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_C->H",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.463541999044688,
+   "final_norm": 4.1502552468556475,
+   "relative_change": 1.8045997763473625,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 9.498712543047306,
+   "spectral_norm": 2.4364991225785593,
+   "init_effective_rank": 13.931559683029121
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_D->A",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.7814957116728349,
+   "final_norm": 1.4032168320665173,
+   "relative_change": 1.488521527340397,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.8671711676912714,
+   "spectral_norm": 1.0119792305219217,
+   "init_effective_rank": 2.905200694390995
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_D->B",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.2006823694086375,
+   "final_norm": 1.5118719812441912,
+   "relative_change": 1.004888470995013,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.654737614456896,
+   "spectral_norm": 0.9693060761955994,
+   "init_effective_rank": 5.856198096565252
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_D->C",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.8378922631773009,
+   "final_norm": 1.4626243322756423,
+   "relative_change": 1.5508897308930234,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.8272281153744774,
+   "spectral_norm": 1.1646634657958268,
+   "init_effective_rank": 2.917833539044195
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_D->E",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.7824534565128598,
+   "final_norm": 1.3136091589895291,
+   "relative_change": 1.4976480199133264,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.964595940082759,
+   "spectral_norm": 0.9086249966674679,
+   "init_effective_rank": 2.9517472392470196
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_D->F",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.2634140715716893,
+   "final_norm": 1.3743164395687884,
+   "relative_change": 0.79552963686411,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.581927484399589,
+   "spectral_norm": 0.7992681168831839,
+   "init_effective_rank": 5.80590776671354
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_E->A",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.905924032739392,
+   "final_norm": 1.267488852364304,
+   "relative_change": 1.5230956349955576,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.8412713327373944,
+   "spectral_norm": 0.9644853876398733,
+   "init_effective_rank": 2.9464309247504925
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_E->B",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1796690712496818,
+   "final_norm": 2.371818324198415,
+   "relative_change": 1.7354764714302104,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.386743106956981,
+   "spectral_norm": 1.5992879893995056,
+   "init_effective_rank": 5.634500004100459
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_E->C",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.8417164436306263,
+   "final_norm": 0.935900533325136,
+   "relative_change": 1.149371657687234,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.8236272076856554,
+   "spectral_norm": 0.7589667734954569,
+   "init_effective_rank": 2.934271161191951
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_E->D",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1946863175183902,
+   "final_norm": 2.247320087290028,
+   "relative_change": 1.5538862234855269,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.472429877621182,
+   "spectral_norm": 1.3516477852298843,
+   "init_effective_rank": 5.639420045029005
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_E->F",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.305532234324783,
+   "final_norm": 2.3061332645239077,
+   "relative_change": 1.6022662318995013,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.46555516432789,
+   "spectral_norm": 1.2646518748205635,
+   "init_effective_rank": 5.344336276871244
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_E->I",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.468922853573248,
+   "final_norm": 4.676516530728245,
+   "relative_change": 2.001976598234962,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 10.554961159453716,
+   "spectral_norm": 2.272631127018108,
+   "init_effective_rank": 14.417803693693672
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_F->A",
+   "shape": [
+    30,
+    2
+   ],
+   "size": 60,
+   "init_norm": 0.6226795136072913,
+   "final_norm": 1.1654010890244442,
+   "relative_change": 1.5038125888976441,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9832702631486927,
+   "spectral_norm": 0.923024691127746,
+   "init_effective_rank": 1.9923683958652494
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_F->B",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.1656909890485871,
+   "final_norm": 1.4161278733418123,
+   "relative_change": 0.930615876788272,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.611095087550103,
+   "spectral_norm": 0.7836841725684084,
+   "init_effective_rank": 5.821476502089174
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_F->C",
+   "shape": [
+    30,
+    2
+   ],
+   "size": 60,
+   "init_norm": 0.780120677288713,
+   "final_norm": 1.200393520369044,
+   "relative_change": 1.2881657263927047,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9183714236567746,
+   "spectral_norm": 1.0498446914484894,
+   "init_effective_rank": 1.994758770586439
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_F->D",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.1870278732417232,
+   "final_norm": 1.3542619489446095,
+   "relative_change": 0.9763644665528499,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.892832239155433,
+   "spectral_norm": 0.7113415780909349,
+   "init_effective_rank": 5.7766229060380185
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_F->E",
+   "shape": [
+    30,
+    2
+   ],
+   "size": 60,
+   "init_norm": 0.742284646366002,
+   "final_norm": 1.189379504427562,
+   "relative_change": 1.2115892821971095,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.98029768140589,
+   "spectral_norm": 0.9498378759983678,
+   "init_effective_rank": 1.9767794072792124
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_G->A",
+   "shape": [
+    24,
+    2
+   ],
+   "size": 48,
+   "init_norm": 0.6893454008824084,
+   "final_norm": 0.71894969635852,
+   "relative_change": 0.5824283618857369,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9613739885029204,
+   "spectral_norm": 0.5969906662697672,
+   "init_effective_rank": 1.9729013206680424
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_H->C",
+   "shape": [
+    24,
+    2
+   ],
+   "size": 48,
+   "init_norm": 0.9022504920813561,
+   "final_norm": 0.8342529585481625,
+   "relative_change": 0.4748352984122816,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9815002983907852,
+   "spectral_norm": 0.664078981929201,
+   "init_effective_rank": 1.9961140560761694
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "M_I->E",
+   "shape": [
+    24,
+    2
+   ],
+   "size": 48,
+   "init_norm": 0.6535943690635998,
+   "final_norm": 0.6233938858439768,
+   "relative_change": 0.613102615076897,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9756223037693386,
+   "spectral_norm": 0.5035868450209009,
+   "init_effective_rank": 1.9488911207592403
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "b_A",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.011697016308725262,
+   "relative_change": 0.011697016308725262,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "b_B",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.5573373097768645,
+   "relative_change": 0.5573373097768645,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "b_C",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.014042258974364457,
+   "relative_change": 0.014042258974364457,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "b_D",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.484274896381361,
+   "relative_change": 0.484274896381361,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "b_E",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.010962250013532812,
+   "relative_change": 0.010962250013532812,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "b_F",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.7244225361215008,
+   "relative_change": 0.7244225361215008,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "b_G",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.014761794159509496,
+   "relative_change": 0.014761794159509496,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "b_H",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.01737445150517205,
+   "relative_change": 0.01737445150517205,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/worm_loopless",
+   "name": "b_I",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.01628973500481139,
+   "relative_change": 0.01628973500481139,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_A->B",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1698598677806062,
+   "final_norm": 1.6684304222940818,
+   "relative_change": 1.2898880632522947,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.442398642145433,
+   "spectral_norm": 1.029405722842141,
+   "init_effective_rank": 5.6520062011399155
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_A->C",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.9675427732245865,
+   "final_norm": 0.8846292170612614,
+   "relative_change": 1.3345034684951211,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.2411303508254363,
+   "spectral_norm": 0.847210557714886,
+   "init_effective_rank": 2.9533857382366233
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_A->D",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.3607447076505976,
+   "final_norm": 1.5616431392896066,
+   "relative_change": 0.7148816038623163,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.657751220358391,
+   "spectral_norm": 0.9487174101255784,
+   "init_effective_rank": 5.668291361505284
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_A->E",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.9264454659858146,
+   "final_norm": 0.8680451188165207,
+   "relative_change": 1.3213959305895298,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.9773563133264953,
+   "spectral_norm": 0.5698047639005895,
+   "init_effective_rank": 2.887151682757436
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_A->F",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.2580863562285833,
+   "final_norm": 1.7219471209972348,
+   "relative_change": 0.9476899028720845,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.703846575031998,
+   "spectral_norm": 0.9767643094327513,
+   "init_effective_rank": 5.484040540510944
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_A->G",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.3164435874653306,
+   "final_norm": 3.8863262501684166,
+   "relative_change": 1.5810777712453883,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.384660984534628,
+   "spectral_norm": 2.232413079001681,
+   "init_effective_rank": 14.240757603853499
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_B->A",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.7572554747350067,
+   "final_norm": 1.5869464739326453,
+   "relative_change": 1.6798703308884657,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.9243488053394042,
+   "spectral_norm": 1.1560636104486413,
+   "init_effective_rank": 2.992146326115975
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_B->C",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.8369044279749365,
+   "final_norm": 1.232775304294353,
+   "relative_change": 1.0020633001249009,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.9736281844180326,
+   "spectral_norm": 0.8261439605148618,
+   "init_effective_rank": 2.9892416031868247
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_B->D",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.1909709263727954,
+   "final_norm": 1.7309450168846496,
+   "relative_change": 0.9268045201187451,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.791887148554606,
+   "spectral_norm": 0.9751716385761158,
+   "init_effective_rank": 5.849758453784136
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_B->E",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.8680678840472202,
+   "final_norm": 1.3005474651247328,
+   "relative_change": 1.0233686751212978,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.955933693541805,
+   "spectral_norm": 0.8707584520181435,
+   "init_effective_rank": 2.9399792298659824
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_B->F",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.2407744451117722,
+   "final_norm": 1.8522463730137537,
+   "relative_change": 1.0444408383426715,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.811506315499101,
+   "spectral_norm": 1.0458920468178956,
+   "init_effective_rank": 5.903573179443607
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_C->A",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.8384982515502543,
+   "final_norm": 0.9663618523018392,
+   "relative_change": 1.203150264585612,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.7723921948015526,
+   "spectral_norm": 0.7427996195439185,
+   "init_effective_rank": 2.8147387484340203
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_C->B",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1421187831354218,
+   "final_norm": 1.449060939304717,
+   "relative_change": 0.8670660063701449,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.521933892019569,
+   "spectral_norm": 0.9706285517192772,
+   "init_effective_rank": 5.646563500999056
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_C->D",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.2629616511030264,
+   "final_norm": 1.6532743260419207,
+   "relative_change": 0.7893491661516202,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.571628764167786,
+   "spectral_norm": 1.006885993893652,
+   "init_effective_rank": 5.828157928586355
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_C->E",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.9708876669627621,
+   "final_norm": 1.3273488915848692,
+   "relative_change": 1.0172118267901342,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.7962982332519766,
+   "spectral_norm": 1.083623481616749,
+   "init_effective_rank": 2.959911727375588
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_C->F",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1906576838116811,
+   "final_norm": 1.8014160330024105,
+   "relative_change": 1.141502224817482,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.5458127014317355,
+   "spectral_norm": 1.1152334487796642,
+   "init_effective_rank": 5.622781948417429
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_C->H",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.463541999044688,
+   "final_norm": 3.5570558112734894,
+   "relative_change": 1.3183061217147534,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.489889904352623,
+   "spectral_norm": 1.9821820034526734,
+   "init_effective_rank": 13.931559683029121
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_D->A",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.7814957116728349,
+   "final_norm": 1.279751323076481,
+   "relative_change": 1.2976989592535235,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.9662575095994317,
+   "spectral_norm": 0.8633859114711596,
+   "init_effective_rank": 2.905200694390995
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_D->B",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.2006823694086375,
+   "final_norm": 1.8569151229353673,
+   "relative_change": 1.0460132674377212,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.584805315410201,
+   "spectral_norm": 1.1733856880673263,
+   "init_effective_rank": 5.856198096565252
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_D->C",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.8378922631773009,
+   "final_norm": 1.2603487305660386,
+   "relative_change": 1.1505076942760586,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.891234308065324,
+   "spectral_norm": 0.9595175866676742,
+   "init_effective_rank": 2.917833539044195
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_D->E",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.7824534565128598,
+   "final_norm": 1.2771015941235784,
+   "relative_change": 1.2105738085415496,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.960503623198598,
+   "spectral_norm": 0.8869227159197814,
+   "init_effective_rank": 2.9517472392470196
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_D->F",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.2634140715716893,
+   "final_norm": 1.9247723698620334,
+   "relative_change": 0.9746773956974073,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.763585664075007,
+   "spectral_norm": 1.114381556088021,
+   "init_effective_rank": 5.80590776671354
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_E->A",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.905924032739392,
+   "final_norm": 1.2190008081599346,
+   "relative_change": 1.3622672818598702,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.856789170930899,
+   "spectral_norm": 0.9204197761529829,
+   "init_effective_rank": 2.9464309247504925
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_E->B",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1796690712496818,
+   "final_norm": 2.0403821467866647,
+   "relative_change": 1.275927995484117,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.365654295538632,
+   "spectral_norm": 1.2850719795737628,
+   "init_effective_rank": 5.634500004100459
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_E->C",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.8417164436306263,
+   "final_norm": 1.0944726845830075,
+   "relative_change": 1.15399943632924,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.6431598436563255,
+   "spectral_norm": 0.9675344140208065,
+   "init_effective_rank": 2.934271161191951
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_E->D",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1946863175183902,
+   "final_norm": 1.819010018537975,
+   "relative_change": 1.0516777756725202,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.381442594824827,
+   "spectral_norm": 1.1309281458150449,
+   "init_effective_rank": 5.639420045029005
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_E->F",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.305532234324783,
+   "final_norm": 1.740625088541302,
+   "relative_change": 0.9811965476311453,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.702337024462125,
+   "spectral_norm": 0.9912542213428157,
+   "init_effective_rank": 5.344336276871244
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_E->I",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.468922853573248,
+   "final_norm": 4.334229621804836,
+   "relative_change": 1.6365215964204933,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.752906574941381,
+   "spectral_norm": 2.3063656539988697,
+   "init_effective_rank": 14.417803693693672
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_F->A",
+   "shape": [
+    30,
+    2
+   ],
+   "size": 60,
+   "init_norm": 0.6226795136072913,
+   "final_norm": 1.212121662706519,
+   "relative_change": 1.5627751926492108,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9920950342257868,
+   "spectral_norm": 0.9296594818455302,
+   "init_effective_rank": 1.9923683958652494
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_F->B",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.1656909890485871,
+   "final_norm": 1.7390945172443981,
+   "relative_change": 1.0554294095302044,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.694527325038174,
+   "spectral_norm": 1.0493191507194262,
+   "init_effective_rank": 5.821476502089174
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_F->C",
+   "shape": [
+    30,
+    2
+   ],
+   "size": 60,
+   "init_norm": 0.780120677288713,
+   "final_norm": 1.1905048783449788,
+   "relative_change": 1.0882459039828367,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9828722504943566,
+   "spectral_norm": 0.9440018361239544,
+   "init_effective_rank": 1.994758770586439
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_F->D",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.1870278732417232,
+   "final_norm": 2.0173294064771325,
+   "relative_change": 1.2240189168361961,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.7005727248342515,
+   "spectral_norm": 1.1178555625218076,
+   "init_effective_rank": 5.7766229060380185
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_F->E",
+   "shape": [
+    30,
+    2
+   ],
+   "size": 60,
+   "init_norm": 0.742284646366002,
+   "final_norm": 1.1154251216741582,
+   "relative_change": 0.9659803213324978,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.994522159412413,
+   "spectral_norm": 0.8448016764034808,
+   "init_effective_rank": 1.9767794072792124
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_G->A",
+   "shape": [
+    24,
+    2
+   ],
+   "size": 48,
+   "init_norm": 0.6893454008824084,
+   "final_norm": 1.574235286090727,
+   "relative_change": 1.9340807845891614,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.965395966672542,
+   "spectral_norm": 1.298186144500247,
+   "init_effective_rank": 1.9729013206680424
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_H->C",
+   "shape": [
+    24,
+    2
+   ],
+   "size": 48,
+   "init_norm": 0.9022504920813561,
+   "final_norm": 1.6828932694689256,
+   "relative_change": 1.3553024805574285,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.8690327307672672,
+   "spectral_norm": 1.5251254354003065,
+   "init_effective_rank": 1.9961140560761694
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "M_I->E",
+   "shape": [
+    24,
+    2
+   ],
+   "size": 48,
+   "init_norm": 0.6535943690635998,
+   "final_norm": 1.6038073518995999,
+   "relative_change": 2.070648682896883,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.8311827643488405,
+   "spectral_norm": 1.481438889534199,
+   "init_effective_rank": 1.9488911207592403
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "b_A",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.036445086148487266,
+   "relative_change": 0.036445086148487266,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "b_B",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.15245378173466756,
+   "relative_change": 0.15245378173466756,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "b_C",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.059963759726876516,
+   "relative_change": 0.059963759726876516,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "b_D",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.16927641215049347,
+   "relative_change": 0.16927641215049347,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "b_E",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.053596146721095375,
+   "relative_change": 0.053596146721095375,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "b_F",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.19744772335207472,
+   "relative_change": 0.19744772335207472,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "b_G",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.01028638294485293,
+   "relative_change": 0.01028638294485293,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "b_H",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.020662551345040414,
+   "relative_change": 0.020662551345040414,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/unrolled",
+   "name": "b_I",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.014299807584194583,
+   "relative_change": 0.014299807584194583,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_A->B",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1698598677806062,
+   "final_norm": 1.6303278241826178,
+   "relative_change": 1.17996917324102,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.295686997872427,
+   "spectral_norm": 0.9343955735341445,
+   "init_effective_rank": 5.6520062011399155
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_A->C",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.9675427732245865,
+   "final_norm": 0.8790104896841396,
+   "relative_change": 1.2192739759559041,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.1032718832351067,
+   "spectral_norm": 0.8473487833985318,
+   "init_effective_rank": 2.9533857382366233
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_A->D",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.3607447076505976,
+   "final_norm": 1.846294308413764,
+   "relative_change": 1.0074224148964823,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.498181559376978,
+   "spectral_norm": 1.1552257491852704,
+   "init_effective_rank": 5.668291361505284
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_A->E",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.9264454659858146,
+   "final_norm": 0.816850095472794,
+   "relative_change": 1.212403056735156,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.893303730097369,
+   "spectral_norm": 0.5990308206865465,
+   "init_effective_rank": 2.887151682757436
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_A->F",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.2580863562285833,
+   "final_norm": 1.7730163231630112,
+   "relative_change": 1.0880645701589933,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.619985141306724,
+   "spectral_norm": 0.9990692116998904,
+   "init_effective_rank": 5.484040540510944
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_A->G",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.3164435874653306,
+   "final_norm": 3.5541242448613843,
+   "relative_change": 1.6877670260796702,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.279476923423477,
+   "spectral_norm": 1.3263239026700633,
+   "init_effective_rank": 14.240757603853499
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_B->A",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.7572554747350067,
+   "final_norm": 2.2303659677365832,
+   "relative_change": 2.261508262443816,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.994478297961037,
+   "spectral_norm": 1.3900282868591352,
+   "init_effective_rank": 2.992146326115975
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_B->C",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.8369044279749365,
+   "final_norm": 1.8271664999470898,
+   "relative_change": 1.4118477742056568,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.969342704750106,
+   "spectral_norm": 1.1731727295276164,
+   "init_effective_rank": 2.9892416031868247
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_B->D",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.1909709263727954,
+   "final_norm": 2.013814329255339,
+   "relative_change": 1.3035374179014936,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.786765269102182,
+   "spectral_norm": 1.0726332757252954,
+   "init_effective_rank": 5.849758453784136
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_B->E",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.8680678840472202,
+   "final_norm": 1.8559517338772527,
+   "relative_change": 1.4409649766766117,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.97606571770174,
+   "spectral_norm": 1.209313271106803,
+   "init_effective_rank": 2.9399792298659824
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_B->F",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.2407744451117722,
+   "final_norm": 2.1709220962360036,
+   "relative_change": 1.3071416007779146,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.731456239975947,
+   "spectral_norm": 1.2723645789025486,
+   "init_effective_rank": 5.903573179443607
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_C->A",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.8384982515502543,
+   "final_norm": 0.7724182038912112,
+   "relative_change": 0.9102191974711341,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.9085666602811724,
+   "spectral_norm": 0.5375943581742845,
+   "init_effective_rank": 2.8147387484340203
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_C->B",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1421187831354218,
+   "final_norm": 1.476229488700663,
+   "relative_change": 0.7923779433364598,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.728316371650565,
+   "spectral_norm": 0.8516817045546748,
+   "init_effective_rank": 5.646563500999056
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_C->D",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.2629616511030264,
+   "final_norm": 1.5502880269426504,
+   "relative_change": 0.8066948471535221,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.651981616138522,
+   "spectral_norm": 0.9773497838917241,
+   "init_effective_rank": 5.828157928586355
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_C->E",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.9708876669627621,
+   "final_norm": 0.818406319295246,
+   "relative_change": 0.7023733437499746,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.907849337618897,
+   "spectral_norm": 0.6123930321789063,
+   "init_effective_rank": 2.959911727375588
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_C->F",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1906576838116811,
+   "final_norm": 1.6075598772950923,
+   "relative_change": 0.8895894152676138,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.596279667536223,
+   "spectral_norm": 0.9232501009143967,
+   "init_effective_rank": 5.622781948417429
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_C->H",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.463541999044688,
+   "final_norm": 3.3735581248735143,
+   "relative_change": 1.2255519229994092,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.410322632694536,
+   "spectral_norm": 1.3890460876794026,
+   "init_effective_rank": 13.931559683029121
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_D->A",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.7814957116728349,
+   "final_norm": 2.0803194119448722,
+   "relative_change": 1.9602483751637578,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.9894946066128725,
+   "spectral_norm": 1.3260963858367036,
+   "init_effective_rank": 2.905200694390995
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_D->B",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.2006823694086375,
+   "final_norm": 2.207431841581221,
+   "relative_change": 1.3589539748120283,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.815646447672811,
+   "spectral_norm": 1.1781724738984323,
+   "init_effective_rank": 5.856198096565252
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_D->C",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.8378922631773009,
+   "final_norm": 1.7736296408110095,
+   "relative_change": 1.4202272923333548,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.966557188507819,
+   "spectral_norm": 1.2055474324807143,
+   "init_effective_rank": 2.917833539044195
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_D->E",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.7824534565128598,
+   "final_norm": 1.71142622060405,
+   "relative_change": 1.5481758851877583,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.942176830197639,
+   "spectral_norm": 1.177782490007565,
+   "init_effective_rank": 2.9517472392470196
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_D->F",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.2634140715716893,
+   "final_norm": 2.2776613087090505,
+   "relative_change": 1.2891619301418091,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.791488482465569,
+   "spectral_norm": 1.2580258520787473,
+   "init_effective_rank": 5.80590776671354
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_E->A",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.905924032739392,
+   "final_norm": 1.065778876010813,
+   "relative_change": 1.1573803949217742,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.887672790620631,
+   "spectral_norm": 0.8080748079832762,
+   "init_effective_rank": 2.9464309247504925
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_E->B",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1796690712496818,
+   "final_norm": 1.5239699057197171,
+   "relative_change": 0.9008152012342329,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.716321835595856,
+   "spectral_norm": 0.8355702355774265,
+   "init_effective_rank": 5.634500004100459
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_E->C",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.8417164436306263,
+   "final_norm": 0.7736963819833453,
+   "relative_change": 0.7628328869038923,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.8422316472755274,
+   "spectral_norm": 0.6012179209240561,
+   "init_effective_rank": 2.934271161191951
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_E->D",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1946863175183902,
+   "final_norm": 1.5235471966878982,
+   "relative_change": 0.9807168872897697,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.64636401384923,
+   "spectral_norm": 0.9105716571937122,
+   "init_effective_rank": 5.639420045029005
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_E->F",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.305532234324783,
+   "final_norm": 1.59149775375114,
+   "relative_change": 0.8689867362407179,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.750610387594856,
+   "spectral_norm": 0.851363728878301,
+   "init_effective_rank": 5.344336276871244
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_E->I",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.468922853573248,
+   "final_norm": 3.305412725694482,
+   "relative_change": 1.367550090980564,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.533599671435185,
+   "spectral_norm": 1.342036226482556,
+   "init_effective_rank": 14.417803693693672
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_F->A",
+   "shape": [
+    30,
+    2
+   ],
+   "size": 60,
+   "init_norm": 0.6226795136072913,
+   "final_norm": 1.7227672057030285,
+   "relative_change": 2.0455324868918976,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.996709048867181,
+   "spectral_norm": 1.2859582220051429,
+   "init_effective_rank": 1.9923683958652494
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_F->B",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.1656909890485871,
+   "final_norm": 2.512373445982545,
+   "relative_change": 1.647313146046126,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.785561946397183,
+   "spectral_norm": 1.2774829107467947,
+   "init_effective_rank": 5.821476502089174
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_F->C",
+   "shape": [
+    30,
+    2
+   ],
+   "size": 60,
+   "init_norm": 0.780120677288713,
+   "final_norm": 1.6341628397360082,
+   "relative_change": 1.3471528480247934,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9980950453406643,
+   "spectral_norm": 1.2048183411200277,
+   "init_effective_rank": 1.994758770586439
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_F->D",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.1870278732417232,
+   "final_norm": 2.377883426753675,
+   "relative_change": 1.4960635755626526,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.73725861140516,
+   "spectral_norm": 1.3308105362347151,
+   "init_effective_rank": 5.7766229060380185
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_F->E",
+   "shape": [
+    30,
+    2
+   ],
+   "size": 60,
+   "init_norm": 0.742284646366002,
+   "final_norm": 1.5075058427074297,
+   "relative_change": 1.2922837535063503,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9806472531789832,
+   "spectral_norm": 1.202776705064667,
+   "init_effective_rank": 1.9767794072792124
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_G->A",
+   "shape": [
+    24,
+    2
+   ],
+   "size": 48,
+   "init_norm": 0.6893454008824084,
+   "final_norm": 1.1411938266202057,
+   "relative_change": 1.7990204513141859,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.999783692574833,
+   "spectral_norm": 0.8187255262313691,
+   "init_effective_rank": 1.9729013206680424
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_H->C",
+   "shape": [
+    24,
+    2
+   ],
+   "size": 48,
+   "init_norm": 0.9022504920813561,
+   "final_norm": 0.8286325404341026,
+   "relative_change": 1.294787539443484,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9112855480591282,
+   "spectral_norm": 0.7292022036329948,
+   "init_effective_rank": 1.9961140560761694
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "M_I->E",
+   "shape": [
+    24,
+    2
+   ],
+   "size": 48,
+   "init_norm": 0.6535943690635998,
+   "final_norm": 1.0026539127658174,
+   "relative_change": 1.679330752542739,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.7782223769275423,
+   "spectral_norm": 0.9446248883761501,
+   "init_effective_rank": 1.9488911207592403
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "b_A",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.04895272016221958,
+   "relative_change": 0.04895272016221958,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "b_B",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.13863499151176653,
+   "relative_change": 0.13863499151176653,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "b_C",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.0626984353923899,
+   "relative_change": 0.0626984353923899,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "b_D",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.16971400376367035,
+   "relative_change": 0.16971400376367035,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "b_E",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.03888065738026872,
+   "relative_change": 0.03888065738026872,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "b_F",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.20569343536057205,
+   "relative_change": 0.20569343536057205,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "b_G",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.023313889429729572,
+   "relative_change": 0.023313889429729572,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "b_H",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.02781751205935235,
+   "relative_change": 0.02781751205935235,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/starprop",
+   "name": "b_I",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.026303733951367807,
+   "relative_change": 0.026303733951367807,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_A->B",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1698598677806062,
+   "final_norm": 1.6429151202941739,
+   "relative_change": 1.1776864909944915,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.310720759262524,
+   "spectral_norm": 0.957704940707308,
+   "init_effective_rank": 5.6520062011399155
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_A->C",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.9675427732245865,
+   "final_norm": 0.8827659404008228,
+   "relative_change": 1.2246380306156057,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.0980286889779975,
+   "spectral_norm": 0.850987459313607,
+   "init_effective_rank": 2.9533857382366233
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_A->D",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.3607447076505976,
+   "final_norm": 1.8369484284440338,
+   "relative_change": 1.0041117131040598,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.4998865741520895,
+   "spectral_norm": 1.1533919359225249,
+   "init_effective_rank": 5.668291361505284
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_A->E",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.9264454659858146,
+   "final_norm": 0.8134561254323535,
+   "relative_change": 1.2009632121111762,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.9069805164355205,
+   "spectral_norm": 0.5920219264836342,
+   "init_effective_rank": 2.887151682757436
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_A->F",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.2580863562285833,
+   "final_norm": 1.7260933976657573,
+   "relative_change": 1.0608493931021146,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.538667672989542,
+   "spectral_norm": 1.0059551355850362,
+   "init_effective_rank": 5.484040540510944
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_A->G",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.3164435874653306,
+   "final_norm": 3.5475066430784694,
+   "relative_change": 1.6837622053972936,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.282787839775954,
+   "spectral_norm": 1.3288072587010242,
+   "init_effective_rank": 14.240757603853499
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_B->A",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.7572554747350067,
+   "final_norm": 2.231769336367506,
+   "relative_change": 2.2705530803081326,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.9930088017249386,
+   "spectral_norm": 1.4034992703519478,
+   "init_effective_rank": 2.992146326115975
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_B->C",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.8369044279749365,
+   "final_norm": 1.8435157535693332,
+   "relative_change": 1.4421273655288716,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.9703405288091176,
+   "spectral_norm": 1.1938574568469194,
+   "init_effective_rank": 2.9892416031868247
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_B->D",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.1909709263727954,
+   "final_norm": 2.0294810301645048,
+   "relative_change": 1.3085609775254874,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.799813242432714,
+   "spectral_norm": 1.081158635769485,
+   "init_effective_rank": 5.849758453784136
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_B->E",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.8680678840472202,
+   "final_norm": 1.86607875766566,
+   "relative_change": 1.4547397407351434,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.9754995657032914,
+   "spectral_norm": 1.216010926830635,
+   "init_effective_rank": 2.9399792298659824
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_B->F",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.2407744451117722,
+   "final_norm": 2.191179562392219,
+   "relative_change": 1.3294604382667474,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.733032440745161,
+   "spectral_norm": 1.3086471399358381,
+   "init_effective_rank": 5.903573179443607
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_C->A",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.8384982515502543,
+   "final_norm": 0.7705921620191369,
+   "relative_change": 0.8991654358260135,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.910098171653078,
+   "spectral_norm": 0.5405878237040914,
+   "init_effective_rank": 2.8147387484340203
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_C->B",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1421187831354218,
+   "final_norm": 1.470806971998754,
+   "relative_change": 0.7921772490376728,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.745831099415505,
+   "spectral_norm": 0.8487958409483254,
+   "init_effective_rank": 5.646563500999056
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_C->D",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.2629616511030264,
+   "final_norm": 1.559928710001583,
+   "relative_change": 0.8101537883486013,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.64577375322602,
+   "spectral_norm": 0.9842578961839592,
+   "init_effective_rank": 5.828157928586355
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_C->E",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.9708876669627621,
+   "final_norm": 0.8131702674440274,
+   "relative_change": 0.7126537193592776,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.8974740238298256,
+   "spectral_norm": 0.6124020052529796,
+   "init_effective_rank": 2.959911727375588
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_C->F",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1906576838116811,
+   "final_norm": 1.621832924804635,
+   "relative_change": 0.897898165259518,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.614324643692985,
+   "spectral_norm": 0.9247193454554494,
+   "init_effective_rank": 5.622781948417429
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_C->H",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.463541999044688,
+   "final_norm": 3.353144157701141,
+   "relative_change": 1.2167370967682123,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.402766400201504,
+   "spectral_norm": 1.37227981654952,
+   "init_effective_rank": 13.931559683029121
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_D->A",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.7814957116728349,
+   "final_norm": 2.0628468494365984,
+   "relative_change": 1.941972834962265,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.9887309717654897,
+   "spectral_norm": 1.319426846442684,
+   "init_effective_rank": 2.905200694390995
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_D->B",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.2006823694086375,
+   "final_norm": 2.211429357530331,
+   "relative_change": 1.3655350269345001,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.837115276121192,
+   "spectral_norm": 1.1575856456010036,
+   "init_effective_rank": 5.856198096565252
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_D->C",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.8378922631773009,
+   "final_norm": 1.7636280576188692,
+   "relative_change": 1.4128294563995603,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.965382501171645,
+   "spectral_norm": 1.1991616968023389,
+   "init_effective_rank": 2.917833539044195
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_D->E",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.7824534565128598,
+   "final_norm": 1.7231107787315327,
+   "relative_change": 1.559016971391665,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.941469490489691,
+   "spectral_norm": 1.179803795403778,
+   "init_effective_rank": 2.9517472392470196
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_D->F",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.2634140715716893,
+   "final_norm": 2.2887779762272094,
+   "relative_change": 1.2954192510067357,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.788612211300825,
+   "spectral_norm": 1.2490427480994013,
+   "init_effective_rank": 5.80590776671354
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_E->A",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.905924032739392,
+   "final_norm": 1.0624085893376685,
+   "relative_change": 1.1561980590726755,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.8977916264392385,
+   "spectral_norm": 0.79918892964081,
+   "init_effective_rank": 2.9464309247504925
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_E->B",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1796690712496818,
+   "final_norm": 1.531653825213181,
+   "relative_change": 0.905420822521547,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.724479406446585,
+   "spectral_norm": 0.836738257891899,
+   "init_effective_rank": 5.634500004100459
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_E->C",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.8417164436306263,
+   "final_norm": 0.7732506729456688,
+   "relative_change": 0.765618843583757,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.8428964854814005,
+   "spectral_norm": 0.5955775397902886,
+   "init_effective_rank": 2.934271161191951
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_E->D",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1946863175183902,
+   "final_norm": 1.5177794137555733,
+   "relative_change": 0.9700145159457975,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.6151809963040895,
+   "spectral_norm": 0.9218860556811698,
+   "init_effective_rank": 5.639420045029005
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_E->F",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.305532234324783,
+   "final_norm": 1.5947643441069934,
+   "relative_change": 0.8696071986837454,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.759998599835912,
+   "spectral_norm": 0.8502995367956602,
+   "init_effective_rank": 5.344336276871244
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_E->I",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.468922853573248,
+   "final_norm": 3.3121584329763087,
+   "relative_change": 1.3659803056808972,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.527744100446673,
+   "spectral_norm": 1.3471250030402107,
+   "init_effective_rank": 14.417803693693672
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_F->A",
+   "shape": [
+    30,
+    2
+   ],
+   "size": 60,
+   "init_norm": 0.6226795136072913,
+   "final_norm": 1.7000927712031841,
+   "relative_change": 2.0060584328568143,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9976878974898504,
+   "spectral_norm": 1.2585027959135069,
+   "init_effective_rank": 1.9923683958652494
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_F->B",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.1656909890485871,
+   "final_norm": 2.4770248637539694,
+   "relative_change": 1.6147036518710847,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.799034231109671,
+   "spectral_norm": 1.2529439729696858,
+   "init_effective_rank": 5.821476502089174
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_F->C",
+   "shape": [
+    30,
+    2
+   ],
+   "size": 60,
+   "init_norm": 0.780120677288713,
+   "final_norm": 1.6246739957266203,
+   "relative_change": 1.3263516551842456,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9983916551848753,
+   "spectral_norm": 1.1939336126283668,
+   "init_effective_rank": 1.994758770586439
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_F->D",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.1870278732417232,
+   "final_norm": 2.3758420285737456,
+   "relative_change": 1.493764360513764,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.764891821185388,
+   "spectral_norm": 1.2972010419699143,
+   "init_effective_rank": 5.7766229060380185
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_F->E",
+   "shape": [
+    30,
+    2
+   ],
+   "size": 60,
+   "init_norm": 0.742284646366002,
+   "final_norm": 1.5205095736070307,
+   "relative_change": 1.3019296825006699,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9803066244187781,
+   "spectral_norm": 1.2142495205329,
+   "init_effective_rank": 1.9767794072792124
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_G->A",
+   "shape": [
+    24,
+    2
+   ],
+   "size": 48,
+   "init_norm": 0.6893454008824084,
+   "final_norm": 1.1377043724565274,
+   "relative_change": 1.7969360987182166,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.999647849646809,
+   "spectral_norm": 0.8194310025016917,
+   "init_effective_rank": 1.9729013206680424
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_H->C",
+   "shape": [
+    24,
+    2
+   ],
+   "size": 48,
+   "init_norm": 0.9022504920813561,
+   "final_norm": 0.8196817933091468,
+   "relative_change": 1.2913912669521204,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9162670387168406,
+   "spectral_norm": 0.718232361060882,
+   "init_effective_rank": 1.9961140560761694
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "M_I->E",
+   "shape": [
+    24,
+    2
+   ],
+   "size": 48,
+   "init_norm": 0.6535943690635998,
+   "final_norm": 0.995487398639269,
+   "relative_change": 1.6851221557101395,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.7832294580088395,
+   "spectral_norm": 0.9363683207645495,
+   "init_effective_rank": 1.9488911207592403
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "b_A",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.040169757039815075,
+   "relative_change": 0.040169757039815075,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "b_B",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.1490474139701067,
+   "relative_change": 0.1490474139701067,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "b_C",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.06068084192964471,
+   "relative_change": 0.06068084192964471,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "b_D",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.16916121984809668,
+   "relative_change": 0.16916121984809668,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "b_E",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.036694761334610686,
+   "relative_change": 0.036694761334610686,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "b_F",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.20486570854593872,
+   "relative_change": 0.20486570854593872,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "b_G",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.030588395006520625,
+   "relative_change": 0.030588395006520625,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "b_H",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.022498865067494458,
+   "relative_change": 0.022498865067494458,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/consistency",
+   "name": "b_I",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.03439844339458456,
+   "relative_change": 0.03439844339458456,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_A->B",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.2325752606521272,
+   "final_norm": 1.6182253747927984,
+   "relative_change": 0.9205998955028437,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.979775114926282,
+   "spectral_norm": 0.7663149349505584,
+   "init_effective_rank": 14.875920768919658
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_A->C",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8064896953451064,
+   "final_norm": 0.8720880882622533,
+   "relative_change": 1.1968003361551716,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 9.470034316031729,
+   "spectral_norm": 0.6302830079311194,
+   "init_effective_rank": 12.734505430557082
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_A->D",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.1556121268985364,
+   "final_norm": 1.4512702283116745,
+   "relative_change": 0.8625766949001326,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.23109909369188,
+   "spectral_norm": 0.7266055609787996,
+   "init_effective_rank": 14.55710901682268
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_A->E",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.7962715623573283,
+   "final_norm": 0.9660301299809618,
+   "relative_change": 1.2929188495515842,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 10.503955932462732,
+   "spectral_norm": 0.6047263677589337,
+   "init_effective_rank": 12.71169191000079
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_A->F",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.1654855401913489,
+   "final_norm": 1.4185135360004437,
+   "relative_change": 0.8362757096624156,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.210025648471726,
+   "spectral_norm": 0.630285746554861,
+   "init_effective_rank": 14.674602133964582
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_A->G",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.340612223264501,
+   "final_norm": 3.7090431493978673,
+   "relative_change": 1.4675852123243167,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.33744387180081,
+   "spectral_norm": 1.9619058188698815,
+   "init_effective_rank": 14.170635136334248
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_B->A",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.7631781567222968,
+   "final_norm": 1.259597027281392,
+   "relative_change": 1.4539908700529283,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.883240124902525,
+   "spectral_norm": 0.5878805178499815,
+   "init_effective_rank": 14.625517046551145
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_B->C",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.8134994831028778,
+   "final_norm": 1.1016574227991034,
+   "relative_change": 1.0448530721849651,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.220731952219907,
+   "spectral_norm": 0.5064825087760775,
+   "init_effective_rank": 14.651208406945319
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_B->D",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.248218855826372,
+   "final_norm": 2.2196012850965854,
+   "relative_change": 1.5113341452003224,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 21.894099946807618,
+   "spectral_norm": 0.9780518433119804,
+   "init_effective_rank": 24.251572946288043
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_B->E",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.8318132330633922,
+   "final_norm": 1.2114634569298341,
+   "relative_change": 1.1977139440544162,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.329843856623183,
+   "spectral_norm": 0.5624426503167347,
+   "init_effective_rank": 14.64653833473229
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_B->F",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.210277878662851,
+   "final_norm": 1.9867267748708999,
+   "relative_change": 1.298734614375726,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 22.379522977904564,
+   "spectral_norm": 0.8281760440681475,
+   "init_effective_rank": 24.231369132270526
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_C->A",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.7911733633181797,
+   "final_norm": 0.9105212922061481,
+   "relative_change": 0.957486218921243,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 11.040622473909394,
+   "spectral_norm": 0.5399871508846511,
+   "init_effective_rank": 12.816271693079843
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_C->B",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.2210385219727793,
+   "final_norm": 1.6283162460894935,
+   "relative_change": 0.912643279235996,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.5482117684344,
+   "spectral_norm": 0.8612923222326985,
+   "init_effective_rank": 14.460766262862885
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_C->D",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.2317176928249338,
+   "final_norm": 1.6631358385885855,
+   "relative_change": 0.9348838050491552,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.670795397683941,
+   "spectral_norm": 0.8371695797833792,
+   "init_effective_rank": 14.616410758505184
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_C->E",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8823076751366163,
+   "final_norm": 0.9607512208662841,
+   "relative_change": 0.9912226173898686,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 10.897396970113858,
+   "spectral_norm": 0.530617491739364,
+   "init_effective_rank": 13.12994552446284
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_C->F",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.2282424295619634,
+   "final_norm": 1.6733297759297119,
+   "relative_change": 0.8615854772268141,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.922059101187441,
+   "spectral_norm": 0.8275732231600823,
+   "init_effective_rank": 14.912308867221325
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_C->H",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.366863330918536,
+   "final_norm": 3.878551012461984,
+   "relative_change": 1.3997013834910121,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.598657119125729,
+   "spectral_norm": 2.325624861247959,
+   "init_effective_rank": 14.077180454971268
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_D->A",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.7909789904856239,
+   "final_norm": 1.3095469565673643,
+   "relative_change": 1.3490539215819366,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.656750137396841,
+   "spectral_norm": 0.6750576305394118,
+   "init_effective_rank": 14.743095430250582
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_D->B",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.2112742247101904,
+   "final_norm": 2.06423125091286,
+   "relative_change": 1.420851120347508,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 22.09362888885116,
+   "spectral_norm": 0.8662787396464456,
+   "init_effective_rank": 24.419502321709643
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_D->C",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.805023195380491,
+   "final_norm": 1.076180957081696,
+   "relative_change": 1.0453137072015926,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.003161325978835,
+   "spectral_norm": 0.4986673098515871,
+   "init_effective_rank": 14.480359861945324
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_D->E",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.8181169333144034,
+   "final_norm": 1.247867800605225,
+   "relative_change": 1.1918564747363047,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.163600165216744,
+   "spectral_norm": 0.5855787603577682,
+   "init_effective_rank": 14.707876729061859
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_D->F",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.2259839458213408,
+   "final_norm": 2.0207747086589554,
+   "relative_change": 1.305095484210404,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 22.79670148827472,
+   "spectral_norm": 0.8302204704924881,
+   "init_effective_rank": 24.225805898955993
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_E->A",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.9069793701274372,
+   "final_norm": 1.4124925314427144,
+   "relative_change": 1.3442197832412086,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 10.92684774765766,
+   "spectral_norm": 0.797964971728506,
+   "init_effective_rank": 12.972498196409845
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_E->B",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.2344463623061828,
+   "final_norm": 2.067912733189958,
+   "relative_change": 1.2118466314760132,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.568855798316283,
+   "spectral_norm": 1.0304016793940298,
+   "init_effective_rank": 14.312532944899258
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_E->C",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.773488628031886,
+   "final_norm": 1.0585476008840984,
+   "relative_change": 1.317389359159426,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 11.043436405553226,
+   "spectral_norm": 0.5779953352116562,
+   "init_effective_rank": 12.68355320987139
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_E->D",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.3041610980482201,
+   "final_norm": 2.0196940053391543,
+   "relative_change": 1.1189944316011926,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.936739510482186,
+   "spectral_norm": 0.9342270730970637,
+   "init_effective_rank": 14.892742677988597
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_E->F",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.1813774736978375,
+   "final_norm": 1.9561296931961387,
+   "relative_change": 1.1842854061264207,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.136731249554048,
+   "spectral_norm": 1.0462396922571104,
+   "init_effective_rank": 14.54012844503551
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_E->I",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.5348423777204507,
+   "final_norm": 4.371915745826118,
+   "relative_change": 1.5404038788799304,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.973342149568998,
+   "spectral_norm": 2.280210065776015,
+   "init_effective_rank": 14.247782154027142
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_F->A",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.8043959616689844,
+   "final_norm": 1.3149446034739072,
+   "relative_change": 1.3717915912027046,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.739845089074157,
+   "spectral_norm": 0.6301056394921912,
+   "init_effective_rank": 14.219710103474377
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_F->B",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.238467109381105,
+   "final_norm": 2.0727803499151207,
+   "relative_change": 1.332267102765674,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 22.54889808852303,
+   "spectral_norm": 0.8064522452874298,
+   "init_effective_rank": 23.79914262552442
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_F->C",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.7487128979236825,
+   "final_norm": 1.0130375921363748,
+   "relative_change": 1.1192757579409665,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.175962205378436,
+   "spectral_norm": 0.4724348481803196,
+   "init_effective_rank": 14.880340034253987
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_F->D",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.2470394014482673,
+   "final_norm": 2.132017840805356,
+   "relative_change": 1.4184804630253007,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 21.87797450208814,
+   "spectral_norm": 0.9622227693036091,
+   "init_effective_rank": 24.075106307915185
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_F->E",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.7876006110822408,
+   "final_norm": 1.164699012823564,
+   "relative_change": 1.249184738555009,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.181448369441474,
+   "spectral_norm": 0.5451780312327875,
+   "init_effective_rank": 14.760307975581224
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_G->A",
+   "shape": [
+    24,
+    16
+   ],
+   "size": 384,
+   "init_norm": 0.8201282870551123,
+   "final_norm": 1.0767841719766318,
+   "relative_change": 1.0957903008559546,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.085536857456617,
+   "spectral_norm": 0.46640521068007335,
+   "init_effective_rank": 14.35508608341475
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_H->C",
+   "shape": [
+    24,
+    16
+   ],
+   "size": 384,
+   "init_norm": 0.8071061290184498,
+   "final_norm": 0.9989823890190843,
+   "relative_change": 1.0351815439392733,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.568670773343944,
+   "spectral_norm": 0.5207703186094368,
+   "init_effective_rank": 14.036136166327106
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "M_I->E",
+   "shape": [
+    24,
+    16
+   ],
+   "size": 384,
+   "init_norm": 0.8090755963175464,
+   "final_norm": 0.952965688864071,
+   "relative_change": 1.0595450145877736,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.883260846478091,
+   "spectral_norm": 0.45505052872232854,
+   "init_effective_rank": 14.038464193656672
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "b_A",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.162338387504019,
+   "relative_change": 0.162338387504019,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "b_B",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.2526297879390492,
+   "relative_change": 0.2526297879390492,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "b_C",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.07532403553357078,
+   "relative_change": 0.07532403553357078,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "b_D",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.3320525419662613,
+   "relative_change": 0.3320525419662613,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "b_E",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.12743119730739194,
+   "relative_change": 0.12743119730739194,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "b_F",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.22904018523386763,
+   "relative_change": 0.22904018523386763,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "b_G",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.02538789938275714,
+   "relative_change": 0.02538789938275714,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "b_H",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.040252253161969065,
+   "relative_change": 0.040252253161969065,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/implicit",
+   "name": "b_I",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.059090942770488784,
+   "relative_change": 0.059090942770488784,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_A->B",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.2325752606521272,
+   "final_norm": 1.413738268651386,
+   "relative_change": 0.8377202750166115,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.91876437910663,
+   "spectral_norm": 0.6904149435354647,
+   "init_effective_rank": 14.875920768919658
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_A->C",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8064896953451064,
+   "final_norm": 0.999138118537027,
+   "relative_change": 1.3602220736838182,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 8.044173022977086,
+   "spectral_norm": 0.8302433018604267,
+   "init_effective_rank": 12.734505430557082
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_A->D",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.1556121268985364,
+   "final_norm": 1.2207761968865698,
+   "relative_change": 0.8041722668879079,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.771483474301908,
+   "spectral_norm": 0.5527553539255331,
+   "init_effective_rank": 14.55710901682268
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_A->E",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.7962715623573283,
+   "final_norm": 1.1534339733937564,
+   "relative_change": 1.5578147929369148,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 8.841975375572254,
+   "spectral_norm": 0.7725915041156863,
+   "init_effective_rank": 12.71169191000079
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_A->F",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.1654855401913489,
+   "final_norm": 1.2917854055777453,
+   "relative_change": 0.859690182171827,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.809361860300488,
+   "spectral_norm": 0.578448258177482,
+   "init_effective_rank": 14.674602133964582
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_A->G",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.340612223264501,
+   "final_norm": 3.6625003345997182,
+   "relative_change": 1.4803162720416738,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.052617161302365,
+   "spectral_norm": 1.9799135694856285,
+   "init_effective_rank": 14.170635136334248
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_B->A",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.7631781567222968,
+   "final_norm": 1.293787123511179,
+   "relative_change": 1.532631733028705,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.382119857891228,
+   "spectral_norm": 0.6521902936306462,
+   "init_effective_rank": 14.625517046551145
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_B->C",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.8134994831028778,
+   "final_norm": 1.1286730466336692,
+   "relative_change": 1.1060571545845927,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.671637811932467,
+   "spectral_norm": 0.5400158611481376,
+   "init_effective_rank": 14.651208406945319
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_B->D",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.248218855826372,
+   "final_norm": 1.6741165389607964,
+   "relative_change": 1.10234545340006,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 23.653855801243406,
+   "spectral_norm": 0.6873738935819077,
+   "init_effective_rank": 24.251572946288043
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_B->E",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.8318132330633922,
+   "final_norm": 1.2022107522838346,
+   "relative_change": 1.1574509125108052,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.890302068931193,
+   "spectral_norm": 0.5784766622086819,
+   "init_effective_rank": 14.64653833473229
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_B->F",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.210277878662851,
+   "final_norm": 1.6174421626182716,
+   "relative_change": 1.069364041591514,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 24.08868531615099,
+   "spectral_norm": 0.5683086590367915,
+   "init_effective_rank": 24.231369132270526
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_C->A",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.7911733633181797,
+   "final_norm": 1.0279419096427396,
+   "relative_change": 1.1677853595481018,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 10.398132958494827,
+   "spectral_norm": 0.6588251656601045,
+   "init_effective_rank": 12.816271693079843
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_C->B",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.2210385219727793,
+   "final_norm": 1.5703966716666393,
+   "relative_change": 0.905906208922916,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.956626943036696,
+   "spectral_norm": 0.850797404604533,
+   "init_effective_rank": 14.460766262862885
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_C->D",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.2317176928249338,
+   "final_norm": 1.7057029707489713,
+   "relative_change": 0.9753830891262295,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.370896169522744,
+   "spectral_norm": 0.8205883409692337,
+   "init_effective_rank": 14.616410758505184
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_C->E",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8823076751366163,
+   "final_norm": 1.1411948388803008,
+   "relative_change": 1.281235934057623,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 10.034727494124446,
+   "spectral_norm": 0.7097065859831924,
+   "init_effective_rank": 13.12994552446284
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_C->F",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.2282424295619634,
+   "final_norm": 1.7500602628988315,
+   "relative_change": 0.9286839657351993,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.282138778033438,
+   "spectral_norm": 0.9193114126399236,
+   "init_effective_rank": 14.912308867221325
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_C->H",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.366863330918536,
+   "final_norm": 3.8280982052047308,
+   "relative_change": 1.3816061958876658,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.509724407272895,
+   "spectral_norm": 2.2696608621349874,
+   "init_effective_rank": 14.077180454971268
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_D->A",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.7909789904856239,
+   "final_norm": 1.2830138511110818,
+   "relative_change": 1.4022333824234496,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.376419988272525,
+   "spectral_norm": 0.6593385538991662,
+   "init_effective_rank": 14.743095430250582
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_D->B",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.2112742247101904,
+   "final_norm": 1.5985843771531116,
+   "relative_change": 1.080129031618382,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 23.439366431205034,
+   "spectral_norm": 0.6430826675781357,
+   "init_effective_rank": 24.419502321709643
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_D->C",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.805023195380491,
+   "final_norm": 1.0717294361995953,
+   "relative_change": 1.1037604407755897,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.517175478161578,
+   "spectral_norm": 0.5772561685165303,
+   "init_effective_rank": 14.480359861945324
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_D->E",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.8181169333144034,
+   "final_norm": 1.21581403701424,
+   "relative_change": 1.1939251424290729,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.601743426766122,
+   "spectral_norm": 0.6100207263511708,
+   "init_effective_rank": 14.707876729061859
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_D->F",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.2259839458213408,
+   "final_norm": 1.6205554518390535,
+   "relative_change": 1.0777583191355844,
+   "fraction_moved": 0.9988888888888889,
+   "unchanged": false,
+   "effective_rank": 23.35414427161578,
+   "spectral_norm": 0.6450899876466525,
+   "init_effective_rank": 24.225805898955993
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_E->A",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.9069793701274372,
+   "final_norm": 1.521019284086389,
+   "relative_change": 1.533103605012846,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 10.253535615724013,
+   "spectral_norm": 0.8234472731363616,
+   "init_effective_rank": 12.972498196409845
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_E->B",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.2344463623061828,
+   "final_norm": 2.062945558264707,
+   "relative_change": 1.2018931716420682,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.206454239945893,
+   "spectral_norm": 1.079818167784514,
+   "init_effective_rank": 14.312532944899258
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_E->C",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.773488628031886,
+   "final_norm": 1.1482702556588704,
+   "relative_change": 1.4272223578309373,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 10.254306859556232,
+   "spectral_norm": 0.7514060621460217,
+   "init_effective_rank": 12.68355320987139
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_E->D",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.3041610980482201,
+   "final_norm": 2.0849966095902532,
+   "relative_change": 1.1509208615584123,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.970612702263956,
+   "spectral_norm": 1.0008586135965982,
+   "init_effective_rank": 14.892742677988597
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_E->F",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.1813774736978375,
+   "final_norm": 2.029352971063224,
+   "relative_change": 1.2725900028658066,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.853123908089422,
+   "spectral_norm": 1.1893446338292033,
+   "init_effective_rank": 14.54012844503551
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_E->I",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.5348423777204507,
+   "final_norm": 4.5011942688580096,
+   "relative_change": 1.5960114341897047,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.842589016348104,
+   "spectral_norm": 2.3486810990075746,
+   "init_effective_rank": 14.247782154027142
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_F->A",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.8043959616689844,
+   "final_norm": 1.354416444168236,
+   "relative_change": 1.5276767438324306,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.06116103687064,
+   "spectral_norm": 0.7506500117115822,
+   "init_effective_rank": 14.219710103474377
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_F->B",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.238467109381105,
+   "final_norm": 1.6465798766351816,
+   "relative_change": 1.0511843444788225,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 23.865393508472177,
+   "spectral_norm": 0.6641232736402716,
+   "init_effective_rank": 23.79914262552442
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_F->C",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.7487128979236825,
+   "final_norm": 1.0486799374932954,
+   "relative_change": 1.195070124984241,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.543338977689684,
+   "spectral_norm": 0.5625069377789252,
+   "init_effective_rank": 14.880340034253987
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_F->D",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.2470394014482673,
+   "final_norm": 1.6922050288555763,
+   "relative_change": 1.1383334999303283,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 22.43286133329608,
+   "spectral_norm": 0.6642044735024394,
+   "init_effective_rank": 24.075106307915185
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_F->E",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.7876006110822408,
+   "final_norm": 1.2739636315723624,
+   "relative_change": 1.383597594118893,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.416640227778807,
+   "spectral_norm": 0.6988390318468428,
+   "init_effective_rank": 14.760307975581224
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_G->A",
+   "shape": [
+    24,
+    16
+   ],
+   "size": 384,
+   "init_norm": 0.8201282870551123,
+   "final_norm": 1.0218039662841563,
+   "relative_change": 1.1511412964713432,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.93693919363393,
+   "spectral_norm": 0.5217487097405402,
+   "init_effective_rank": 14.35508608341475
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_H->C",
+   "shape": [
+    24,
+    16
+   ],
+   "size": 384,
+   "init_norm": 0.8071061290184498,
+   "final_norm": 0.9771311637544976,
+   "relative_change": 1.1845739833046025,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.407987388090776,
+   "spectral_norm": 0.4851248759726241,
+   "init_effective_rank": 14.036136166327106
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "M_I->E",
+   "shape": [
+    24,
+    16
+   ],
+   "size": 384,
+   "init_norm": 0.8090755963175464,
+   "final_norm": 0.9517979144842238,
+   "relative_change": 1.1300354232183425,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.999377985076086,
+   "spectral_norm": 0.5156174517829176,
+   "init_effective_rank": 14.038464193656672
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "b_A",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.022301556025971316,
+   "relative_change": 0.022301556025971316,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "b_B",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.08102946786725568,
+   "relative_change": 0.08102946786725568,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "b_C",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.025555037705747796,
+   "relative_change": 0.025555037705747796,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "b_D",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.10568068105098599,
+   "relative_change": 0.10568068105098599,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "b_E",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.025378793166462077,
+   "relative_change": 0.025378793166462077,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "b_F",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.07662828812345043,
+   "relative_change": 0.07662828812345043,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "b_G",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.011752732782020584,
+   "relative_change": 0.011752732782020584,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "b_H",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.0232450771647984,
+   "relative_change": 0.0232450771647984,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/worm",
+   "name": "b_I",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.013195609626982538,
+   "relative_change": 0.013195609626982538,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_A->B",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.2325752606521272,
+   "final_norm": 1.6412608711537557,
+   "relative_change": 0.9207439437860702,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.735307790951525,
+   "spectral_norm": 0.6185385143748837,
+   "init_effective_rank": 14.875920768919658
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_A->C",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8064896953451064,
+   "final_norm": 0.7188314248624521,
+   "relative_change": 0.7550230497701887,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.284175773260074,
+   "spectral_norm": 0.3931141758421113,
+   "init_effective_rank": 12.734505430557082
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_A->D",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.1556121268985364,
+   "final_norm": 1.6460440510012326,
+   "relative_change": 1.0052016773343195,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.56395300679623,
+   "spectral_norm": 0.6419882929187869,
+   "init_effective_rank": 14.55710901682268
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_A->E",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.7962715623573283,
+   "final_norm": 0.701978842589568,
+   "relative_change": 0.7032476158265447,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.753471911637517,
+   "spectral_norm": 0.3207154127743115,
+   "init_effective_rank": 12.71169191000079
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_A->F",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.1654855401913489,
+   "final_norm": 1.6008675858757997,
+   "relative_change": 0.9696356250291442,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.886648702105951,
+   "spectral_norm": 0.6616931357942158,
+   "init_effective_rank": 14.674602133964582
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_A->G",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.340612223264501,
+   "final_norm": 3.5495128950376573,
+   "relative_change": 1.6612433098020087,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.445478333511867,
+   "spectral_norm": 1.333993969189362,
+   "init_effective_rank": 14.170635136334248
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_B->A",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.7631781567222968,
+   "final_norm": 1.7698097840446352,
+   "relative_change": 1.6028960332578324,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.903442063562865,
+   "spectral_norm": 0.6916818451279972,
+   "init_effective_rank": 14.625517046551145
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_B->C",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.8134994831028778,
+   "final_norm": 1.544985361635623,
+   "relative_change": 1.2587179023473243,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.962147019375635,
+   "spectral_norm": 0.7602471873317763,
+   "init_effective_rank": 14.651208406945319
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_B->D",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.248218855826372,
+   "final_norm": 1.742983542773107,
+   "relative_change": 0.9219749298524265,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 23.87220597534982,
+   "spectral_norm": 0.5968126282844846,
+   "init_effective_rank": 24.251572946288043
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_B->E",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.8318132330633922,
+   "final_norm": 1.5605003140580653,
+   "relative_change": 1.2410693837716709,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.413915046349173,
+   "spectral_norm": 0.6606707466265324,
+   "init_effective_rank": 14.64653833473229
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_B->F",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.210277878662851,
+   "final_norm": 1.7572624831573398,
+   "relative_change": 0.9953464741846854,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 24.219066358682195,
+   "spectral_norm": 0.6067861588752783,
+   "init_effective_rank": 24.231369132270526
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_C->A",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.7911733633181797,
+   "final_norm": 0.788724774244182,
+   "relative_change": 0.5810695004632388,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.320828612612612,
+   "spectral_norm": 0.3844608689981698,
+   "init_effective_rank": 12.816271693079843
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_C->B",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.2210385219727793,
+   "final_norm": 1.3650915408433406,
+   "relative_change": 0.6359539368743649,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.572657841638234,
+   "spectral_norm": 0.5466136096946327,
+   "init_effective_rank": 14.460766262862885
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_C->D",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.2317176928249338,
+   "final_norm": 1.3832463667456552,
+   "relative_change": 0.5847876500679637,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.225279591325178,
+   "spectral_norm": 0.5790966270283906,
+   "init_effective_rank": 14.616410758505184
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_C->E",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.8823076751366163,
+   "final_norm": 0.8027572831953699,
+   "relative_change": 0.5348406916083184,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.18767398063382,
+   "spectral_norm": 0.41458390966248193,
+   "init_effective_rank": 13.12994552446284
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_C->F",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.2282424295619634,
+   "final_norm": 1.364102849204034,
+   "relative_change": 0.6247852330775718,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.554507564860502,
+   "spectral_norm": 0.5216111048732541,
+   "init_effective_rank": 14.912308867221325
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_C->H",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.366863330918536,
+   "final_norm": 3.147619843845802,
+   "relative_change": 1.2810365940282735,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.441107106983601,
+   "spectral_norm": 1.2636646369938733,
+   "init_effective_rank": 14.077180454971268
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_D->A",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.7909789904856239,
+   "final_norm": 1.7734117557060347,
+   "relative_change": 1.5434737983298643,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.924995327410693,
+   "spectral_norm": 0.682506001548124,
+   "init_effective_rank": 14.743095430250582
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_D->B",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.2112742247101904,
+   "final_norm": 1.6725722213576049,
+   "relative_change": 0.9140023588285016,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 23.948702958511827,
+   "spectral_norm": 0.6001961797245232,
+   "init_effective_rank": 24.419502321709643
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_D->C",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.805023195380491,
+   "final_norm": 1.4912601232090479,
+   "relative_change": 1.229518561872708,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.346155661662875,
+   "spectral_norm": 0.7292307513895625,
+   "init_effective_rank": 14.480359861945324
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_D->E",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.8181169333144034,
+   "final_norm": 1.535721054399266,
+   "relative_change": 1.2412280295704092,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.878901931133129,
+   "spectral_norm": 0.6740500215416841,
+   "init_effective_rank": 14.707876729061859
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_D->F",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.2259839458213408,
+   "final_norm": 1.7540571816258363,
+   "relative_change": 0.9162683297271274,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 24.785752364860052,
+   "spectral_norm": 0.5974497811825153,
+   "init_effective_rank": 24.225805898955993
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_E->A",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.9069793701274372,
+   "final_norm": 0.8780737488495495,
+   "relative_change": 0.5785947026119002,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.389101643167827,
+   "spectral_norm": 0.4146193863148759,
+   "init_effective_rank": 12.972498196409845
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_E->B",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.2344463623061828,
+   "final_norm": 1.465691135059804,
+   "relative_change": 0.684872371678196,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.487630043992667,
+   "spectral_norm": 0.5717155239674535,
+   "init_effective_rank": 14.312532944899258
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_E->C",
+   "shape": [
+    16,
+    16
+   ],
+   "size": 256,
+   "init_norm": 0.773488628031886,
+   "final_norm": 0.6843537364385894,
+   "relative_change": 0.6111861456356538,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 12.726525223448222,
+   "spectral_norm": 0.31262000479509366,
+   "init_effective_rank": 12.68355320987139
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_E->D",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.3041610980482201,
+   "final_norm": 1.4855476591074201,
+   "relative_change": 0.6344084227176289,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.61992159189574,
+   "spectral_norm": 0.6043966204904242,
+   "init_effective_rank": 14.892742677988597
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_E->F",
+   "shape": [
+    16,
+    30
+   ],
+   "size": 480,
+   "init_norm": 1.1813774736978375,
+   "final_norm": 1.3882045169797113,
+   "relative_change": 0.7197455099619886,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.493422480384464,
+   "spectral_norm": 0.5635198883382492,
+   "init_effective_rank": 14.54012844503551
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_E->I",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.5348423777204507,
+   "final_norm": 3.274765758537258,
+   "relative_change": 1.3439027072909988,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.28113775055653,
+   "spectral_norm": 1.2970792911635944,
+   "init_effective_rank": 14.247782154027142
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_F->A",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.8043959616689844,
+   "final_norm": 1.8525269276253464,
+   "relative_change": 1.602510296489333,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.75501889465112,
+   "spectral_norm": 0.7527346978240366,
+   "init_effective_rank": 14.219710103474377
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_F->B",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.238467109381105,
+   "final_norm": 1.7723719443451453,
+   "relative_change": 0.9811890339044758,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 23.537979628286987,
+   "spectral_norm": 0.6303325633873773,
+   "init_effective_rank": 23.79914262552442
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_F->C",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.7487128979236825,
+   "final_norm": 1.5045921358727274,
+   "relative_change": 1.3838140492795592,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.168355991342043,
+   "spectral_norm": 0.6436760713890283,
+   "init_effective_rank": 14.880340034253987
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_F->D",
+   "shape": [
+    30,
+    30
+   ],
+   "size": 900,
+   "init_norm": 1.2470394014482673,
+   "final_norm": 1.7576879333430175,
+   "relative_change": 0.9392893816922249,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 23.92198669360922,
+   "spectral_norm": 0.638307472884838,
+   "init_effective_rank": 24.075106307915185
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_F->E",
+   "shape": [
+    30,
+    16
+   ],
+   "size": 480,
+   "init_norm": 0.7876006110822408,
+   "final_norm": 1.5611879603024503,
+   "relative_change": 1.3331603606568851,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.182156865421119,
+   "spectral_norm": 0.7079406083421108,
+   "init_effective_rank": 14.760307975581224
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_G->A",
+   "shape": [
+    24,
+    16
+   ],
+   "size": 384,
+   "init_norm": 0.8201282870551123,
+   "final_norm": 1.1916704739864945,
+   "relative_change": 1.5150285399959837,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.233621816219092,
+   "spectral_norm": 0.46274783970157096,
+   "init_effective_rank": 14.35508608341475
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_H->C",
+   "shape": [
+    24,
+    16
+   ],
+   "size": 384,
+   "init_norm": 0.8071061290184498,
+   "final_norm": 0.9258926387340368,
+   "relative_change": 1.4277786436327609,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.43146754147912,
+   "spectral_norm": 0.41555252204895526,
+   "init_effective_rank": 14.036136166327106
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "M_I->E",
+   "shape": [
+    24,
+    16
+   ],
+   "size": 384,
+   "init_norm": 0.8090755963175464,
+   "final_norm": 0.9975099167236557,
+   "relative_change": 1.3956863061375255,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 13.055846252769735,
+   "spectral_norm": 0.47525437796953907,
+   "init_effective_rank": 14.038464193656672
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "b_A",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.03735468560288486,
+   "relative_change": 0.03735468560288486,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "b_B",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.08762386683406963,
+   "relative_change": 0.08762386683406963,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "b_C",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.04602797506027161,
+   "relative_change": 0.04602797506027161,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "b_D",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.09937731161925682,
+   "relative_change": 0.09937731161925682,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "b_E",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.04314854719066748,
+   "relative_change": 0.04314854719066748,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "b_F",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.09218969670283048,
+   "relative_change": 0.09218969670283048,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "b_G",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.03147558291468507,
+   "relative_change": 0.03147558291468507,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "b_H",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.02264240238269071,
+   "relative_change": 0.02264240238269071,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:sum/consistency",
+   "name": "b_I",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.034425579772904016,
+   "relative_change": 0.034425579772904016,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_A->B",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1698598677806062,
+   "final_norm": 1.178597972819121,
+   "relative_change": 0.4526810536445372,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.7682668238433505,
+   "spectral_norm": 0.605610066026726,
+   "init_effective_rank": 5.6520062011399155
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_A->C",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.9675427732245865,
+   "final_norm": 0.9154526117955855,
+   "relative_change": 1.523945720647527,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9943513955398573,
+   "spectral_norm": 0.8928422307639312,
+   "init_effective_rank": 2.9533857382366233
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_A->D",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.3607447076505976,
+   "final_norm": 1.411686109278807,
+   "relative_change": 0.4986225359783209,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.581822647168219,
+   "spectral_norm": 0.8068619448241602,
+   "init_effective_rank": 5.668291361505284
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_A->E",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.9264454659858146,
+   "final_norm": 0.8273426720928715,
+   "relative_change": 1.392737444071443,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.765517736060354,
+   "spectral_norm": 0.6500848502359847,
+   "init_effective_rank": 2.887151682757436
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_A->F",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.2580863562285833,
+   "final_norm": 1.3996000479507769,
+   "relative_change": 0.5765977182422221,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.681193087934235,
+   "spectral_norm": 0.9017721924380135,
+   "init_effective_rank": 5.484040540510944
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_A->G",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.3164435874653306,
+   "final_norm": 5.305422231852271,
+   "relative_change": 2.4891664163995824,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 14.789399928156305,
+   "spectral_norm": 2.4487178679757817,
+   "init_effective_rank": 14.240757603853499
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_B->A",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.7572554747350067,
+   "final_norm": 4.410154998419733,
+   "relative_change": 5.173639903910803,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.961564563751497,
+   "spectral_norm": 3.088433789256889,
+   "init_effective_rank": 2.992146326115975
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_B->C",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.8369044279749365,
+   "final_norm": 3.143735657340409,
+   "relative_change": 3.147019740564307,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.974877647818324,
+   "spectral_norm": 2.1080655981268253,
+   "init_effective_rank": 2.9892416031868247
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_B->D",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.1909709263727954,
+   "final_norm": 3.3091154042740305,
+   "relative_change": 2.6471685016177426,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.572938213726128,
+   "spectral_norm": 2.0805220351659997,
+   "init_effective_rank": 5.849758453784136
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_B->E",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.8680678840472202,
+   "final_norm": 3.4169274538540297,
+   "relative_change": 3.38935482393262,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.974786819293095,
+   "spectral_norm": 2.306108241677733,
+   "init_effective_rank": 2.9399792298659824
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_B->F",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.2407744451117722,
+   "final_norm": 3.3159097852226513,
+   "relative_change": 2.336517657161071,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.721403964807881,
+   "spectral_norm": 1.9387190861697186,
+   "init_effective_rank": 5.903573179443607
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_C->A",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.8384982515502543,
+   "final_norm": 1.6717762217970273,
+   "relative_change": 2.120982525677442,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.5039298458308736,
+   "spectral_norm": 1.414545239367576,
+   "init_effective_rank": 2.8147387484340203
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_C->B",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1421187831354218,
+   "final_norm": 1.3684257722704645,
+   "relative_change": 1.0104071789282754,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.494806601707355,
+   "spectral_norm": 0.8994056676533101,
+   "init_effective_rank": 5.646563500999056
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_C->D",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.2629616511030264,
+   "final_norm": 1.4026802541977437,
+   "relative_change": 0.762283580130271,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.731948483454538,
+   "spectral_norm": 0.7963634653294496,
+   "init_effective_rank": 5.828157928586355
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_C->E",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.9708876669627621,
+   "final_norm": 1.9218741568278392,
+   "relative_change": 2.321541731545221,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.863772565798224,
+   "spectral_norm": 1.3835673118199767,
+   "init_effective_rank": 2.959911727375588
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_C->F",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1906576838116811,
+   "final_norm": 1.3955611820517488,
+   "relative_change": 0.866775540790648,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.686959892106441,
+   "spectral_norm": 0.8672207608349368,
+   "init_effective_rank": 5.622781948417429
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_C->H",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.463541999044688,
+   "final_norm": 20.409235068958555,
+   "relative_change": 8.32113966104931,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 11.233134247248108,
+   "spectral_norm": 11.501069910709392,
+   "init_effective_rank": 13.931559683029121
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_D->A",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.7814957116728349,
+   "final_norm": 4.047617559031421,
+   "relative_change": 4.5906000781075385,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.925867873834842,
+   "spectral_norm": 2.999136668984866,
+   "init_effective_rank": 2.905200694390995
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_D->B",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.2006823694086375,
+   "final_norm": 3.725976825559266,
+   "relative_change": 2.7915181213313307,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.67977018797996,
+   "spectral_norm": 2.135371762044783,
+   "init_effective_rank": 5.856198096565252
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_D->C",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.8378922631773009,
+   "final_norm": 3.4311889677622056,
+   "relative_change": 3.5197010534538102,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.9446994261883015,
+   "spectral_norm": 2.338696216089898,
+   "init_effective_rank": 2.917833539044195
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_D->E",
+   "shape": [
+    30,
+    3
+   ],
+   "size": 90,
+   "init_norm": 0.7824534565128598,
+   "final_norm": 3.7387512478095206,
+   "relative_change": 4.274819778700672,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.966602459257219,
+   "spectral_norm": 2.583438129251709,
+   "init_effective_rank": 2.9517472392470196
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_D->F",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.2634140715716893,
+   "final_norm": 2.937826235595695,
+   "relative_change": 1.9914197303610215,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.630497715137405,
+   "spectral_norm": 1.6785388933414669,
+   "init_effective_rank": 5.80590776671354
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_E->A",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.905924032739392,
+   "final_norm": 3.25967881231239,
+   "relative_change": 3.592519075962628,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.3911967782182564,
+   "spectral_norm": 3.016242947711378,
+   "init_effective_rank": 2.9464309247504925
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_E->B",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1796690712496818,
+   "final_norm": 1.8362502194728996,
+   "relative_change": 1.2253144222526209,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.114012321732854,
+   "spectral_norm": 1.35732935176444,
+   "init_effective_rank": 5.634500004100459
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_E->C",
+   "shape": [
+    16,
+    3
+   ],
+   "size": 48,
+   "init_norm": 0.8417164436306263,
+   "final_norm": 1.788011693939255,
+   "relative_change": 2.3680501489904517,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 2.293314785589484,
+   "spectral_norm": 1.6958735299966703,
+   "init_effective_rank": 2.934271161191951
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_E->D",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.1946863175183902,
+   "final_norm": 1.6500667938560647,
+   "relative_change": 1.0246760440785794,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.399573963668121,
+   "spectral_norm": 1.1797304247673788,
+   "init_effective_rank": 5.639420045029005
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_E->F",
+   "shape": [
+    16,
+    6
+   ],
+   "size": 96,
+   "init_norm": 1.305532234324783,
+   "final_norm": 1.4169516884304747,
+   "relative_change": 0.6736060252395035,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.636199544981525,
+   "spectral_norm": 0.8204246138188892,
+   "init_effective_rank": 5.344336276871244
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_E->I",
+   "shape": [
+    16,
+    24
+   ],
+   "size": 384,
+   "init_norm": 2.468922853573248,
+   "final_norm": 16.9898837085203,
+   "relative_change": 6.957421077332648,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 10.82957334445074,
+   "spectral_norm": 9.838696427910284,
+   "init_effective_rank": 14.417803693693672
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_F->A",
+   "shape": [
+    30,
+    2
+   ],
+   "size": 60,
+   "init_norm": 0.6226795136072913,
+   "final_norm": 3.289722172898822,
+   "relative_change": 4.675007133929163,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.996764792575539,
+   "spectral_norm": 2.4545451380487635,
+   "init_effective_rank": 1.9923683958652494
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_F->B",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.1656909890485871,
+   "final_norm": 3.501863562213332,
+   "relative_change": 2.6309872673418537,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.63890984723433,
+   "spectral_norm": 2.0442658333309383,
+   "init_effective_rank": 5.821476502089174
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_F->C",
+   "shape": [
+    30,
+    2
+   ],
+   "size": 60,
+   "init_norm": 0.780120677288713,
+   "final_norm": 2.48368784988558,
+   "relative_change": 2.5079110279916623,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.9946378618564768,
+   "spectral_norm": 1.8798287475275088,
+   "init_effective_rank": 1.994758770586439
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_F->D",
+   "shape": [
+    30,
+    6
+   ],
+   "size": 180,
+   "init_norm": 1.1870278732417232,
+   "final_norm": 3.747128255615968,
+   "relative_change": 2.8406901426157103,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 5.713027370238432,
+   "spectral_norm": 2.356584379585866,
+   "init_effective_rank": 5.7766229060380185
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_F->E",
+   "shape": [
+    30,
+    2
+   ],
+   "size": 60,
+   "init_norm": 0.742284646366002,
+   "final_norm": 2.8814402274930018,
+   "relative_change": 3.1742065812893463,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.987103920831957,
+   "spectral_norm": 2.2544828245819533,
+   "init_effective_rank": 1.9767794072792124
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_G->A",
+   "shape": [
+    24,
+    2
+   ],
+   "size": 48,
+   "init_norm": 0.6893454008824084,
+   "final_norm": 1.4010206887024323,
+   "relative_change": 2.227935829471237,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.999833407162709,
+   "spectral_norm": 1.003374420683862,
+   "init_effective_rank": 1.9729013206680424
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_H->C",
+   "shape": [
+    24,
+    2
+   ],
+   "size": 48,
+   "init_norm": 0.9022504920813561,
+   "final_norm": 1.412309279078335,
+   "relative_change": 1.837329586604443,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.7681544999328653,
+   "spectral_norm": 1.3346906512098637,
+   "init_effective_rank": 1.9961140560761694
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "M_I->E",
+   "shape": [
+    24,
+    2
+   ],
+   "size": 48,
+   "init_norm": 0.6535943690635998,
+   "final_norm": 1.409791389843674,
+   "relative_change": 2.305147620366405,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 1.831709699412576,
+   "spectral_norm": 1.3019240028076373,
+   "init_effective_rank": 1.9488911207592403
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "b_A",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.030536253245237118,
+   "relative_change": 0.030536253245237118,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "b_B",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.028512784682715193,
+   "relative_change": 0.028512784682715193,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "b_C",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.032026014310208795,
+   "relative_change": 0.032026014310208795,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "b_D",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.019206241539221597,
+   "relative_change": 0.019206241539221597,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "b_E",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.046520121217152065,
+   "relative_change": 0.046520121217152065,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "b_F",
+   "shape": [
+    30
+   ],
+   "size": 30,
+   "init_norm": 0.0,
+   "final_norm": 0.017326327518888497,
+   "relative_change": 0.017326327518888497,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "b_G",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.025989093189478032,
+   "relative_change": 0.025989093189478032,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "b_H",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.054815420750685295,
+   "relative_change": 0.054815420750685295,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "cosmos:concat/gauss_newton",
+   "name": "b_I",
+   "shape": [
+    24
+   ],
+   "size": 24,
+   "init_norm": 0.0,
+   "final_norm": 0.05279113824161726,
+   "relative_change": 0.05279113824161726,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  }
+ ],
+ "experiment": "e07_cosmos",
+ "timestamp": "2026-11-30 15:15:01"
+}

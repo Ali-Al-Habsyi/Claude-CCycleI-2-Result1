@@ -1,0 +1,3319 @@
+{
+ "node": "D4",
+ "brains": [
+  {
+   "config": {
+    "optimizer": "adam",
+    "lr": 0.0015,
+    "seed": 0
+   },
+   "test_nmse": 0.0009605883774246904
+  },
+  {
+   "config": {
+    "optimizer": "adam",
+    "lr": 0.004,
+    "seed": 1
+   },
+   "test_nmse": 0.0007554352875070227
+  },
+  {
+   "config": {
+    "optimizer": "adamw",
+    "lr": 0.0015,
+    "seed": 2,
+    "weight_decay": 0.01
+   },
+   "test_nmse": 0.0009312054139932908
+  },
+  {
+   "config": {
+    "optimizer": "rmsprop",
+    "lr": 0.0005,
+    "seed": 3
+   },
+   "test_nmse": 0.0020964466307475133
+  },
+  {
+   "config": {
+    "optimizer": "momentum",
+    "lr": 0.02,
+    "seed": 4,
+    "momentum": 0.9
+   },
+   "test_nmse": 0.016845959959234064
+  },
+  {
+   "config": {
+    "optimizer": "nesterov",
+    "lr": 0.01,
+    "seed": 5,
+    "momentum": 0.95
+   },
+   "test_nmse": 0.0169670563102507
+  },
+  {
+   "config": {
+    "optimizer": "adagrad",
+    "lr": 0.01,
+    "seed": 6
+   },
+   "test_nmse": 0.0032290633956550286
+  },
+  {
+   "config": {
+    "optimizer": "lion",
+    "lr": 0.0002,
+    "seed": 7
+   },
+   "test_nmse": 0.0032206559463036533
+  },
+  {
+   "config": {
+    "optimizer": "sgd",
+    "lr": 0.05,
+    "seed": 8
+   },
+   "test_nmse": 0.028316003096121097
+  },
+  {
+   "config": {
+    "optimizer": "adam",
+    "lr": 0.0015,
+    "seed": 9
+   },
+   "test_nmse": 0.0009505353893958548
+  }
+ ],
+ "cka": [
+  [
+   1.0,
+   0.9920587539672852,
+   0.9936992526054382,
+   0.9883456826210022,
+   0.9820836186408997,
+   0.988001823425293,
+   0.9912152290344238,
+   0.9830700159072876,
+   0.983688235282898,
+   0.9928634762763977
+  ],
+  [
+   0.9920587539672852,
+   1.0,
+   0.9958288669586182,
+   0.9891737103462219,
+   0.9848905801773071,
+   0.9811335802078247,
+   0.9863051772117615,
+   0.9858885407447815,
+   0.9723005890846252,
+   0.9958290457725525
+  ],
+  [
+   0.9936992526054382,
+   0.9958288669586182,
+   1.0,
+   0.9913807511329651,
+   0.9860460162162781,
+   0.9815152883529663,
+   0.9868155121803284,
+   0.9861730337142944,
+   0.9801542162895203,
+   0.9953327775001526
+  ],
+  [
+   0.9883456826210022,
+   0.9891737103462219,
+   0.9913807511329651,
+   1.0,
+   0.9845870733261108,
+   0.9795868396759033,
+   0.9870450496673584,
+   0.9810716509819031,
+   0.9729105830192566,
+   0.987280547618866
+  ],
+  [
+   0.9820836186408997,
+   0.9848905801773071,
+   0.9860460162162781,
+   0.9845870733261108,
+   1.0,
+   0.9784972071647644,
+   0.9743016958236694,
+   0.97952800989151,
+   0.9716349840164185,
+   0.9864232540130615
+  ],
+  [
+   0.988001823425293,
+   0.9811335802078247,
+   0.9815152883529663,
+   0.9795868396759033,
+   0.9784972071647644,
+   1.0,
+   0.9865390062332153,
+   0.9882410764694214,
+   0.9794425368309021,
+   0.9826570749282837
+  ],
+  [
+   0.9912152290344238,
+   0.9863051772117615,
+   0.9868155121803284,
+   0.9870450496673584,
+   0.9743016958236694,
+   0.9865390062332153,
+   1.0,
+   0.9855048656463623,
+   0.9742367267608643,
+   0.9882704019546509
+  ],
+  [
+   0.9830700159072876,
+   0.9858885407447815,
+   0.9861730337142944,
+   0.9810716509819031,
+   0.97952800989151,
+   0.9882410764694214,
+   0.9855048656463623,
+   1.0,
+   0.9696279168128967,
+   0.9891352653503418
+  ],
+  [
+   0.983688235282898,
+   0.9723005890846252,
+   0.9801542162895203,
+   0.9729105830192566,
+   0.9716349840164185,
+   0.9794425368309021,
+   0.9742367267608643,
+   0.9696279168128967,
+   1.0,
+   0.9773398041725159
+  ],
+  [
+   0.9928634762763977,
+   0.9958290457725525,
+   0.9953327775001526,
+   0.987280547618866,
+   0.9864232540130615,
+   0.9826570749282837,
+   0.9882704019546509,
+   0.9891352653503418,
+   0.9773398041725159,
+   1.0
+  ]
+ ],
+ "interbrain_r2": [
+  [
+   1.0,
+   0.9901709419950105,
+   0.993724996764949,
+   0.990385476195245,
+   0.9873784326023374,
+   0.9872895776656319,
+   0.9944436131434949,
+   0.9906825267911975,
+   0.9830972679112476,
+   0.9940305608858403
+  ],
+  [
+   0.9947245788974838,
+   1.0,
+   0.9952102470948296,
+   0.9942808494023729,
+   0.9885497497578017,
+   0.990240983268293,
+   0.9958018416197981,
+   0.9946959871645183,
+   0.982560014569772,
+   0.9951346922208762
+  ],
+  [
+   0.9939121921421729,
+   0.9928961695526098,
+   1.0,
+   0.9914735054727177,
+   0.9884710113688802,
+   0.9886471671936905,
+   0.9941281223049593,
+   0.9914813892536976,
+   0.9827056230517809,
+   0.9944338620503683
+  ],
+  [
+   0.9916321673475786,
+   0.9896772381320923,
+   0.9885734223404918,
+   1.0,
+   0.9843346581269043,
+   0.9872216295867765,
+   0.9961267829098944,
+   0.9887345841426516,
+   0.979921732938413,
+   0.9882272084517603
+  ],
+  [
+   0.9860981041015716,
+   0.9817288465108219,
+   0.985388894876423,
+   0.9844453836241778,
+   1.0,
+   0.9893631853659736,
+   0.9906316478423755,
+   0.9882333247101764,
+   0.9854842029869423,
+   0.9861636393418758
+  ],
+  [
+   0.9855814282487444,
+   0.9812988097436041,
+   0.9835076088698521,
+   0.9856265737279082,
+   0.9886334365483329,
+   1.0,
+   0.9890754540597225,
+   0.9852872213602658,
+   0.9841278414769897,
+   0.9851730617908254
+  ],
+  [
+   0.9915845806683088,
+   0.9890577086143094,
+   0.9896901771534152,
+   0.9933441027037192,
+   0.9897272893977891,
+   0.9880406879070628,
+   1.0,
+   0.9914439194238749,
+   0.9837316747915125,
+   0.989941920661849
+  ],
+  [
+   0.9903903396349691,
+   0.9893089175767524,
+   0.9895455464676097,
+   0.9919768176706808,
+   0.9919690405019221,
+   0.9920394809553632,
+   0.9958102415256819,
+   1.0,
+   0.9881925776965619,
+   0.9906465532245449
+  ],
+  [
+   0.9803575035327562,
+   0.971250679864424,
+   0.9759871076685293,
+   0.9767371446119634,
+   0.98144906108737,
+   0.9803825982963985,
+   0.9842516162617033,
+   0.9806615098775548,
+   1.0,
+   0.9800225219318996
+  ],
+  [
+   0.9948919145779318,
+   0.9927259983037449,
+   0.9928244008080379,
+   0.9900076937651605,
+   0.9886817520580784,
+   0.9879556666493569,
+   0.9934014412705033,
+   0.9917424742264687,
+   0.9843059692008026,
+   1.0
+  ]
+ ],
+ "holonomy": {
+  "composition_nmse_mean": 0.003609750788224171,
+  "composition_nmse_max": 0.010726282841960543,
+  "loop_nmse_mean": 0.009548379631149052,
+  "loop_nmse_max": 0.019542404038931767,
+  "triples": 200
+ },
+ "parameter_distance": [
+  [
+   0.0,
+   1.053451657295227,
+   1.043972373008728,
+   1.0482605695724487,
+   1.0404685735702515,
+   1.0398253202438354,
+   1.0434541702270508,
+   1.2561900615692139,
+   1.0383845567703247,
+   1.0434266328811646
+  ],
+  [
+   1.053451657295227,
+   0.0,
+   1.053739309310913,
+   1.0581647157669067,
+   1.0485904216766357,
+   1.0518019199371338,
+   1.0524035692214966,
+   1.2534793615341187,
+   1.0493804216384888,
+   1.053784728050232
+  ],
+  [
+   1.043972373008728,
+   1.053739309310913,
+   0.0,
+   1.048643946647644,
+   1.039914608001709,
+   1.0400656461715698,
+   1.0432333946228027,
+   1.2601227760314941,
+   1.0401012897491455,
+   1.0447431802749634
+  ],
+  [
+   1.0482605695724487,
+   1.0581647157669067,
+   1.048643946647644,
+   0.0,
+   1.0442595481872559,
+   1.045285701751709,
+   1.0471566915512085,
+   1.2573909759521484,
+   1.0439754724502563,
+   1.0484105348587036
+  ],
+  [
+   1.0404685735702515,
+   1.0485904216766357,
+   1.039914608001709,
+   1.0442595481872559,
+   0.0,
+   1.0347554683685303,
+   1.0383769273757935,
+   1.2554912567138672,
+   1.0345262289047241,
+   1.0400205850601196
+  ],
+  [
+   1.0398253202438354,
+   1.0518019199371338,
+   1.0400656461715698,
+   1.045285701751709,
+   1.0347554683685303,
+   0.0,
+   1.0384453535079956,
+   1.2563681602478027,
+   1.0352962017059326,
+   1.0405265092849731
+  ],
+  [
+   1.0434541702270508,
+   1.0524035692214966,
+   1.0432333946228027,
+   1.0471566915512085,
+   1.0383769273757935,
+   1.0384453535079956,
+   0.0,
+   1.2570855617523193,
+   1.0377901792526245,
+   1.0425485372543335
+  ],
+  [
+   1.2561900615692139,
+   1.2534793615341187,
+   1.2601227760314941,
+   1.2573909759521484,
+   1.2554912567138672,
+   1.2563681602478027,
+   1.2570855617523193,
+   0.0,
+   1.256037712097168,
+   1.2549713850021362
+  ],
+  [
+   1.0383845567703247,
+   1.0493804216384888,
+   1.0401012897491455,
+   1.0439754724502563,
+   1.0345262289047241,
+   1.0352962017059326,
+   1.0377901792526245,
+   1.256037712097168,
+   0.0,
+   1.0395194292068481
+  ],
+  [
+   1.0434266328811646,
+   1.053784728050232,
+   1.0447431802749634,
+   1.0484105348587036,
+   1.0400205850601196,
+   1.0405265092849731,
+   1.0425485372543335,
+   1.2549713850021362,
+   1.0395194292068481,
+   0.0
+  ]
+ ],
+ "spearman_param_vs_cka": {
+  "rho": 0.2794466403162055,
+  "p": 0.0630184031916026
+ },
+ "audit_summary": {
+  "tensors": 200,
+  "parameters": 7997600,
+  "unchanged_tensors": 0,
+  "unchanged_names": [],
+  "fraction_entries_moved": 0.9999783685105532,
+  "relative_change_min": 0.0014216628714933334,
+  "relative_change_median": 0.11226956899850798,
+  "relative_change_max": 1.7715081180666796
+ },
+ "audit": [
+  {
+   "model": "brain:adam:0",
+   "name": "encoder.net.layers.0.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.616518250052977,
+   "final_norm": 22.957318423392994,
+   "relative_change": 0.1638705233970302,
+   "fraction_moved": 0.9999809265136719,
+   "unchanged": false,
+   "effective_rank": 411.7994411588051,
+   "spectral_norm": 2.8562952517202382,
+   "init_effective_rank": 413.1539054273721
+  },
+  {
+   "model": "brain:adam:0",
+   "name": "encoder.net.layers.0.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.2798424887763294,
+   "relative_change": 0.2798424887763294,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:0",
+   "name": "encoder.net.layers.1.weight",
+   "shape": [
+    512,
+    256
+   ],
+   "size": 131072,
+   "init_norm": 18.504561216784317,
+   "final_norm": 18.73825827888083,
+   "relative_change": 0.16812750004826896,
+   "fraction_moved": 0.9999771118164062,
+   "unchanged": false,
+   "effective_rank": 236.7755596158163,
+   "spectral_norm": 2.4719419899362176,
+   "init_effective_rank": 237.17200484357542
+  },
+  {
+   "model": "brain:adam:0",
+   "name": "encoder.net.layers.1.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.07267100578494248,
+   "relative_change": 0.07267100578494248,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:0",
+   "name": "encoder.net.layers.2.weight",
+   "shape": [
+    256,
+    16
+   ],
+   "size": 4096,
+   "init_norm": 5.414186591412188,
+   "final_norm": 5.617615553384398,
+   "relative_change": 0.131361464918302,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.857813063331253,
+   "spectral_norm": 1.8053918823899733,
+   "init_effective_rank": 15.891890749807816
+  },
+  {
+   "model": "brain:adam:0",
+   "name": "encoder.net.layers.2.bias",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.03294100992349229,
+   "relative_change": 0.03294100992349229,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:0",
+   "name": "encoder.net.norms.0.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.629487297610723,
+   "relative_change": 0.007206617769797473,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:0",
+   "name": "encoder.net.norms.0.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.13531587911587456,
+   "relative_change": 0.13531587911587456,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:0",
+   "name": "encoder.net.norms.1.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 16.147754416129874,
+   "relative_change": 0.01527307762669653,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:0",
+   "name": "encoder.net.norms.1.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.20468861463017565,
+   "relative_change": 0.20468861463017565,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:0",
+   "name": "decoder.net.layers.0.weight",
+   "shape": [
+    16,
+    256
+   ],
+   "size": 4096,
+   "init_norm": 5.480939959034713,
+   "final_norm": 5.604598706906386,
+   "relative_change": 0.18074621081712972,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.823464788156226,
+   "spectral_norm": 1.8635530755619407,
+   "init_effective_rank": 15.845841941555731
+  },
+  {
+   "model": "brain:adam:0",
+   "name": "decoder.net.layers.0.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.11068330125602986,
+   "relative_change": 0.11068330125602986,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:0",
+   "name": "decoder.net.layers.1.weight",
+   "shape": [
+    256,
+    512
+   ],
+   "size": 131072,
+   "init_norm": 18.477941072352255,
+   "final_norm": 18.97177242671847,
+   "relative_change": 0.2893538794129636,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 235.83990981820241,
+   "spectral_norm": 2.712887981979273,
+   "init_effective_rank": 237.19488256019974
+  },
+  {
+   "model": "brain:adam:0",
+   "name": "decoder.net.layers.1.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.17270529336238316,
+   "relative_change": 0.17270529336238316,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:0",
+   "name": "decoder.net.layers.2.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.64446729786095,
+   "final_norm": 23.355204209710564,
+   "relative_change": 0.40807783894121236,
+   "fraction_moved": 0.9999923706054688,
+   "unchanged": false,
+   "effective_rank": 406.47376200234,
+   "spectral_norm": 2.911018695322431,
+   "init_effective_rank": 412.464418601637
+  },
+  {
+   "model": "brain:adam:0",
+   "name": "decoder.net.layers.2.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.1345634251670393,
+   "relative_change": 0.1345634251670393,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:0",
+   "name": "decoder.net.norms.0.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 15.978026500489785,
+   "relative_change": 0.01680519859655756,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:0",
+   "name": "decoder.net.norms.0.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.1360719134779357,
+   "relative_change": 0.1360719134779357,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:0",
+   "name": "decoder.net.norms.1.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.64272020345971,
+   "relative_change": 0.018032285667821273,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:0",
+   "name": "decoder.net.norms.1.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.1615049042023762,
+   "relative_change": 0.1615049042023762,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:1",
+   "name": "encoder.net.layers.0.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.635652022587976,
+   "final_norm": 23.924870396871803,
+   "relative_change": 0.315612257779844,
+   "fraction_moved": 0.9999961853027344,
+   "unchanged": false,
+   "effective_rank": 405.7694256970383,
+   "spectral_norm": 4.841804222325782,
+   "init_effective_rank": 412.4793005551579
+  },
+  {
+   "model": "brain:adam:1",
+   "name": "encoder.net.layers.0.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.5052695883981645,
+   "relative_change": 0.5052695883981645,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:1",
+   "name": "encoder.net.layers.1.weight",
+   "shape": [
+    512,
+    256
+   ],
+   "size": 131072,
+   "init_norm": 18.46991105327501,
+   "final_norm": 19.336535605903425,
+   "relative_change": 0.28607510632461397,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 234.62542477810874,
+   "spectral_norm": 3.4808462152011197,
+   "init_effective_rank": 237.07042428348328
+  },
+  {
+   "model": "brain:adam:1",
+   "name": "encoder.net.layers.1.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.11225704844965115,
+   "relative_change": 0.11225704844965115,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:1",
+   "name": "encoder.net.layers.2.weight",
+   "shape": [
+    256,
+    16
+   ],
+   "size": 4096,
+   "init_norm": 5.515689764392383,
+   "final_norm": 5.891721753066453,
+   "relative_change": 0.1968897488459881,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.855467311690992,
+   "spectral_norm": 1.8295902454036532,
+   "init_effective_rank": 15.873168461535576
+  },
+  {
+   "model": "brain:adam:1",
+   "name": "encoder.net.layers.2.bias",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.03527220662037307,
+   "relative_change": 0.03527220662037307,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:1",
+   "name": "encoder.net.norms.0.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.605703722466753,
+   "relative_change": 0.021557468878753754,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:1",
+   "name": "encoder.net.norms.0.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.3060044285095215,
+   "relative_change": 0.3060044285095215,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:1",
+   "name": "encoder.net.norms.1.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 16.179326131966356,
+   "relative_change": 0.021585914882017016,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:1",
+   "name": "encoder.net.norms.1.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.28174094670489636,
+   "relative_change": 0.28174094670489636,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:1",
+   "name": "decoder.net.layers.0.weight",
+   "shape": [
+    16,
+    256
+   ],
+   "size": 4096,
+   "init_norm": 5.5461640075170395,
+   "final_norm": 5.796938360543209,
+   "relative_change": 0.22238354624971995,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.85169887684969,
+   "spectral_norm": 1.9324540323867276,
+   "init_effective_rank": 15.893324372672227
+  },
+  {
+   "model": "brain:adam:1",
+   "name": "decoder.net.layers.0.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.15000529533946608,
+   "relative_change": 0.15000529533946608,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:1",
+   "name": "decoder.net.layers.1.weight",
+   "shape": [
+    256,
+    512
+   ],
+   "size": 131072,
+   "init_norm": 18.478466794245733,
+   "final_norm": 19.90098250163609,
+   "relative_change": 0.4219242660164492,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 232.8819924930441,
+   "spectral_norm": 4.578535847629604,
+   "init_effective_rank": 237.28414086106008
+  },
+  {
+   "model": "brain:adam:1",
+   "name": "decoder.net.layers.1.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.32467102966316586,
+   "relative_change": 0.32467102966316586,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:1",
+   "name": "decoder.net.layers.2.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.63344796002356,
+   "final_norm": 24.003850521379725,
+   "relative_change": 0.5271495959844639,
+   "fraction_moved": 0.9999961853027344,
+   "unchanged": false,
+   "effective_rank": 402.41362881848164,
+   "spectral_norm": 3.4631937663204346,
+   "init_effective_rank": 411.65650151382084
+  },
+  {
+   "model": "brain:adam:1",
+   "name": "decoder.net.layers.2.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.1457108926122471,
+   "relative_change": 0.1457108926122471,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:1",
+   "name": "decoder.net.norms.0.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 16.064769286647703,
+   "relative_change": 0.02619479224061914,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:1",
+   "name": "decoder.net.norms.0.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.20906938657296995,
+   "relative_change": 0.20906938657296995,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:1",
+   "name": "decoder.net.norms.1.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.24882505864492,
+   "relative_change": 0.03460181375441118,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:1",
+   "name": "decoder.net.norms.1.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.6618321998983164,
+   "relative_change": 0.6618321998983164,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adamw:2",
+   "name": "encoder.net.layers.0.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.64982807021915,
+   "final_norm": 22.593439017757905,
+   "relative_change": 0.17018107576646355,
+   "fraction_moved": 0.9999771118164062,
+   "unchanged": false,
+   "effective_rank": 410.47918553174185,
+   "spectral_norm": 2.9057468437873237,
+   "init_effective_rank": 412.0753038143755
+  },
+  {
+   "model": "brain:adamw:2",
+   "name": "encoder.net.layers.0.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.300547919106738,
+   "relative_change": 0.300547919106738,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adamw:2",
+   "name": "encoder.net.layers.1.weight",
+   "shape": [
+    512,
+    256
+   ],
+   "size": 131072,
+   "init_norm": 18.43143245364206,
+   "final_norm": 18.311777784830888,
+   "relative_change": 0.17024049056890828,
+   "fraction_moved": 0.9999923706054688,
+   "unchanged": false,
+   "effective_rank": 236.69765317272228,
+   "spectral_norm": 2.468837599036177,
+   "init_effective_rank": 237.04416450056652
+  },
+  {
+   "model": "brain:adamw:2",
+   "name": "encoder.net.layers.1.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.07641375592738114,
+   "relative_change": 0.07641375592738114,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adamw:2",
+   "name": "encoder.net.layers.2.weight",
+   "shape": [
+    256,
+    16
+   ],
+   "size": 4096,
+   "init_norm": 5.538230409664866,
+   "final_norm": 5.646199664026748,
+   "relative_change": 0.12421807958431261,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.836462149685044,
+   "spectral_norm": 1.8590994323968357,
+   "init_effective_rank": 15.864200336696507
+  },
+  {
+   "model": "brain:adamw:2",
+   "name": "encoder.net.layers.2.bias",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.03303516496558755,
+   "relative_change": 0.03303516496558755,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adamw:2",
+   "name": "encoder.net.norms.0.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.203335116849594,
+   "relative_change": 0.020472952691520354,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adamw:2",
+   "name": "encoder.net.norms.0.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.14958381603445636,
+   "relative_change": 0.14958381603445636,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adamw:2",
+   "name": "encoder.net.norms.1.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 15.842514217751793,
+   "relative_change": 0.016016620634558255,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adamw:2",
+   "name": "encoder.net.norms.1.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.21291568236253444,
+   "relative_change": 0.21291568236253444,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adamw:2",
+   "name": "decoder.net.layers.0.weight",
+   "shape": [
+    16,
+    256
+   ],
+   "size": 4096,
+   "init_norm": 5.464354003984657,
+   "final_norm": 5.478215726495144,
+   "relative_change": 0.17004606483664053,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.842398517117628,
+   "spectral_norm": 1.8291190996222726,
+   "init_effective_rank": 15.877821807755796
+  },
+  {
+   "model": "brain:adamw:2",
+   "name": "decoder.net.layers.0.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.11228208954736484,
+   "relative_change": 0.11228208954736484,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adamw:2",
+   "name": "decoder.net.layers.1.weight",
+   "shape": [
+    256,
+    512
+   ],
+   "size": 131072,
+   "init_norm": 18.51233522630364,
+   "final_norm": 18.656412662617466,
+   "relative_change": 0.28400153445949367,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 236.08172389072215,
+   "spectral_norm": 2.5576498827974086,
+   "init_effective_rank": 237.16168474320426
+  },
+  {
+   "model": "brain:adamw:2",
+   "name": "decoder.net.layers.1.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.1698255542098672,
+   "relative_change": 0.1698255542098672,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adamw:2",
+   "name": "decoder.net.layers.2.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.617998543843516,
+   "final_norm": 22.966052178038105,
+   "relative_change": 0.4113810427854514,
+   "fraction_moved": 0.9999885559082031,
+   "unchanged": false,
+   "effective_rank": 405.9018132118934,
+   "spectral_norm": 2.9201132624310593,
+   "init_effective_rank": 412.0356234174407
+  },
+  {
+   "model": "brain:adamw:2",
+   "name": "decoder.net.layers.2.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.14003172164435074,
+   "relative_change": 0.14003172164435074,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adamw:2",
+   "name": "decoder.net.norms.0.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 15.696674823481164,
+   "relative_change": 0.025591892152343813,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adamw:2",
+   "name": "decoder.net.norms.0.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.13985211146283238,
+   "relative_change": 0.13985211146283238,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adamw:2",
+   "name": "decoder.net.norms.1.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.258390981535747,
+   "relative_change": 0.02416626474003809,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adamw:2",
+   "name": "decoder.net.norms.1.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.16503750067672557,
+   "relative_change": 0.16503750067672557,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:rmsprop:3",
+   "name": "encoder.net.layers.0.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.62143914458837,
+   "final_norm": 23.728257118380185,
+   "relative_change": 0.28551558585817544,
+   "fraction_moved": 0.9999885559082031,
+   "unchanged": false,
+   "effective_rank": 406.22612260801543,
+   "spectral_norm": 4.941353426997251,
+   "init_effective_rank": 412.03323913347253
+  },
+  {
+   "model": "brain:rmsprop:3",
+   "name": "encoder.net.layers.0.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.4790727874993605,
+   "relative_change": 0.4790727874993605,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:rmsprop:3",
+   "name": "encoder.net.layers.1.weight",
+   "shape": [
+    512,
+    256
+   ],
+   "size": 131072,
+   "init_norm": 18.476756502203525,
+   "final_norm": 19.163108039949424,
+   "relative_change": 0.2539674276884036,
+   "fraction_moved": 0.9999923706054688,
+   "unchanged": false,
+   "effective_rank": 235.38170644763144,
+   "spectral_norm": 3.1311900338540877,
+   "init_effective_rank": 237.27845258569897
+  },
+  {
+   "model": "brain:rmsprop:3",
+   "name": "encoder.net.layers.1.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.08546822146863424,
+   "relative_change": 0.08546822146863424,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:rmsprop:3",
+   "name": "encoder.net.layers.2.weight",
+   "shape": [
+    256,
+    16
+   ],
+   "size": 4096,
+   "init_norm": 5.450780824293094,
+   "final_norm": 5.543482604428871,
+   "relative_change": 0.1191610005034221,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.912056146811693,
+   "spectral_norm": 1.6248522527637441,
+   "init_effective_rank": 15.908292115504638
+  },
+  {
+   "model": "brain:rmsprop:3",
+   "name": "encoder.net.layers.2.bias",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.012918799391407713,
+   "relative_change": 0.012918799391407713,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:rmsprop:3",
+   "name": "encoder.net.norms.0.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.58866731522061,
+   "relative_change": 0.02047042093241425,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:rmsprop:3",
+   "name": "encoder.net.norms.0.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.24213308522884372,
+   "relative_change": 0.24213308522884372,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:rmsprop:3",
+   "name": "encoder.net.norms.1.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 16.033188645525712,
+   "relative_change": 0.011220743936159015,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:rmsprop:3",
+   "name": "encoder.net.norms.1.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.13335341369543974,
+   "relative_change": 0.13335341369543974,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:rmsprop:3",
+   "name": "decoder.net.layers.0.weight",
+   "shape": [
+    16,
+    256
+   ],
+   "size": 4096,
+   "init_norm": 5.466090405922532,
+   "final_norm": 5.566691031824703,
+   "relative_change": 0.13703788734710282,
+   "fraction_moved": 0.999755859375,
+   "unchanged": false,
+   "effective_rank": 15.880937474405293,
+   "spectral_norm": 1.7448834236481594,
+   "init_effective_rank": 15.902012622087103
+  },
+  {
+   "model": "brain:rmsprop:3",
+   "name": "decoder.net.layers.0.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.10256711468810983,
+   "relative_change": 0.10256711468810983,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:rmsprop:3",
+   "name": "decoder.net.layers.1.weight",
+   "shape": [
+    256,
+    512
+   ],
+   "size": 131072,
+   "init_norm": 18.49237489367934,
+   "final_norm": 19.30788606738845,
+   "relative_change": 0.31905747072314505,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 234.29974509569718,
+   "spectral_norm": 3.8703241206560293,
+   "init_effective_rank": 237.33088151176395
+  },
+  {
+   "model": "brain:rmsprop:3",
+   "name": "decoder.net.layers.1.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.36980386548086014,
+   "relative_change": 0.36980386548086014,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:rmsprop:3",
+   "name": "decoder.net.layers.2.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.61493054141422,
+   "final_norm": 22.936253663578842,
+   "relative_change": 0.34807054941838705,
+   "fraction_moved": 0.9999885559082031,
+   "unchanged": false,
+   "effective_rank": 406.12089555544196,
+   "spectral_norm": 2.501003148177865,
+   "init_effective_rank": 411.9258241175082
+  },
+  {
+   "model": "brain:rmsprop:3",
+   "name": "decoder.net.layers.2.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.10792665682992604,
+   "relative_change": 0.10792665682992604,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:rmsprop:3",
+   "name": "decoder.net.norms.0.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 15.916695506818087,
+   "relative_change": 0.012090802825019155,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:rmsprop:3",
+   "name": "decoder.net.norms.0.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.12957222252258604,
+   "relative_change": 0.12957222252258604,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:rmsprop:3",
+   "name": "decoder.net.norms.1.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.331058122819766,
+   "relative_change": 0.02002832203842874,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:rmsprop:3",
+   "name": "decoder.net.norms.1.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.442077814097,
+   "relative_change": 0.442077814097,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:momentum:4",
+   "name": "encoder.net.layers.0.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.633122492986498,
+   "final_norm": 22.636384133153605,
+   "relative_change": 0.034748130898687696,
+   "fraction_moved": 0.9999351501464844,
+   "unchanged": false,
+   "effective_rank": 411.9772464625584,
+   "spectral_norm": 1.9738756010744287,
+   "init_effective_rank": 411.9897946133362
+  },
+  {
+   "model": "brain:momentum:4",
+   "name": "encoder.net.layers.0.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.09948837092274172,
+   "relative_change": 0.09948837092274172,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:momentum:4",
+   "name": "encoder.net.layers.1.weight",
+   "shape": [
+    512,
+    256
+   ],
+   "size": 131072,
+   "init_norm": 18.50941530432291,
+   "final_norm": 18.512519195186123,
+   "relative_change": 0.03580088527500083,
+   "fraction_moved": 0.999908447265625,
+   "unchanged": false,
+   "effective_rank": 237.05539012462836,
+   "spectral_norm": 1.9706343282725691,
+   "init_effective_rank": 237.06245141720947
+  },
+  {
+   "model": "brain:momentum:4",
+   "name": "encoder.net.layers.1.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.03867017101573296,
+   "relative_change": 0.03867017101573296,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:momentum:4",
+   "name": "encoder.net.layers.2.weight",
+   "shape": [
+    256,
+    16
+   ],
+   "size": 4096,
+   "init_norm": 5.492100385523589,
+   "final_norm": 5.533938950545784,
+   "relative_change": 0.08809533262123936,
+   "fraction_moved": 0.999755859375,
+   "unchanged": false,
+   "effective_rank": 15.843988194849763,
+   "spectral_norm": 1.7272673970784145,
+   "init_effective_rank": 15.841661467641831
+  },
+  {
+   "model": "brain:momentum:4",
+   "name": "encoder.net.layers.2.bias",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.03839144328344028,
+   "relative_change": 0.03839144328344028,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:momentum:4",
+   "name": "encoder.net.norms.0.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.625247517789767,
+   "relative_change": 0.0017327585092938086,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:momentum:4",
+   "name": "encoder.net.norms.0.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.034886779922608406,
+   "relative_change": 0.034886779922608406,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:momentum:4",
+   "name": "encoder.net.norms.1.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 16.012992055201853,
+   "relative_change": 0.003822392444619947,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:momentum:4",
+   "name": "encoder.net.norms.1.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.03721147658661539,
+   "relative_change": 0.03721147658661539,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:momentum:4",
+   "name": "decoder.net.layers.0.weight",
+   "shape": [
+    16,
+    256
+   ],
+   "size": 4096,
+   "init_norm": 5.437487204987916,
+   "final_norm": 5.452422408327682,
+   "relative_change": 0.1559768677590783,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.892117016387107,
+   "spectral_norm": 1.6556235919980715,
+   "init_effective_rank": 15.907361400629675
+  },
+  {
+   "model": "brain:momentum:4",
+   "name": "decoder.net.layers.0.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.12643817046502076,
+   "relative_change": 0.12643817046502076,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:momentum:4",
+   "name": "decoder.net.layers.1.weight",
+   "shape": [
+    256,
+    512
+   ],
+   "size": 131072,
+   "init_norm": 18.494608604956724,
+   "final_norm": 18.51205470393355,
+   "relative_change": 0.09112511185203834,
+   "fraction_moved": 0.9999465942382812,
+   "unchanged": false,
+   "effective_rank": 237.46267605194657,
+   "spectral_norm": 1.962844797465012,
+   "init_effective_rank": 237.50048635066955
+  },
+  {
+   "model": "brain:momentum:4",
+   "name": "decoder.net.layers.1.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.0942859656271155,
+   "relative_change": 0.0942859656271155,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:momentum:4",
+   "name": "decoder.net.layers.2.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.620027261990323,
+   "final_norm": 22.75760646735443,
+   "relative_change": 0.15464967630219262,
+   "fraction_moved": 0.9999732971191406,
+   "unchanged": false,
+   "effective_rank": 410.45882009433706,
+   "spectral_norm": 2.338416852449926,
+   "init_effective_rank": 412.03806680950083
+  },
+  {
+   "model": "brain:momentum:4",
+   "name": "decoder.net.layers.2.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.09607044384260523,
+   "relative_change": 0.09607044384260523,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:momentum:4",
+   "name": "decoder.net.norms.0.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 15.988940194465053,
+   "relative_change": 0.0044395024779511315,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:momentum:4",
+   "name": "decoder.net.norms.0.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.05641730193568884,
+   "relative_change": 0.05641730193568884,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:momentum:4",
+   "name": "decoder.net.norms.1.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.718447354551035,
+   "relative_change": 0.008737202112532007,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:momentum:4",
+   "name": "decoder.net.norms.1.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.1255875239734302,
+   "relative_change": 0.1255875239734302,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:nesterov:5",
+   "name": "encoder.net.layers.0.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.63417766083735,
+   "final_norm": 22.644787746609396,
+   "relative_change": 0.03847995825606253,
+   "fraction_moved": 0.9999465942382812,
+   "unchanged": false,
+   "effective_rank": 412.0243036406655,
+   "spectral_norm": 1.9736237302506265,
+   "init_effective_rank": 412.057019850462
+  },
+  {
+   "model": "brain:nesterov:5",
+   "name": "encoder.net.layers.0.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.11030373667225027,
+   "relative_change": 0.11030373667225027,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:nesterov:5",
+   "name": "encoder.net.layers.1.weight",
+   "shape": [
+    512,
+    256
+   ],
+   "size": 131072,
+   "init_norm": 18.45757054286844,
+   "final_norm": 18.467069015650356,
+   "relative_change": 0.04047393825024613,
+   "fraction_moved": 0.9999618530273438,
+   "unchanged": false,
+   "effective_rank": 236.82056152834255,
+   "spectral_norm": 1.9462110844229865,
+   "init_effective_rank": 236.85091102205618
+  },
+  {
+   "model": "brain:nesterov:5",
+   "name": "encoder.net.layers.1.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.04781802127426046,
+   "relative_change": 0.04781802127426046,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:nesterov:5",
+   "name": "encoder.net.layers.2.weight",
+   "shape": [
+    256,
+    16
+   ],
+   "size": 4096,
+   "init_norm": 5.4759066909197776,
+   "final_norm": 5.512875429975845,
+   "relative_change": 0.09137381837959375,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.864131529229734,
+   "spectral_norm": 1.6868488892710838,
+   "init_effective_rank": 15.87505200558837
+  },
+  {
+   "model": "brain:nesterov:5",
+   "name": "encoder.net.layers.2.bias",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.04180172786903871,
+   "relative_change": 0.04180172786903871,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:nesterov:5",
+   "name": "encoder.net.norms.0.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.62721256014119,
+   "relative_change": 0.0020071327405337424,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:nesterov:5",
+   "name": "encoder.net.norms.0.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.03963149534177452,
+   "relative_change": 0.03963149534177452,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:nesterov:5",
+   "name": "encoder.net.norms.1.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 16.007845633518254,
+   "relative_change": 0.0032777330283155393,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:nesterov:5",
+   "name": "encoder.net.norms.1.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.044427631763736784,
+   "relative_change": 0.044427631763736784,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:nesterov:5",
+   "name": "decoder.net.layers.0.weight",
+   "shape": [
+    16,
+    256
+   ],
+   "size": 4096,
+   "init_norm": 5.539319023236629,
+   "final_norm": 5.580087469119633,
+   "relative_change": 0.16316883007589458,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.853441932859827,
+   "spectral_norm": 1.7493808182107702,
+   "init_effective_rank": 15.873003021841228
+  },
+  {
+   "model": "brain:nesterov:5",
+   "name": "decoder.net.layers.0.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.14386602247249183,
+   "relative_change": 0.14386602247249183,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:nesterov:5",
+   "name": "decoder.net.layers.1.weight",
+   "shape": [
+    256,
+    512
+   ],
+   "size": 131072,
+   "init_norm": 18.429165199152123,
+   "final_norm": 18.473896651981132,
+   "relative_change": 0.09760689958267316,
+   "fraction_moved": 0.999969482421875,
+   "unchanged": false,
+   "effective_rank": 236.86270625424757,
+   "spectral_norm": 1.9703590801210846,
+   "init_effective_rank": 236.95280008279877
+  },
+  {
+   "model": "brain:nesterov:5",
+   "name": "decoder.net.layers.1.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.1053132875957633,
+   "relative_change": 0.1053132875957633,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:nesterov:5",
+   "name": "decoder.net.layers.2.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.618112855215482,
+   "final_norm": 22.764280409139825,
+   "relative_change": 0.15845124620478698,
+   "fraction_moved": 0.999969482421875,
+   "unchanged": false,
+   "effective_rank": 410.64147378166666,
+   "spectral_norm": 2.37520741228254,
+   "init_effective_rank": 412.19996454044286
+  },
+  {
+   "model": "brain:nesterov:5",
+   "name": "decoder.net.layers.2.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.09789851461515837,
+   "relative_change": 0.09789851461515837,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:nesterov:5",
+   "name": "decoder.net.norms.0.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 15.989136374992713,
+   "relative_change": 0.004871874814343176,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:nesterov:5",
+   "name": "decoder.net.norms.0.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.062235258692321764,
+   "relative_change": 0.062235258692321764,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:nesterov:5",
+   "name": "decoder.net.norms.1.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.669217605056193,
+   "relative_change": 0.007777694042324666,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:nesterov:5",
+   "name": "decoder.net.norms.1.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.10685199354556149,
+   "relative_change": 0.10685199354556149,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adagrad:6",
+   "name": "encoder.net.layers.0.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.633766912369143,
+   "final_norm": 22.907188343627674,
+   "relative_change": 0.1415032664929173,
+   "fraction_moved": 0.999969482421875,
+   "unchanged": false,
+   "effective_rank": 411.2632600117976,
+   "spectral_norm": 2.9962200175460834,
+   "init_effective_rank": 412.36421879596634
+  },
+  {
+   "model": "brain:adagrad:6",
+   "name": "encoder.net.layers.0.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.23012759559593496,
+   "relative_change": 0.23012759559593496,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adagrad:6",
+   "name": "encoder.net.layers.1.weight",
+   "shape": [
+    512,
+    256
+   ],
+   "size": 131072,
+   "init_norm": 18.48669914827578,
+   "final_norm": 18.668598713555486,
+   "relative_change": 0.1306180635789895,
+   "fraction_moved": 0.9999771118164062,
+   "unchanged": false,
+   "effective_rank": 236.55944700685285,
+   "spectral_norm": 2.4028594965308097,
+   "init_effective_rank": 236.9382040520414
+  },
+  {
+   "model": "brain:adagrad:6",
+   "name": "encoder.net.layers.1.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.0538969323060396,
+   "relative_change": 0.0538969323060396,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adagrad:6",
+   "name": "encoder.net.layers.2.weight",
+   "shape": [
+    256,
+    16
+   ],
+   "size": 4096,
+   "init_norm": 5.526446686812983,
+   "final_norm": 5.561992605648338,
+   "relative_change": 0.07046020853637704,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.884322020734267,
+   "spectral_norm": 1.7291407966337522,
+   "init_effective_rank": 15.881558750020444
+  },
+  {
+   "model": "brain:adagrad:6",
+   "name": "encoder.net.layers.2.bias",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.010431834501184607,
+   "relative_change": 0.010431834501184607,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adagrad:6",
+   "name": "encoder.net.norms.0.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.618261312397326,
+   "relative_change": 0.0073930916418564665,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adagrad:6",
+   "name": "encoder.net.norms.0.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.09800008265699352,
+   "relative_change": 0.09800008265699352,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adagrad:6",
+   "name": "encoder.net.norms.1.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 16.009768589181522,
+   "relative_change": 0.005229388802469597,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adagrad:6",
+   "name": "encoder.net.norms.1.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.0705297701145172,
+   "relative_change": 0.0705297701145172,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adagrad:6",
+   "name": "decoder.net.layers.0.weight",
+   "shape": [
+    16,
+    256
+   ],
+   "size": 4096,
+   "init_norm": 5.501457592115716,
+   "final_norm": 5.531402075507733,
+   "relative_change": 0.10806158846204256,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.888952423632084,
+   "spectral_norm": 1.6843669833927175,
+   "init_effective_rank": 15.884665681515827
+  },
+  {
+   "model": "brain:adagrad:6",
+   "name": "decoder.net.layers.0.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.07314392182323896,
+   "relative_change": 0.07314392182323896,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adagrad:6",
+   "name": "decoder.net.layers.1.weight",
+   "shape": [
+    256,
+    512
+   ],
+   "size": 131072,
+   "init_norm": 18.45333444549884,
+   "final_norm": 18.762478776481938,
+   "relative_change": 0.22744372029572202,
+   "fraction_moved": 0.9999923706054688,
+   "unchanged": false,
+   "effective_rank": 236.0862224802256,
+   "spectral_norm": 2.8223466064926064,
+   "init_effective_rank": 237.10541500447013
+  },
+  {
+   "model": "brain:adagrad:6",
+   "name": "decoder.net.layers.1.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.15869974926259692,
+   "relative_change": 0.15869974926259692,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adagrad:6",
+   "name": "decoder.net.layers.2.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.638150102594786,
+   "final_norm": 22.937853313538326,
+   "relative_change": 0.29915761387800405,
+   "fraction_moved": 0.9999961853027344,
+   "unchanged": false,
+   "effective_rank": 407.9309254802464,
+   "spectral_norm": 2.4500886912935878,
+   "init_effective_rank": 411.73616825638453
+  },
+  {
+   "model": "brain:adagrad:6",
+   "name": "decoder.net.layers.2.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.10221593256870194,
+   "relative_change": 0.10221593256870194,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adagrad:6",
+   "name": "decoder.net.norms.0.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 15.951208412885244,
+   "relative_change": 0.0096051657587901,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adagrad:6",
+   "name": "decoder.net.norms.0.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.09730786053883086,
+   "relative_change": 0.09730786053883086,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adagrad:6",
+   "name": "decoder.net.norms.1.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.684183531749312,
+   "relative_change": 0.011685659603130713,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adagrad:6",
+   "name": "decoder.net.norms.1.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.13427910292710013,
+   "relative_change": 0.13427910292710013,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:lion:7",
+   "name": "encoder.net.layers.0.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.591647552278637,
+   "final_norm": 45.42465774281234,
+   "relative_change": 1.729832257769191,
+   "fraction_moved": 0.9999961853027344,
+   "unchanged": false,
+   "effective_rank": 321.0906953867981,
+   "spectral_norm": 17.8006904863469,
+   "init_effective_rank": 411.7980476061143
+  },
+  {
+   "model": "brain:lion:7",
+   "name": "encoder.net.layers.0.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 1.6175041478230296,
+   "relative_change": 1.6175041478230296,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:lion:7",
+   "name": "encoder.net.layers.1.weight",
+   "shape": [
+    512,
+    256
+   ],
+   "size": 131072,
+   "init_norm": 18.492076836417375,
+   "final_norm": 29.28006045683364,
+   "relative_change": 1.227486546339607,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 206.29232056656284,
+   "spectral_norm": 11.930712114975812,
+   "init_effective_rank": 236.98524588141777
+  },
+  {
+   "model": "brain:lion:7",
+   "name": "encoder.net.layers.1.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.6145618566996458,
+   "relative_change": 0.6145618566996458,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:lion:7",
+   "name": "encoder.net.layers.2.weight",
+   "shape": [
+    256,
+    16
+   ],
+   "size": 4096,
+   "init_norm": 5.528523497695124,
+   "final_norm": 6.394190435547542,
+   "relative_change": 0.5256517281877288,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.70445612120922,
+   "spectral_norm": 2.140380264119718,
+   "init_effective_rank": 15.883665234526916
+  },
+  {
+   "model": "brain:lion:7",
+   "name": "encoder.net.layers.2.bias",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.1038759118796325,
+   "relative_change": 0.1038759118796325,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:lion:7",
+   "name": "encoder.net.norms.0.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.420387527797818,
+   "relative_change": 0.038423437466316886,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:lion:7",
+   "name": "encoder.net.norms.0.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.8631070747781308,
+   "relative_change": 0.8631070747781308,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:lion:7",
+   "name": "encoder.net.norms.1.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 16.021544828087947,
+   "relative_change": 0.03564166732335738,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:lion:7",
+   "name": "encoder.net.norms.1.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.6195904180502869,
+   "relative_change": 0.6195904180502869,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:lion:7",
+   "name": "decoder.net.layers.0.weight",
+   "shape": [
+    16,
+    256
+   ],
+   "size": 4096,
+   "init_norm": 5.406197858054611,
+   "final_norm": 6.444833305679322,
+   "relative_change": 0.6556704158456095,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.636089107039721,
+   "spectral_norm": 2.214978508922145,
+   "init_effective_rank": 15.86785012434568
+  },
+  {
+   "model": "brain:lion:7",
+   "name": "decoder.net.layers.0.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.877091792452862,
+   "relative_change": 0.877091792452862,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:lion:7",
+   "name": "decoder.net.layers.1.weight",
+   "shape": [
+    256,
+    512
+   ],
+   "size": 131072,
+   "init_norm": 18.453456986744808,
+   "final_norm": 34.4588737812195,
+   "relative_change": 1.5656152143460094,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 196.3353242436556,
+   "spectral_norm": 16.65569193714341,
+   "init_effective_rank": 237.02149519793525
+  },
+  {
+   "model": "brain:lion:7",
+   "name": "decoder.net.layers.1.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 1.6826814375243249,
+   "relative_change": 1.6826814375243249,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:lion:7",
+   "name": "decoder.net.layers.2.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.621127402338292,
+   "final_norm": 44.572249296977155,
+   "relative_change": 1.7715081180666796,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 327.25842305666924,
+   "spectral_norm": 17.907259192687945,
+   "init_effective_rank": 412.0357263214001
+  },
+  {
+   "model": "brain:lion:7",
+   "name": "decoder.net.layers.2.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.9262069760261185,
+   "relative_change": 0.9262069760261185,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:lion:7",
+   "name": "decoder.net.norms.0.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 16.138684127700376,
+   "relative_change": 0.05396241602786427,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:lion:7",
+   "name": "decoder.net.norms.0.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.6467689442705177,
+   "relative_change": 0.6467689442705177,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:lion:7",
+   "name": "decoder.net.norms.1.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 21.83295999622393,
+   "relative_change": 0.06544451946937922,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:lion:7",
+   "name": "decoder.net.norms.1.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 1.4153987307716245,
+   "relative_change": 1.4153987307716245,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:sgd:8",
+   "name": "encoder.net.layers.0.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.581408365465172,
+   "final_norm": 22.581496597825844,
+   "relative_change": 0.027745205560310664,
+   "fraction_moved": 0.9999351501464844,
+   "unchanged": false,
+   "effective_rank": 411.88697429694093,
+   "spectral_norm": 1.9581990329393595,
+   "init_effective_rank": 411.9143701786821
+  },
+  {
+   "model": "brain:sgd:8",
+   "name": "encoder.net.layers.0.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.08230041251415186,
+   "relative_change": 0.08230041251415186,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:sgd:8",
+   "name": "encoder.net.layers.1.weight",
+   "shape": [
+    512,
+    256
+   ],
+   "size": 131072,
+   "init_norm": 18.510406925775158,
+   "final_norm": 18.510617288379827,
+   "relative_change": 0.02820863164473292,
+   "fraction_moved": 0.99993896484375,
+   "unchanged": false,
+   "effective_rank": 237.38624500889472,
+   "spectral_norm": 1.9384554128646345,
+   "init_effective_rank": 237.39474683505009
+  },
+  {
+   "model": "brain:sgd:8",
+   "name": "encoder.net.layers.1.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.03613117946560404,
+   "relative_change": 0.03613117946560404,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:sgd:8",
+   "name": "encoder.net.layers.2.weight",
+   "shape": [
+    256,
+    16
+   ],
+   "size": 4096,
+   "init_norm": 5.38268402339378,
+   "final_norm": 5.399277144546862,
+   "relative_change": 0.06370576005044043,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.860048529877018,
+   "spectral_norm": 1.610473592864031,
+   "init_effective_rank": 15.869127932498811
+  },
+  {
+   "model": "brain:sgd:8",
+   "name": "encoder.net.layers.2.bias",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.03396725035795675,
+   "relative_change": 0.03396725035795675,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:sgd:8",
+   "name": "encoder.net.norms.0.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.62650227608723,
+   "relative_change": 0.0014216628714933334,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:sgd:8",
+   "name": "encoder.net.norms.0.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.028364715452169672,
+   "relative_change": 0.028364715452169672,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:sgd:8",
+   "name": "encoder.net.norms.1.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 16.00492597629684,
+   "relative_change": 0.0022014202569798956,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:sgd:8",
+   "name": "encoder.net.norms.1.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.030109358790086697,
+   "relative_change": 0.030109358790086697,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:sgd:8",
+   "name": "decoder.net.layers.0.weight",
+   "shape": [
+    16,
+    256
+   ],
+   "size": 4096,
+   "init_norm": 5.48935379733713,
+   "final_norm": 5.488266265871311,
+   "relative_change": 0.13138584244330312,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.899180886635932,
+   "spectral_norm": 1.6322298720967137,
+   "init_effective_rank": 15.90072447354771
+  },
+  {
+   "model": "brain:sgd:8",
+   "name": "decoder.net.layers.0.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.12770860125664862,
+   "relative_change": 0.12770860125664862,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:sgd:8",
+   "name": "decoder.net.layers.1.weight",
+   "shape": [
+    256,
+    512
+   ],
+   "size": 131072,
+   "init_norm": 18.469360176431504,
+   "final_norm": 18.469448436937057,
+   "relative_change": 0.0791062254958153,
+   "fraction_moved": 0.9999160766601562,
+   "unchanged": false,
+   "effective_rank": 236.8690672293774,
+   "spectral_norm": 1.965983858639955,
+   "init_effective_rank": 236.92845851360568
+  },
+  {
+   "model": "brain:sgd:8",
+   "name": "decoder.net.layers.1.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.09032468316165045,
+   "relative_change": 0.09032468316165045,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:sgd:8",
+   "name": "decoder.net.layers.2.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.621921174436665,
+   "final_norm": 22.73681400439056,
+   "relative_change": 0.1260717313947397,
+   "fraction_moved": 0.9999542236328125,
+   "unchanged": false,
+   "effective_rank": 410.67820969730553,
+   "spectral_norm": 2.2096258800835353,
+   "init_effective_rank": 411.9011467237094
+  },
+  {
+   "model": "brain:sgd:8",
+   "name": "decoder.net.layers.2.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.07824173006058778,
+   "relative_change": 0.07824173006058778,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:sgd:8",
+   "name": "decoder.net.norms.0.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 15.989440259920341,
+   "relative_change": 0.004138185523791476,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:sgd:8",
+   "name": "decoder.net.norms.0.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.050735676085316296,
+   "relative_change": 0.050735676085316296,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:sgd:8",
+   "name": "decoder.net.norms.1.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.741054089948065,
+   "relative_change": 0.009095332698957438,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:sgd:8",
+   "name": "decoder.net.norms.1.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.12780134235235768,
+   "relative_change": 0.12780134235235768,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:9",
+   "name": "encoder.net.layers.0.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.645370216625142,
+   "final_norm": 22.997269967895974,
+   "relative_change": 0.16795834196780185,
+   "fraction_moved": 0.9999885559082031,
+   "unchanged": false,
+   "effective_rank": 410.5533036395044,
+   "spectral_norm": 2.814872937865953,
+   "init_effective_rank": 411.71665798145295
+  },
+  {
+   "model": "brain:adam:9",
+   "name": "encoder.net.layers.0.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.2837334677784351,
+   "relative_change": 0.2837334677784351,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:9",
+   "name": "encoder.net.layers.1.weight",
+   "shape": [
+    512,
+    256
+   ],
+   "size": 131072,
+   "init_norm": 18.51001469696747,
+   "final_norm": 18.751161451585293,
+   "relative_change": 0.17364886618133507,
+   "fraction_moved": 0.9999847412109375,
+   "unchanged": false,
+   "effective_rank": 236.5816423761371,
+   "spectral_norm": 2.49743808607627,
+   "init_effective_rank": 237.0090745959611
+  },
+  {
+   "model": "brain:adam:9",
+   "name": "encoder.net.layers.1.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.07315269662549229,
+   "relative_change": 0.07315269662549229,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:9",
+   "name": "encoder.net.layers.2.weight",
+   "shape": [
+    256,
+    16
+   ],
+   "size": 4096,
+   "init_norm": 5.524004632076222,
+   "final_norm": 5.73240938364526,
+   "relative_change": 0.12852546217319039,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.901163004467147,
+   "spectral_norm": 1.7558218885581283,
+   "init_effective_rank": 15.909114047127352
+  },
+  {
+   "model": "brain:adam:9",
+   "name": "encoder.net.layers.2.bias",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.030276719285197654,
+   "relative_change": 0.030276719285197654,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:9",
+   "name": "encoder.net.norms.0.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.632538013371196,
+   "relative_change": 0.007626750968182348,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:9",
+   "name": "encoder.net.norms.0.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.14349690970710807,
+   "relative_change": 0.14349690970710807,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:9",
+   "name": "encoder.net.norms.1.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 16.158702177567864,
+   "relative_change": 0.01687431782971296,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:9",
+   "name": "encoder.net.norms.1.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.21117409757981992,
+   "relative_change": 0.21117409757981992,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:9",
+   "name": "decoder.net.layers.0.weight",
+   "shape": [
+    16,
+    256
+   ],
+   "size": 4096,
+   "init_norm": 5.536173735649411,
+   "final_norm": 5.654300842583506,
+   "relative_change": 0.1761593149138785,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.859218077366032,
+   "spectral_norm": 1.8527885395069679,
+   "init_effective_rank": 15.879151315572472
+  },
+  {
+   "model": "brain:adam:9",
+   "name": "decoder.net.layers.0.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.11797231590034725,
+   "relative_change": 0.11797231590034725,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:9",
+   "name": "decoder.net.layers.1.weight",
+   "shape": [
+    256,
+    512
+   ],
+   "size": 131072,
+   "init_norm": 18.45556062039853,
+   "final_norm": 19.004276488240723,
+   "relative_change": 0.3040726770571993,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 235.8360487610036,
+   "spectral_norm": 2.760420098961461,
+   "init_effective_rank": 237.17981029692257
+  },
+  {
+   "model": "brain:adam:9",
+   "name": "decoder.net.layers.1.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.16838174402922299,
+   "relative_change": 0.16838174402922299,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:9",
+   "name": "decoder.net.layers.2.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.62690985913567,
+   "final_norm": 23.408872808622284,
+   "relative_change": 0.41024408821999814,
+   "fraction_moved": 0.9999961853027344,
+   "unchanged": false,
+   "effective_rank": 406.67536577549737,
+   "spectral_norm": 3.009340775425326,
+   "init_effective_rank": 412.1449256448939
+  },
+  {
+   "model": "brain:adam:9",
+   "name": "decoder.net.layers.2.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.12492980925742495,
+   "relative_change": 0.12492980925742495,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:9",
+   "name": "decoder.net.norms.0.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 16.011741316964766,
+   "relative_change": 0.02233662843790167,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:9",
+   "name": "decoder.net.norms.0.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.13120724967929276,
+   "relative_change": 0.13120724967929276,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:9",
+   "name": "decoder.net.norms.1.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.70459612790883,
+   "relative_change": 0.01824723271524736,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "brain:adam:9",
+   "name": "decoder.net.norms.1.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.17421784830330755,
+   "relative_change": 0.17421784830330755,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  }
+ ],
+ "experiment": "e12_starsystemization",
+ "timestamp": "2026-11-30 13:37:21"
+}

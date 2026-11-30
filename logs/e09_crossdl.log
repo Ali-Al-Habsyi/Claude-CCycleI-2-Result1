@@ -1,0 +1,10 @@
+[14:06:25] ring joint: mean link NMSE 0.6650
+[14:08:09] ring clock: mean link NMSE 0.6652
+[14:10:12] ring starshock: mean link NMSE 0.6651
+[14:11:53] ring circular: mean link NMSE 0.7403
+[14:16:09] triangle means: {'joint': 0.6784201505467236, 'cycle': 0.6790156926704219, 'split_A': 0.6702821079445715, 'split_B': 0.6718945964347416, 'split_C': 0.6961867517333982, 'circular': 0.7449380617924732, 'pool': 0.6810959236800906}
+[14:21:30] merge bridge-1: cross-ring NMSE 1.0253 hops 4.00 new links 2
+[14:24:47] merge bridge-3: cross-ring NMSE 1.0180 hops 2.50 new links 6
+[14:31:42] merge complete: cross-ring NMSE 0.9815 hops 1.00 new links 68
+[14:33:10] merge figure-eight: cross-ring NMSE 1.0249 hops 4.00 new links 0
+[14:33:11] done

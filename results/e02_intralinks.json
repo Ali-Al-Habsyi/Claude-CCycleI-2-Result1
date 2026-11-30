@@ -1,0 +1,1852 @@
+{
+ "rows": [
+  {
+   "node": "D1",
+   "modality": "image",
+   "architecture": "cnn",
+   "input_dim": 1024,
+   "latent_dim": 16,
+   "parameters": 731921,
+   "test_nmse": 0.0015483068653894668,
+   "test_nmse_p95": 0.0026068430747611996,
+   "train_seconds": 842.0947210788727,
+   "steps": 3000,
+   "code_effective_rank": 14.597132644804624,
+   "code_participation_ratio": 9.380840961298519
+  },
+  {
+   "node": "D2",
+   "modality": "spectrogram",
+   "architecture": "cnn",
+   "input_dim": 1024,
+   "latent_dim": 16,
+   "parameters": 731921,
+   "test_nmse": 0.0012764652009221611,
+   "test_nmse_p95": 0.0015367722128340083,
+   "train_seconds": 846.3350610733032,
+   "steps": 3000,
+   "code_effective_rank": 9.03817181880872,
+   "code_participation_ratio": 3.497844580548864
+  },
+  {
+   "node": "D3",
+   "modality": "timeseries",
+   "architecture": "cnnrnn",
+   "input_dim": 512,
+   "latent_dim": 16,
+   "parameters": 719536,
+   "test_nmse": 0.0008793690347167133,
+   "test_nmse_p95": 0.0012970163851644388,
+   "train_seconds": 386.040869474411,
+   "steps": 5000,
+   "code_effective_rank": 12.70278472402648,
+   "code_participation_ratio": 7.052427271628048
+  },
+  {
+   "node": "D4",
+   "modality": "vector",
+   "architecture": "mlp",
+   "input_dim": 512,
+   "latent_dim": 16,
+   "parameters": 799760,
+   "test_nmse": 0.000661657038810184,
+   "test_nmse_p95": 0.0008150893819019241,
+   "train_seconds": 100.46166801452637,
+   "steps": 6000,
+   "code_effective_rank": 8.313381240031509,
+   "code_participation_ratio": 3.6128979388958724
+  },
+  {
+   "node": "D5",
+   "modality": "graph",
+   "architecture": "mlp",
+   "input_dim": 512,
+   "latent_dim": 16,
+   "parameters": 799760,
+   "test_nmse": 0.0006332464014784211,
+   "test_nmse_p95": 0.0008321439274257953,
+   "train_seconds": 131.93370366096497,
+   "steps": 6000,
+   "code_effective_rank": 10.461869869709487,
+   "code_participation_ratio": 4.456775254604894
+  }
+ ],
+ "audit_summary": {
+  "tensors": 100,
+  "parameters": 3782898,
+  "unchanged_tensors": 0,
+  "unchanged_names": [],
+  "fraction_entries_moved": 0.9999933913100485,
+  "relative_change_min": 0.0026799123734235764,
+  "relative_change_median": 0.22840760905899815,
+  "relative_change_max": 0.7681070839138477
+ },
+ "audit": [
+  {
+   "model": "star5/intralink/D1",
+   "name": "encoder.c1.weight",
+   "shape": [
+    32,
+    1,
+    4,
+    4
+   ],
+   "size": 512,
+   "init_norm": 8.07965536042203,
+   "final_norm": 7.774087740387975,
+   "relative_change": 0.09840921720467984,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D1",
+   "name": "encoder.c1.bias",
+   "shape": [
+    32
+   ],
+   "size": 32,
+   "init_norm": 0.0,
+   "final_norm": 0.24100894242649917,
+   "relative_change": 0.24100894242649917,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D1",
+   "name": "encoder.c2.weight",
+   "shape": [
+    64,
+    32,
+    4,
+    4
+   ],
+   "size": 32768,
+   "init_norm": 11.290691252656659,
+   "final_norm": 11.281352066305304,
+   "relative_change": 0.21881328794511834,
+   "fraction_moved": 0.999969482421875,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D1",
+   "name": "encoder.c2.bias",
+   "shape": [
+    64
+   ],
+   "size": 64,
+   "init_norm": 0.0,
+   "final_norm": 0.07361990402186046,
+   "relative_change": 0.07361990402186046,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D1",
+   "name": "encoder.c3.weight",
+   "shape": [
+    64,
+    64,
+    4,
+    4
+   ],
+   "size": 65536,
+   "init_norm": 11.326613113822479,
+   "final_norm": 11.602265726500455,
+   "relative_change": 0.3921190558154182,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D1",
+   "name": "encoder.c3.bias",
+   "shape": [
+    64
+   ],
+   "size": 64,
+   "init_norm": 0.0,
+   "final_norm": 0.08532590520279494,
+   "relative_change": 0.08532590520279494,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D1",
+   "name": "encoder.head.layers.0.weight",
+   "shape": [
+    1024,
+    256
+   ],
+   "size": 262144,
+   "init_norm": 20.239787756641963,
+   "final_norm": 21.920883752225272,
+   "relative_change": 0.4726255158881381,
+   "fraction_moved": 0.9999847412109375,
+   "unchanged": false,
+   "effective_rank": 243.8750043682668,
+   "spectral_norm": 3.452642296518449,
+   "init_effective_rank": 247.27318382326035
+  },
+  {
+   "model": "star5/intralink/D1",
+   "name": "encoder.head.layers.0.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.22523161352413074,
+   "relative_change": 0.22523161352413074,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D1",
+   "name": "encoder.head.layers.1.weight",
+   "shape": [
+    256,
+    16
+   ],
+   "size": 4096,
+   "init_norm": 5.46197748235918,
+   "final_norm": 5.431183118133447,
+   "relative_change": 0.21131457166930784,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.893678195058975,
+   "spectral_norm": 1.5853755833157699,
+   "init_effective_rank": 15.870498439034296
+  },
+  {
+   "model": "star5/intralink/D1",
+   "name": "encoder.head.layers.1.bias",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.02354438101888378,
+   "relative_change": 0.02354438101888378,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D1",
+   "name": "decoder.head.layers.0.weight",
+   "shape": [
+    16,
+    256
+   ],
+   "size": 4096,
+   "init_norm": 5.467436612204963,
+   "final_norm": 4.97538405108726,
+   "relative_change": 0.3065687746893691,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.867193717585538,
+   "spectral_norm": 1.525086569113546,
+   "init_effective_rank": 15.88241367387966
+  },
+  {
+   "model": "star5/intralink/D1",
+   "name": "decoder.head.layers.0.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.4462177988899527,
+   "relative_change": 0.4462177988899527,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D1",
+   "name": "decoder.head.layers.1.weight",
+   "shape": [
+    256,
+    1024
+   ],
+   "size": 262144,
+   "init_norm": 20.258427605421158,
+   "final_norm": 24.115268271079145,
+   "relative_change": 0.7681070839138477,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 239.93011679279178,
+   "spectral_norm": 3.7266320213338955,
+   "init_effective_rank": 247.41819980539302
+  },
+  {
+   "model": "star5/intralink/D1",
+   "name": "decoder.head.layers.1.bias",
+   "shape": [
+    1024
+   ],
+   "size": 1024,
+   "init_norm": 0.0,
+   "final_norm": 0.7053252854590614,
+   "relative_change": 0.7053252854590614,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D1",
+   "name": "decoder.d1.weight",
+   "shape": [
+    64,
+    64,
+    4,
+    4
+   ],
+   "size": 65536,
+   "init_norm": 15.959904965431603,
+   "final_norm": 16.33330651864459,
+   "relative_change": 0.5398051691539802,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D1",
+   "name": "decoder.d1.bias",
+   "shape": [
+    64
+   ],
+   "size": 64,
+   "init_norm": 0.0,
+   "final_norm": 0.28853969613643593,
+   "relative_change": 0.28853969613643593,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D1",
+   "name": "decoder.d2.weight",
+   "shape": [
+    64,
+    32,
+    4,
+    4
+   ],
+   "size": 32768,
+   "init_norm": 11.291503320562018,
+   "final_norm": 11.179608462862756,
+   "relative_change": 0.6863132122543069,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D1",
+   "name": "decoder.d2.bias",
+   "shape": [
+    32
+   ],
+   "size": 32,
+   "init_norm": 0.0,
+   "final_norm": 0.22194281321773568,
+   "relative_change": 0.22194281321773568,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D1",
+   "name": "decoder.d3.weight",
+   "shape": [
+    32,
+    1,
+    4,
+    4
+   ],
+   "size": 512,
+   "init_norm": 2.0872014828975702,
+   "final_norm": 1.8438337926596164,
+   "relative_change": 0.7343972574805243,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D1",
+   "name": "decoder.d3.bias",
+   "shape": [
+    1
+   ],
+   "size": 1,
+   "init_norm": 0.0,
+   "final_norm": 0.0026799123734235764,
+   "relative_change": 0.0026799123734235764,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D2",
+   "name": "encoder.c1.weight",
+   "shape": [
+    32,
+    1,
+    4,
+    4
+   ],
+   "size": 512,
+   "init_norm": 8.148881150183898,
+   "final_norm": 8.059442170051087,
+   "relative_change": 0.03653777884156494,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D2",
+   "name": "encoder.c1.bias",
+   "shape": [
+    32
+   ],
+   "size": 32,
+   "init_norm": 0.0,
+   "final_norm": 0.1599442694904365,
+   "relative_change": 0.1599442694904365,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D2",
+   "name": "encoder.c2.weight",
+   "shape": [
+    64,
+    32,
+    4,
+    4
+   ],
+   "size": 32768,
+   "init_norm": 11.379325309962617,
+   "final_norm": 11.45647251664339,
+   "relative_change": 0.16273588884796775,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D2",
+   "name": "encoder.c2.bias",
+   "shape": [
+    64
+   ],
+   "size": 64,
+   "init_norm": 0.0,
+   "final_norm": 0.10841425975425162,
+   "relative_change": 0.10841425975425162,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D2",
+   "name": "encoder.c3.weight",
+   "shape": [
+    64,
+    64,
+    4,
+    4
+   ],
+   "size": 65536,
+   "init_norm": 11.315849335974127,
+   "final_norm": 11.63323708049585,
+   "relative_change": 0.28947337235516046,
+   "fraction_moved": 0.9999847412109375,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D2",
+   "name": "encoder.c3.bias",
+   "shape": [
+    64
+   ],
+   "size": 64,
+   "init_norm": 0.0,
+   "final_norm": 0.05537389286408768,
+   "relative_change": 0.05537389286408768,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D2",
+   "name": "encoder.head.layers.0.weight",
+   "shape": [
+    1024,
+    256
+   ],
+   "size": 262144,
+   "init_norm": 20.226665320062242,
+   "final_norm": 21.58523381857203,
+   "relative_change": 0.389779091445135,
+   "fraction_moved": 0.9999885559082031,
+   "unchanged": false,
+   "effective_rank": 244.0773219306407,
+   "spectral_norm": 3.339036092725701,
+   "init_effective_rank": 247.21841570652
+  },
+  {
+   "model": "star5/intralink/D2",
+   "name": "encoder.head.layers.0.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.17502450422094631,
+   "relative_change": 0.17502450422094631,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D2",
+   "name": "encoder.head.layers.1.weight",
+   "shape": [
+    256,
+    16
+   ],
+   "size": 4096,
+   "init_norm": 5.469443946765204,
+   "final_norm": 5.484313724135071,
+   "relative_change": 0.15790277366051148,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.887217350132316,
+   "spectral_norm": 1.6433987675799102,
+   "init_effective_rank": 15.891811190404228
+  },
+  {
+   "model": "star5/intralink/D2",
+   "name": "encoder.head.layers.1.bias",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.04249298688810292,
+   "relative_change": 0.04249298688810292,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D2",
+   "name": "decoder.head.layers.0.weight",
+   "shape": [
+    16,
+    256
+   ],
+   "size": 4096,
+   "init_norm": 5.55219176621797,
+   "final_norm": 5.295131084788152,
+   "relative_change": 0.20175282289594432,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.845239606508501,
+   "spectral_norm": 1.6176986355208698,
+   "init_effective_rank": 15.868804755230565
+  },
+  {
+   "model": "star5/intralink/D2",
+   "name": "decoder.head.layers.0.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.2946591936844578,
+   "relative_change": 0.2946591936844578,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D2",
+   "name": "decoder.head.layers.1.weight",
+   "shape": [
+    256,
+    1024
+   ],
+   "size": 262144,
+   "init_norm": 20.237375447725377,
+   "final_norm": 22.264072767796545,
+   "relative_change": 0.5575624960639537,
+   "fraction_moved": 0.9999961853027344,
+   "unchanged": false,
+   "effective_rank": 242.63984042354417,
+   "spectral_norm": 3.74545700938609,
+   "init_effective_rank": 247.28780955055382
+  },
+  {
+   "model": "star5/intralink/D2",
+   "name": "decoder.head.layers.1.bias",
+   "shape": [
+    1024
+   ],
+   "size": 1024,
+   "init_norm": 0.0,
+   "final_norm": 0.5830287942332962,
+   "relative_change": 0.5830287942332962,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D2",
+   "name": "decoder.d1.weight",
+   "shape": [
+    64,
+    64,
+    4,
+    4
+   ],
+   "size": 65536,
+   "init_norm": 15.973212522268492,
+   "final_norm": 16.203135577592995,
+   "relative_change": 0.38965548890894386,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D2",
+   "name": "decoder.d1.bias",
+   "shape": [
+    64
+   ],
+   "size": 64,
+   "init_norm": 0.0,
+   "final_norm": 0.22598497724783045,
+   "relative_change": 0.22598497724783045,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D2",
+   "name": "decoder.d2.weight",
+   "shape": [
+    64,
+    32,
+    4,
+    4
+   ],
+   "size": 32768,
+   "init_norm": 11.346320309518973,
+   "final_norm": 11.217520777765126,
+   "relative_change": 0.4572073647953158,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D2",
+   "name": "decoder.d2.bias",
+   "shape": [
+    32
+   ],
+   "size": 32,
+   "init_norm": 0.0,
+   "final_norm": 0.09394931123062616,
+   "relative_change": 0.09394931123062616,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D2",
+   "name": "decoder.d3.weight",
+   "shape": [
+    32,
+    1,
+    4,
+    4
+   ],
+   "size": 512,
+   "init_norm": 2.0557932063075115,
+   "final_norm": 1.8990578844584753,
+   "relative_change": 0.4639529756412967,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D2",
+   "name": "decoder.d3.bias",
+   "shape": [
+    1
+   ],
+   "size": 1,
+   "init_norm": 0.0,
+   "final_norm": 0.010412455536425114,
+   "relative_change": 0.010412455536425114,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D3",
+   "name": "encoder.core.conv.weight",
+   "shape": [
+    32,
+    8,
+    5
+   ],
+   "size": 1280,
+   "init_norm": 8.135408942163318,
+   "final_norm": 8.101974882686854,
+   "relative_change": 0.12669237435410832,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D3",
+   "name": "encoder.core.conv.bias",
+   "shape": [
+    32
+   ],
+   "size": 32,
+   "init_norm": 0.0,
+   "final_norm": 0.275009766343225,
+   "relative_change": 0.275009766343225,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D3",
+   "name": "encoder.core.gru.W",
+   "shape": [
+    32,
+    192
+   ],
+   "size": 6144,
+   "init_norm": 7.387973915113996,
+   "final_norm": 8.043882086106928,
+   "relative_change": 0.3836883080676156,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 31.145132477758757,
+   "spectral_norm": 2.1383696766190523,
+   "init_effective_rank": 31.323000783786018
+  },
+  {
+   "model": "star5/intralink/D3",
+   "name": "encoder.core.gru.b",
+   "shape": [
+    192
+   ],
+   "size": 192,
+   "init_norm": 0.0,
+   "final_norm": 0.5394283871155201,
+   "relative_change": 0.5394283871155201,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D3",
+   "name": "encoder.core.gru.U",
+   "shape": [
+    64,
+    192
+   ],
+   "size": 12288,
+   "init_norm": 13.856406459996835,
+   "final_norm": 14.558476385199281,
+   "relative_change": 0.28564156862433804,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 63.372432077323495,
+   "spectral_norm": 3.2145364255500466,
+   "init_effective_rank": 64.00000000000003
+  },
+  {
+   "model": "star5/intralink/D3",
+   "name": "encoder.core.gru.b_h",
+   "shape": [
+    192
+   ],
+   "size": 192,
+   "init_norm": 0.0,
+   "final_norm": 0.5394850822108043,
+   "relative_change": 0.5394850822108043,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D3",
+   "name": "encoder.head.layers.0.weight",
+   "shape": [
+    1152,
+    256
+   ],
+   "size": 294912,
+   "init_norm": 20.4892383966051,
+   "final_norm": 22.424573686193778,
+   "relative_change": 0.4715719293798412,
+   "fraction_moved": 0.9999898274739584,
+   "unchanged": false,
+   "effective_rank": 244.82013708260362,
+   "spectral_norm": 3.3453594136723512,
+   "init_effective_rank": 248.38240371411763
+  },
+  {
+   "model": "star5/intralink/D3",
+   "name": "encoder.head.layers.0.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.2700712357983237,
+   "relative_change": 0.2700712357983237,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D3",
+   "name": "encoder.head.layers.1.weight",
+   "shape": [
+    256,
+    16
+   ],
+   "size": 4096,
+   "init_norm": 5.463649643842464,
+   "final_norm": 5.828544264725696,
+   "relative_change": 0.24006238513679587,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.907646018425934,
+   "spectral_norm": 1.8128493618841197,
+   "init_effective_rank": 15.90623363733798
+  },
+  {
+   "model": "star5/intralink/D3",
+   "name": "encoder.head.layers.1.bias",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.04937853414596703,
+   "relative_change": 0.04937853414596703,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D3",
+   "name": "decoder.net.layers.0.weight",
+   "shape": [
+    16,
+    256
+   ],
+   "size": 4096,
+   "init_norm": 5.518491253247124,
+   "final_norm": 5.956584358710652,
+   "relative_change": 0.33572722319735315,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.852312531801935,
+   "spectral_norm": 1.943531244685489,
+   "init_effective_rank": 15.869112853373725
+  },
+  {
+   "model": "star5/intralink/D3",
+   "name": "decoder.net.layers.0.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.1792139830311612,
+   "relative_change": 0.1792139830311612,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D3",
+   "name": "decoder.net.layers.1.weight",
+   "shape": [
+    256,
+    512
+   ],
+   "size": 131072,
+   "init_norm": 18.431335628916965,
+   "final_norm": 20.75161945450339,
+   "relative_change": 0.6337438979044483,
+   "fraction_moved": 0.9999923706054688,
+   "unchanged": false,
+   "effective_rank": 231.84136245731557,
+   "spectral_norm": 3.7996570136909598,
+   "init_effective_rank": 237.26731407736048
+  },
+  {
+   "model": "star5/intralink/D3",
+   "name": "decoder.net.layers.1.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.25601047910203756,
+   "relative_change": 0.25601047910203756,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D3",
+   "name": "decoder.net.layers.2.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.63413179185554,
+   "final_norm": 24.833941703309335,
+   "relative_change": 0.7461085648138323,
+   "fraction_moved": 0.9999923706054688,
+   "unchanged": false,
+   "effective_rank": 373.866530118124,
+   "spectral_norm": 3.580503430202235,
+   "init_effective_rank": 412.2676143088288
+  },
+  {
+   "model": "star5/intralink/D3",
+   "name": "decoder.net.layers.2.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.11758468024805752,
+   "relative_change": 0.11758468024805752,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D3",
+   "name": "decoder.net.norms.0.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 16.122200749428753,
+   "relative_change": 0.03475096783377837,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D3",
+   "name": "decoder.net.norms.0.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.25147885947918025,
+   "relative_change": 0.25147885947918025,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D3",
+   "name": "decoder.net.norms.1.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.77610264250913,
+   "relative_change": 0.03580769852805079,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D3",
+   "name": "decoder.net.norms.1.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.286421161733042,
+   "relative_change": 0.286421161733042,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D4",
+   "name": "encoder.net.layers.0.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.633235009198128,
+   "final_norm": 23.294551248667958,
+   "relative_change": 0.23083024087016588,
+   "fraction_moved": 0.9999809265136719,
+   "unchanged": false,
+   "effective_rank": 408.8929352047523,
+   "spectral_norm": 3.41087676062136,
+   "init_effective_rank": 412.0647803560319
+  },
+  {
+   "model": "star5/intralink/D4",
+   "name": "encoder.net.layers.0.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.40291055689528094,
+   "relative_change": 0.40291055689528094,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D4",
+   "name": "encoder.net.layers.1.weight",
+   "shape": [
+    512,
+    256
+   ],
+   "size": 131072,
+   "init_norm": 18.506954733981985,
+   "final_norm": 18.95803943129692,
+   "relative_change": 0.23103465110360144,
+   "fraction_moved": 0.9999847412109375,
+   "unchanged": false,
+   "effective_rank": 236.0166662524235,
+   "spectral_norm": 2.7515004623252475,
+   "init_effective_rank": 236.90221363767074
+  },
+  {
+   "model": "star5/intralink/D4",
+   "name": "encoder.net.layers.1.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.07185005501414023,
+   "relative_change": 0.07185005501414023,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D4",
+   "name": "encoder.net.layers.2.weight",
+   "shape": [
+    256,
+    16
+   ],
+   "size": 4096,
+   "init_norm": 5.448157352215438,
+   "final_norm": 5.9381437973870685,
+   "relative_change": 0.20942461225332407,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.808905847736966,
+   "spectral_norm": 1.9394270100655913,
+   "init_effective_rank": 15.86601153924996
+  },
+  {
+   "model": "star5/intralink/D4",
+   "name": "encoder.net.layers.2.bias",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.03654038084659546,
+   "relative_change": 0.03654038084659546,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D4",
+   "name": "encoder.net.norms.0.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.63760752263409,
+   "relative_change": 0.014114872219292836,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D4",
+   "name": "encoder.net.norms.0.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.21277392805672957,
+   "relative_change": 0.21277392805672957,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D4",
+   "name": "encoder.net.norms.1.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 16.368670032841553,
+   "relative_change": 0.03008039351605199,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D4",
+   "name": "encoder.net.norms.1.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.3927844839973103,
+   "relative_change": 0.3927844839973103,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D4",
+   "name": "decoder.net.layers.0.weight",
+   "shape": [
+    16,
+    256
+   ],
+   "size": 4096,
+   "init_norm": 5.481214805907795,
+   "final_norm": 5.644832221841382,
+   "relative_change": 0.20468229237561944,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.850762006935499,
+   "spectral_norm": 1.901449108793884,
+   "init_effective_rank": 15.893663731176973
+  },
+  {
+   "model": "star5/intralink/D4",
+   "name": "decoder.net.layers.0.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.10760083282434939,
+   "relative_change": 0.10760083282434939,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D4",
+   "name": "decoder.net.layers.1.weight",
+   "shape": [
+    256,
+    512
+   ],
+   "size": 131072,
+   "init_norm": 18.470403861048936,
+   "final_norm": 19.24377222878376,
+   "relative_change": 0.3622182469509315,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 234.85735171763227,
+   "spectral_norm": 3.304433375325573,
+   "init_effective_rank": 237.02701750495874
+  },
+  {
+   "model": "star5/intralink/D4",
+   "name": "decoder.net.layers.1.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.22041846105610527,
+   "relative_change": 0.22041846105610527,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D4",
+   "name": "decoder.net.layers.2.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.627606266966826,
+   "final_norm": 23.526463208040347,
+   "relative_change": 0.4996671387122119,
+   "fraction_moved": 0.9999923706054688,
+   "unchanged": false,
+   "effective_rank": 404.76247469994763,
+   "spectral_norm": 2.8590573380165036,
+   "init_effective_rank": 412.28434326647744
+  },
+  {
+   "model": "star5/intralink/D4",
+   "name": "decoder.net.layers.2.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.12704548438075045,
+   "relative_change": 0.12704548438075045,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D4",
+   "name": "decoder.net.norms.0.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 15.975728426481108,
+   "relative_change": 0.01938783805586559,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D4",
+   "name": "decoder.net.norms.0.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.16120829739258888,
+   "relative_change": 0.16120829739258888,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D4",
+   "name": "decoder.net.norms.1.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.62446365545124,
+   "relative_change": 0.024232303809246142,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D4",
+   "name": "decoder.net.norms.1.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.21416307927069683,
+   "relative_change": 0.21416307927069683,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D5",
+   "name": "encoder.net.layers.0.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.646537833600494,
+   "final_norm": 23.701565326317514,
+   "relative_change": 0.27753085915330167,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 406.7391253796368,
+   "spectral_norm": 3.3233209730353446,
+   "init_effective_rank": 411.9966649063138
+  },
+  {
+   "model": "star5/intralink/D5",
+   "name": "encoder.net.layers.0.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.4865735325271518,
+   "relative_change": 0.4865735325271518,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D5",
+   "name": "encoder.net.layers.1.weight",
+   "shape": [
+    512,
+    256
+   ],
+   "size": 131072,
+   "init_norm": 18.487384267241794,
+   "final_norm": 19.348861718499716,
+   "relative_change": 0.3079459153980061,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 235.34992315811093,
+   "spectral_norm": 2.4950023652651216,
+   "init_effective_rank": 236.9201874879675
+  },
+  {
+   "model": "star5/intralink/D5",
+   "name": "encoder.net.layers.1.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.0749627057116632,
+   "relative_change": 0.0749627057116632,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D5",
+   "name": "encoder.net.layers.2.weight",
+   "shape": [
+    256,
+    16
+   ],
+   "size": 4096,
+   "init_norm": 5.497749241274673,
+   "final_norm": 6.11348920595879,
+   "relative_change": 0.24718867110757145,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.85520625613645,
+   "spectral_norm": 1.9946924599174525,
+   "init_effective_rank": 15.878758352991891
+  },
+  {
+   "model": "star5/intralink/D5",
+   "name": "encoder.net.layers.2.bias",
+   "shape": [
+    16
+   ],
+   "size": 16,
+   "init_norm": 0.0,
+   "final_norm": 0.03841767147309932,
+   "relative_change": 0.03841767147309932,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D5",
+   "name": "encoder.net.norms.0.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.648048543201952,
+   "relative_change": 0.01604410225049312,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D5",
+   "name": "encoder.net.norms.0.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.24158237173156855,
+   "relative_change": 0.24158237173156855,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D5",
+   "name": "encoder.net.norms.1.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 16.487780324814214,
+   "relative_change": 0.03838993941078405,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D5",
+   "name": "encoder.net.norms.1.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.4367304295321615,
+   "relative_change": 0.4367304295321615,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D5",
+   "name": "decoder.net.layers.0.weight",
+   "shape": [
+    16,
+    256
+   ],
+   "size": 4096,
+   "init_norm": 5.488498574494573,
+   "final_norm": 5.80243948747618,
+   "relative_change": 0.2802525756811192,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 15.758747705342655,
+   "spectral_norm": 2.154517062852609,
+   "init_effective_rank": 15.8752393843547
+  },
+  {
+   "model": "star5/intralink/D5",
+   "name": "decoder.net.layers.0.bias",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.1986624548840787,
+   "relative_change": 0.1986624548840787,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D5",
+   "name": "decoder.net.layers.1.weight",
+   "shape": [
+    256,
+    512
+   ],
+   "size": 131072,
+   "init_norm": 18.473138464292127,
+   "final_norm": 19.70968385831417,
+   "relative_change": 0.4512216949214539,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 232.16885438377852,
+   "spectral_norm": 4.087925125209656,
+   "init_effective_rank": 236.7780221889286
+  },
+  {
+   "model": "star5/intralink/D5",
+   "name": "decoder.net.layers.1.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.3081960284634124,
+   "relative_change": 0.3081960284634124,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D5",
+   "name": "decoder.net.layers.2.weight",
+   "shape": [
+    512,
+    512
+   ],
+   "size": 262144,
+   "init_norm": 22.61190950967391,
+   "final_norm": 23.437694321186513,
+   "relative_change": 0.5289378513677915,
+   "fraction_moved": 1.0,
+   "unchanged": false,
+   "effective_rank": 386.3816421114501,
+   "spectral_norm": 4.190206777951551,
+   "init_effective_rank": 411.94504603361224
+  },
+  {
+   "model": "star5/intralink/D5",
+   "name": "decoder.net.layers.2.bias",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.147993894219035,
+   "relative_change": 0.147993894219035,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D5",
+   "name": "decoder.net.norms.0.gamma",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 16.0,
+   "final_norm": 15.955068801196736,
+   "relative_change": 0.02449299629566291,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D5",
+   "name": "decoder.net.norms.0.beta",
+   "shape": [
+    256
+   ],
+   "size": 256,
+   "init_norm": 0.0,
+   "final_norm": 0.20833979337486863,
+   "relative_change": 0.20833979337486863,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D5",
+   "name": "decoder.net.norms.1.gamma",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 22.627416997969522,
+   "final_norm": 22.500531102989033,
+   "relative_change": 0.027886592486805147,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  },
+  {
+   "model": "star5/intralink/D5",
+   "name": "decoder.net.norms.1.beta",
+   "shape": [
+    512
+   ],
+   "size": 512,
+   "init_norm": 0.0,
+   "final_norm": 0.2510353346747581,
+   "relative_change": 0.2510353346747581,
+   "fraction_moved": 1.0,
+   "unchanged": false
+  }
+ ],
+ "histories": {
+  "D1": {
+   "step": [
+    250,
+    500,
+    750,
+    1000,
+    1250,
+    1500,
+    1750,
+    2000,
+    2250,
+    2500,
+    2750,
+    3000
+   ],
+   "val_loss": [
+    0.018794013187289238,
+    0.006740828976035118,
+    0.005366807337850332,
+    0.004269479773938656,
+    0.003571301233023405,
+    0.002610915806144476,
+    0.002230061450973153,
+    0.0019483031937852502,
+    0.0017635172698646784,
+    0.0016136744525283575,
+    0.0015591897536069155,
+    0.0015383251011371613
+   ],
+   "train_loss": [
+    0.031226209912875752,
+    0.0059286467765135,
+    0.004050541103700193,
+    0.0034131887543044485,
+    0.0027938882998381296,
+    0.002180478012361628,
+    0.0018201552579245502,
+    0.0015830194230587126,
+    0.0014138504784003915,
+    0.0013129541674222307,
+    0.001247191944940612,
+    0.0012231835021884105
+   ]
+  },
+  "D2": {
+   "step": [
+    250,
+    500,
+    750,
+    1000,
+    1250,
+    1500,
+    1750,
+    2000,
+    2250,
+    2500,
+    2750,
+    3000
+   ],
+   "val_loss": [
+    0.012744426727294922,
+    0.0030073749367147684,
+    0.0027204984799027443,
+    0.0019522053189575672,
+    0.0017840450163930655,
+    0.0015982341719791293,
+    0.0014855581102892756,
+    0.0013939201598986983,
+    0.0013383259065449238,
+    0.0012996847508475184,
+    0.0012819116236642003,
+    0.0012766470899805427
+   ],
+   "train_loss": [
+    0.010210054326526009,
+    0.0015535619564086972,
+    0.0011296460507064716,
+    0.0010037328682523466,
+    0.0008594348826665399,
+    0.0007262392759666855,
+    0.0006659260147682991,
+    0.0006230743319050751,
+    0.0005959620308648992,
+    0.0005789892763430425,
+    0.0005678862204760886,
+    0.0005631165225810839
+   ]
+  },
+  "D3": {
+   "step": [
+    250,
+    500,
+    750,
+    1000,
+    1250,
+    1500,
+    1750,
+    2000,
+    2250,
+    2500,
+    2750,
+    3000,
+    3250,
+    3500,
+    3750,
+    4000,
+    4250,
+    4500,
+    4750,
+    5000
+   ],
+   "val_loss": [
+    0.01258460246026516,
+    0.005165732931345701,
+    0.0035412160214036703,
+    0.0026556244120001793,
+    0.002601171610876918,
+    0.0020711873658001423,
+    0.0018506166525185108,
+    0.0015089060179889202,
+    0.0014134476659819484,
+    0.001249646651558578,
+    0.0011862448882311583,
+    0.0011046940926462412,
+    0.0010561636881902814,
+    0.0010152494069188833,
+    0.0009680389775894582,
+    0.0009320188546553254,
+    0.0009112347033806145,
+    0.0008875742787495255,
+    0.0008766636019572616,
+    0.0008731684647500515
+   ],
+   "train_loss": [
+    0.029777325662819314,
+    0.004978091807847365,
+    0.003101029592889173,
+    0.0023444015961946825,
+    0.0020585395971536254,
+    0.0016578277635463567,
+    0.0014736209639451398,
+    0.001272943757759408,
+    0.0011812281263490188,
+    0.0010507452164493798,
+    0.0009703035129856891,
+    0.0009142645342602786,
+    0.0008640017305274638,
+    0.0008167521884019007,
+    0.0007801491921520925,
+    0.0007511113658058689,
+    0.0007261535589826277,
+    0.0007125141501924705,
+    0.0007019101550537228,
+    0.0006970872904219468
+   ]
+  },
+  "D4": {
+   "step": [
+    250,
+    500,
+    750,
+    1000,
+    1250,
+    1500,
+    1750,
+    2000,
+    2250,
+    2500,
+    2750,
+    3000,
+    3250,
+    3500,
+    3750,
+    4000,
+    4250,
+    4500,
+    4750,
+    5000,
+    5250,
+    5500,
+    5750,
+    6000
+   ],
+   "val_loss": [
+    0.006535871885716915,
+    0.0028460994362831116,
+    0.001874105422757566,
+    0.001623805845156312,
+    0.0017972608329728246,
+    0.001391193363815546,
+    0.0011797157349064946,
+    0.0011679368326440454,
+    0.0011291034752503037,
+    0.0010227249003946781,
+    0.0009599076583981514,
+    0.0009661986259743571,
+    0.0008307051612064242,
+    0.0008093771757557988,
+    0.0008059928077273071,
+    0.0007689771591685712,
+    0.0007359545561484993,
+    0.0007233713404275477,
+    0.000704509555362165,
+    0.0006900171865709126,
+    0.0006822071736678481,
+    0.0006719680386595428,
+    0.0006680781953036785,
+    0.0006656217738054693
+   ],
+   "train_loss": [
+    0.021492476460104878,
+    0.002828038856583767,
+    0.0017881593003000326,
+    0.001289190726532152,
+    0.0011876741114071783,
+    0.0010863124184609398,
+    0.0009990342980961918,
+    0.0009031494392950982,
+    0.0008812830032458169,
+    0.0008251962059625227,
+    0.0007569314665411844,
+    0.0007285576313664375,
+    0.0006778806775141802,
+    0.000657938596797677,
+    0.000638873820524109,
+    0.0006118304191030427,
+    0.0005893354864519624,
+    0.0005768144811921169,
+    0.0005624506601201665,
+    0.0005514635794719825,
+    0.0005428009025643497,
+    0.0005365182921127614,
+    0.0005303547634725886,
+    0.0005293489478958972
+   ]
+  },
+  "D5": {
+   "step": [
+    250,
+    500,
+    750,
+    1000,
+    1250,
+    1500,
+    1750,
+    2000,
+    2250,
+    2500,
+    2750,
+    3000,
+    3250,
+    3500,
+    3750,
+    4000,
+    4250,
+    4500,
+    4750,
+    5000,
+    5250,
+    5500,
+    5750,
+    6000
+   ],
+   "val_loss": [
+    0.0059061674401164055,
+    0.002630028408020735,
+    0.001910797436721623,
+    0.0016898897010833025,
+    0.0015269976574927568,
+    0.001270207343623042,
+    0.0017623184248805046,
+    0.0010480317287147045,
+    0.0009468407370150089,
+    0.0009721682290546596,
+    0.0010512539884075522,
+    0.0008696885197423398,
+    0.0010043170768767595,
+    0.0008200904703699052,
+    0.0007740386645309627,
+    0.0007183842244558036,
+    0.0006954113487154245,
+    0.0006563347997143865,
+    0.0006621484644711018,
+    0.0006397727411240339,
+    0.0006351856281980872,
+    0.0006245177355594933,
+    0.0006140651530586183,
+    0.000611376715824008
+   ],
+   "train_loss": [
+    0.025046505970324262,
+    0.003146030202862807,
+    0.00198783885567822,
+    0.0020521776157851612,
+    0.0014620730035319292,
+    0.001350535284752065,
+    0.0015335665165453814,
+    0.0010787878516135196,
+    0.0009769006876148977,
+    0.000940405962411567,
+    0.0010807087240929287,
+    0.0008082354033072478,
+    0.0008983459395061478,
+    0.0007470806469522279,
+    0.0007179189573389477,
+    0.0007171715505390098,
+    0.0006778463116645371,
+    0.0006516333194207086,
+    0.0006409605349219812,
+    0.000620607223257485,
+    0.0006091642771743328,
+    0.0005992319942321697,
+    0.0005953223719773705,
+    0.0005912270581680604
+   ]
+  }
+ },
+ "experiment": "e02_intralinks",
+ "timestamp": "2026-11-30 13:20:05"
+}

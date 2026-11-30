@@ -1,0 +1,535 @@
+{
+ "math_checks": {
+  "checks": [
+   {
+    "name": "x(t)=e^{tA}x0, modal form",
+    "max_error": 3.1086244689504383e-15
+   },
+   {
+    "name": "x(t)=e^{tA}x0, RK4 integration",
+    "max_error": 1.6653345369377348e-15
+   },
+   {
+    "name": "e^{tA} by eigen-decomposition",
+    "max_error": 2.6645352591003757e-15
+   },
+   {
+    "name": "y''\u2212y=0: e^{tC} vs cosh/sinh",
+    "max_error": 6.661338147750939e-16
+   },
+   {
+    "name": "[[\u03bb,1],[0,\u03bb]]^2 = [[\u03bb^k, k\u03bb^(k\u22121)],[0, \u03bb^k]]",
+    "max_error": 0.0
+   },
+   {
+    "name": "[[\u03bb,1],[0,\u03bb]]^5 = [[\u03bb^k, k\u03bb^(k\u22121)],[0, \u03bb^k]]",
+    "max_error": 8.881784197001252e-16
+   },
+   {
+    "name": "[[\u03bb,1],[0,\u03bb]]^9 = [[\u03bb^k, k\u03bb^(k\u22121)],[0, \u03bb^k]]",
+    "max_error": 4.440892098500626e-16
+   },
+   {
+    "name": "e^(t(\u03bbI+N)) closed form, n=2",
+    "max_error": 2.220446049250313e-16
+   },
+   {
+    "name": "(\u03bbI+N)^7 binomial form, n=2",
+    "max_error": 8.881784197001252e-16
+   },
+   {
+    "name": "e^(t(\u03bbI+N)) closed form, n=4",
+    "max_error": 2.220446049250313e-16
+   },
+   {
+    "name": "(\u03bbI+N)^7 binomial form, n=4",
+    "max_error": 8.881784197001252e-16
+   },
+   {
+    "name": "e^(t(\u03bbI+N)) closed form, n=6",
+    "max_error": 2.220446049250313e-16
+   },
+   {
+    "name": "(\u03bbI+N)^7 binomial form, n=6",
+    "max_error": 3.552713678800501e-15
+   },
+   {
+    "name": "[[1,1],[1,0]]^10 = [[F(n+1),F(n)],[F(n),F(n\u22121)]] (exact integers)",
+    "max_error": 0.0
+   },
+   {
+    "name": "[[1,1],[1,0]]^34 = [[F(n+1),F(n)],[F(n),F(n\u22121)]] (exact integers)",
+    "max_error": 0.0
+   },
+   {
+    "name": "[[1,1],[1,0]]^80 = [[F(n+1),F(n)],[F(n),F(n\u22121)]] (exact integers)",
+    "max_error": 0.0
+   },
+   {
+    "name": "eigenvalues of [[1,1],[1,0]] are \u03c6 and \u22121/\u03c6",
+    "max_error": 0.0
+   },
+   {
+    "name": "Binet formula F(n) = (\u03c6^n \u2212 (\u22121/\u03c6)^n)/\u221a5, n<30",
+    "max_error": 4.656612873077393e-10
+   },
+   {
+    "name": "x(t)=c1 e^{\u03c6t}[\u03c6,1] + c2 e^{\u2212t/\u03c6}[\u22121/\u03c6,1] solves x'=Fx, x(0)=[1,0]",
+    "max_error": 2.220446049250313e-16
+   }
+  ],
+  "all_passed": true,
+  "errata": [
+   {
+    "location": "Final proposal, 'Four'",
+    "claim": "eigenvalues \u03bb1 = \u03c6 and \u03bb2 = \u03c6; eigenvectors [+\u03c6, 1], [\u2212\u03c6, 1]",
+    "verified": "\u03bb1 = \u03c6 \u2248 1.618, \u03bb2 = \u22121/\u03c6 \u2248 \u22120.618; eigenvectors [\u03c6, 1] and [\u22121/\u03c6, 1] (equivalently [1\u2212\u03c6, 1])"
+   },
+   {
+    "location": "Final proposal, 'Four'",
+    "claim": "x(t) = c1 e^{\u03c6t}[\u03c6 1] + c2 e^{\u2212\u03c6t}[\u2212\u03c6 1]",
+    "verified": "the second mode is e^{\u2212t/\u03c6}[\u22121/\u03c6, 1], not e^{\u2212\u03c6t}[\u2212\u03c6, 1]; with x(0) = [1,0] (\u03c6 + 1/\u03c6 = \u221a5): c1 = 1/\u221a5, c2 = \u22121/\u221a5, i.e. x(t) = (e^{\u03c6t}[\u03c6,1] \u2212 e^{\u2212t/\u03c6}[\u22121/\u03c6,1])/\u221a5 (verified numerically)"
+   },
+   {
+    "location": "Final proposal, 'Three' / matrix powers",
+    "claim": "A^k = [[\u03bb^k, (k\u22121)\u03bb^(k\u22121)],[0, \u03bb^k]] (and induction step yielding n\u03bb^n)",
+    "verified": "A^k = [[\u03bb^k, k \u03bb^(k\u22121)],[0, \u03bb^k]]; induction: A^k A = [[\u03bb^(k+1), (k+1)\u03bb^k],[0, \u03bb^(k+1)]]"
+   },
+   {
+    "location": "Final proposal, matrix exponential of a Jordan block",
+    "claim": "e^{tA} has entries e^\u03bb and (\u03bb\u22121)/\u03bb \u00b7 e^\u03bb",
+    "verified": "e^{t(\u03bbI+N)} = e^{\u03bbt}[[1, t],[0, 1]] for the 2\u00d72 block (generally e^{\u03bbt} \u03a3_j t^j N^j / j!)"
+   }
+  ]
+ },
+ "line_graphs": {
+  "2": {
+   "sequence": [
+    {
+     "order": 0,
+     "vertices": 2,
+     "undirected_edges": 1,
+     "degree": 1,
+     "complete": true,
+     "directed_links": 2
+    },
+    {
+     "order": 1,
+     "vertices": 1,
+     "undirected_edges": 0,
+     "degree": 0,
+     "complete": true,
+     "directed_links": 0
+    },
+    {
+     "order": 2,
+     "vertices": 0,
+     "undirected_edges": 0,
+     "degree": 0,
+     "complete": true,
+     "directed_links": 0
+    }
+   ],
+   "explicit_L1_vertices": 1,
+   "explicit_L1_complete": true,
+   "explicit_L1_regular_degree": 0,
+   "verified_against_explicit_construction": true
+  },
+  "3": {
+   "sequence": [
+    {
+     "order": 0,
+     "vertices": 3,
+     "undirected_edges": 3,
+     "degree": 2,
+     "complete": true,
+     "directed_links": 6
+    },
+    {
+     "order": 1,
+     "vertices": 3,
+     "undirected_edges": 3,
+     "degree": 2,
+     "complete": true,
+     "directed_links": 6
+    },
+    {
+     "order": 2,
+     "vertices": 3,
+     "undirected_edges": 3,
+     "degree": 2,
+     "complete": true,
+     "directed_links": 6
+    },
+    {
+     "order": 3,
+     "vertices": 3,
+     "undirected_edges": 3,
+     "degree": 2,
+     "complete": true,
+     "directed_links": 6
+    },
+    {
+     "order": 4,
+     "vertices": 3,
+     "undirected_edges": 3,
+     "degree": 2,
+     "complete": true,
+     "directed_links": 6
+    },
+    {
+     "order": 5,
+     "vertices": 3,
+     "undirected_edges": 3,
+     "degree": 2,
+     "complete": true,
+     "directed_links": 6
+    }
+   ],
+   "explicit_L1_vertices": 3,
+   "explicit_L1_complete": true,
+   "explicit_L1_regular_degree": 2,
+   "verified_against_explicit_construction": true
+  },
+  "4": {
+   "sequence": [
+    {
+     "order": 0,
+     "vertices": 4,
+     "undirected_edges": 6,
+     "degree": 3,
+     "complete": true,
+     "directed_links": 12
+    },
+    {
+     "order": 1,
+     "vertices": 6,
+     "undirected_edges": 12,
+     "degree": 4,
+     "complete": false,
+     "directed_links": 24
+    },
+    {
+     "order": 2,
+     "vertices": 12,
+     "undirected_edges": 36,
+     "degree": 6,
+     "complete": false,
+     "directed_links": 72
+    },
+    {
+     "order": 3,
+     "vertices": 36,
+     "undirected_edges": 180,
+     "degree": 10,
+     "complete": false,
+     "directed_links": 360
+    },
+    {
+     "order": 4,
+     "vertices": 180,
+     "undirected_edges": 1620,
+     "degree": 18,
+     "complete": false,
+     "directed_links": 3240
+    },
+    {
+     "order": 5,
+     "vertices": 1620,
+     "undirected_edges": 27540,
+     "degree": 34,
+     "complete": false,
+     "directed_links": 55080
+    }
+   ],
+   "explicit_L1_vertices": 6,
+   "explicit_L1_complete": false,
+   "explicit_L1_regular_degree": 4,
+   "verified_against_explicit_construction": true
+  },
+  "5": {
+   "sequence": [
+    {
+     "order": 0,
+     "vertices": 5,
+     "undirected_edges": 10,
+     "degree": 4,
+     "complete": true,
+     "directed_links": 20
+    },
+    {
+     "order": 1,
+     "vertices": 10,
+     "undirected_edges": 30,
+     "degree": 6,
+     "complete": false,
+     "directed_links": 60
+    },
+    {
+     "order": 2,
+     "vertices": 30,
+     "undirected_edges": 150,
+     "degree": 10,
+     "complete": false,
+     "directed_links": 300
+    },
+    {
+     "order": 3,
+     "vertices": 150,
+     "undirected_edges": 1350,
+     "degree": 18,
+     "complete": false,
+     "directed_links": 2700
+    },
+    {
+     "order": 4,
+     "vertices": 1350,
+     "undirected_edges": 22950,
+     "degree": 34,
+     "complete": false,
+     "directed_links": 45900
+    },
+    {
+     "order": 5,
+     "vertices": 22950,
+     "undirected_edges": 757350,
+     "degree": 66,
+     "complete": false,
+     "directed_links": 1514700
+    }
+   ],
+   "explicit_L1_vertices": 10,
+   "explicit_L1_complete": false,
+   "explicit_L1_regular_degree": 6,
+   "verified_against_explicit_construction": true
+  },
+  "6": {
+   "sequence": [
+    {
+     "order": 0,
+     "vertices": 6,
+     "undirected_edges": 15,
+     "degree": 5,
+     "complete": true,
+     "directed_links": 30
+    },
+    {
+     "order": 1,
+     "vertices": 15,
+     "undirected_edges": 60,
+     "degree": 8,
+     "complete": false,
+     "directed_links": 120
+    },
+    {
+     "order": 2,
+     "vertices": 60,
+     "undirected_edges": 420,
+     "degree": 14,
+     "complete": false,
+     "directed_links": 840
+    },
+    {
+     "order": 3,
+     "vertices": 420,
+     "undirected_edges": 5460,
+     "degree": 26,
+     "complete": false,
+     "directed_links": 10920
+    },
+    {
+     "order": 4,
+     "vertices": 5460,
+     "undirected_edges": 136500,
+     "degree": 50,
+     "complete": false,
+     "directed_links": 273000
+    },
+    {
+     "order": 5,
+     "vertices": 136500,
+     "undirected_edges": 6688500,
+     "degree": 98,
+     "complete": false,
+     "directed_links": 13377000
+    }
+   ],
+   "explicit_L1_vertices": 15,
+   "explicit_L1_complete": false,
+   "explicit_L1_regular_degree": 8,
+   "verified_against_explicit_construction": true
+  },
+  "7": {
+   "sequence": [
+    {
+     "order": 0,
+     "vertices": 7,
+     "undirected_edges": 21,
+     "degree": 6,
+     "complete": true,
+     "directed_links": 42
+    },
+    {
+     "order": 1,
+     "vertices": 21,
+     "undirected_edges": 105,
+     "degree": 10,
+     "complete": false,
+     "directed_links": 210
+    },
+    {
+     "order": 2,
+     "vertices": 105,
+     "undirected_edges": 945,
+     "degree": 18,
+     "complete": false,
+     "directed_links": 1890
+    },
+    {
+     "order": 3,
+     "vertices": 945,
+     "undirected_edges": 16065,
+     "degree": 34,
+     "complete": false,
+     "directed_links": 32130
+    },
+    {
+     "order": 4,
+     "vertices": 16065,
+     "undirected_edges": 530145,
+     "degree": 66,
+     "complete": false,
+     "directed_links": 1060290
+    },
+    {
+     "order": 5,
+     "vertices": 530145,
+     "undirected_edges": 34459425,
+     "degree": 130,
+     "complete": false,
+     "directed_links": 68918850
+    }
+   ],
+   "explicit_L1_vertices": 21,
+   "explicit_L1_complete": false,
+   "explicit_L1_regular_degree": 10,
+   "verified_against_explicit_construction": true
+  }
+ },
+ "combinatoric_counts": [
+  {
+   "nodes": 2,
+   "subsets": 1,
+   "simple_paths": 1,
+   "directed_links": 2
+  },
+  {
+   "nodes": 3,
+   "subsets": 3,
+   "simple_paths": 4,
+   "directed_links": 6
+  },
+  {
+   "nodes": 4,
+   "subsets": 7,
+   "simple_paths": 15,
+   "directed_links": 12
+  },
+  {
+   "nodes": 5,
+   "subsets": 15,
+   "simple_paths": 64,
+   "directed_links": 20
+  },
+  {
+   "nodes": 6,
+   "subsets": 31,
+   "simple_paths": 325,
+   "directed_links": 30
+  },
+  {
+   "nodes": 7,
+   "subsets": 63,
+   "simple_paths": 1956,
+   "directed_links": 42
+  },
+  {
+   "nodes": 8,
+   "subsets": 127,
+   "simple_paths": 13699,
+   "directed_links": 56
+  },
+  {
+   "nodes": 9,
+   "subsets": 255,
+   "simple_paths": 109600,
+   "directed_links": 72
+  },
+  {
+   "nodes": 10,
+   "subsets": 511,
+   "simple_paths": 986409,
+   "directed_links": 90
+  },
+  {
+   "nodes": 11,
+   "subsets": 1023,
+   "simple_paths": 9864100,
+   "directed_links": 110
+  },
+  {
+   "nodes": 12,
+   "subsets": 2047,
+   "simple_paths": 108505111,
+   "directed_links": 132
+  }
+ ],
+ "nabla": {
+  "associative": true,
+  "commutative_exactly_fraction": 0.0,
+  "commutative_up_to_permutation_similarity": true,
+  "identity_element": "the empty 0\u00d70 system",
+  "inverses_exist": false,
+  "inverse_argument": "dim(A \u25bd B) = dim A + dim B \u2265 dim A, so no B can return a non-empty A to the identity",
+  "structure": "commutative monoid (up to isomorphism), not a group"
+ },
+ "errata": [
+  {
+   "location": "Final proposal, 'Four'",
+   "claim": "eigenvalues \u03bb1 = \u03c6 and \u03bb2 = \u03c6; eigenvectors [+\u03c6, 1], [\u2212\u03c6, 1]",
+   "verified": "\u03bb1 = \u03c6 \u2248 1.618, \u03bb2 = \u22121/\u03c6 \u2248 \u22120.618; eigenvectors [\u03c6, 1] and [\u22121/\u03c6, 1] (equivalently [1\u2212\u03c6, 1])"
+  },
+  {
+   "location": "Final proposal, 'Four'",
+   "claim": "x(t) = c1 e^{\u03c6t}[\u03c6 1] + c2 e^{\u2212\u03c6t}[\u2212\u03c6 1]",
+   "verified": "the second mode is e^{\u2212t/\u03c6}[\u22121/\u03c6, 1], not e^{\u2212\u03c6t}[\u2212\u03c6, 1]; with x(0) = [1,0] (\u03c6 + 1/\u03c6 = \u221a5): c1 = 1/\u221a5, c2 = \u22121/\u221a5, i.e. x(t) = (e^{\u03c6t}[\u03c6,1] \u2212 e^{\u2212t/\u03c6}[\u22121/\u03c6,1])/\u221a5 (verified numerically)"
+  },
+  {
+   "location": "Final proposal, 'Three' / matrix powers",
+   "claim": "A^k = [[\u03bb^k, (k\u22121)\u03bb^(k\u22121)],[0, \u03bb^k]] (and induction step yielding n\u03bb^n)",
+   "verified": "A^k = [[\u03bb^k, k \u03bb^(k\u22121)],[0, \u03bb^k]]; induction: A^k A = [[\u03bb^(k+1), (k+1)\u03bb^k],[0, \u03bb^(k+1)]]"
+  },
+  {
+   "location": "Final proposal, matrix exponential of a Jordan block",
+   "claim": "e^{tA} has entries e^\u03bb and (\u03bb\u22121)/\u03bb \u00b7 e^\u03bb",
+   "verified": "e^{t(\u03bbI+N)} = e^{\u03bbt}[[1, t],[0, 1]] for the 2\u00d72 block (generally e^{\u03bbt} \u03a3_j t^j N^j / j!)"
+  },
+  {
+   "location": "CREATION_CONSTRUCTION_CYCLE_2_PRIME, p. 2",
+   "claim": "the vertex-edge-swap brings rise to dual CBG's of higher orders only if the original CBG is of order \u2265 3",
+   "verified": "L(K_3) = K_3 is the only complete dual (constant size: infinite interlinking without growth); for n \u2265 4 L(K_n) is the triangular graph T(n) \u2014 (2n\u22124)-regular on n(n\u22121)/2 vertices, not complete \u2014 and the sizes grow super-exponentially; for n = 2 interlinking dies out after one order"
+  },
+  {
+   "location": "WORMPROPAGATION_PRIME, p. 7",
+   "claim": "the \u25bd-algebra \u2026 Now consider the Group (G, \u25bd)",
+   "verified": "commutative monoid (up to isomorphism), not a group \u2014 dim(A \u25bd B) = dim A + dim B \u2265 dim A, so no B can return a non-empty A to the identity"
+  },
+  {
+   "location": "CROSSDL_DERIVATIVES, p. 2",
+   "claim": "M = (M_AB, \u2026, M_IE): 31 matrices",
+   "verified": "the equations use 36 matrices; M_FA, M_FB, M_FC, M_FD, M_FE are missing from the list"
+  }
+ ],
+ "experiment": "e18_math",
+ "timestamp": "2026-11-30 13:17:51"
+}

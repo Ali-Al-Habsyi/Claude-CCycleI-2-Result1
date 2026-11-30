@@ -1,0 +1,14 @@
+[14:57:59] derivative verification
+[14:58:00] FD error 6.43e-11, JVP vs adjoint 9.04e-13
+[14:58:00] latent relaxation: [{'relax_steps': 0, 'energy': 1.844532094214295, 'grad_norm_into_latent': 4.574440722296273e-14, 'grad_norm_into_data': 0.3034660698188948}, {'relax_steps': 1, 'energy': 1.7840454253618694, 'grad_norm_into_latent': 0.01656651360657141, 'grad_norm_into_data': 0.3007505100323961}, {'relax_steps': 3, 'energy': 1.7497090191566087, 'grad_norm_into_latent': 0.032994739018408534, 'grad_norm_into_data': 0.30164033015668007}, {'relax_steps': 10, 'energy': 1.7369758559288153, 'grad_norm_into_latent': 0.04568898495955272, 'grad_norm_into_data': 0.30399793139603387}, {'relax_steps': 30, 'energy': 1.7358988234209884, 'grad_norm_into_latent': 0.04819452207464695, 'grad_norm_into_data': 0.3048547239535286}]
+[15:00:02] concat/implicit        mean code NMSE 0.6880 data {'D1': 0.6903120020458942, 'D2': 0.5159821236326176, 'D5': 0.49815253686584415} (116s, fallbacks 0)
+[15:00:50] concat/worm            mean code NMSE 0.6836 data {'D1': 0.6917701463925972, 'D2': 0.5149367895601286, 'D5': 0.4869443353898406} (40s, fallbacks 0)
+[15:01:19] concat/worm_loopless   mean code NMSE 0.7299 data {'D1': 0.7884106624583176, 'D2': 0.557014168723829, 'D5': 0.5454522256614731} (22s, fallbacks 0)
+[15:01:50] concat/unrolled        mean code NMSE 0.6863 data {'D1': 0.689154072574633, 'D2': 0.5179402347892313, 'D5': 0.4913214107837932} (26s, fallbacks 0)
+[15:03:58] concat/starprop        mean code NMSE 1.0779 data {'D1': 1.2157847020920887, 'D2': 0.8224656538497881, 'D5': 0.8900917904583256} (106s, fallbacks 0)
+[15:06:56] concat/consistency     mean code NMSE 1.0755 data {'D1': 1.2152335353762, 'D2': 0.8226389555720709, 'D5': 0.8786418581286397} (159s, fallbacks 0)
+[15:11:46] sum/implicit           mean code NMSE 0.6052 data {'D1': 0.5565970296818288, 'D2': 0.4725177829657018, 'D5': 0.41164541575524427} (276s, fallbacks 416)
+[15:12:22] sum/worm               mean code NMSE 0.6184 data {'D1': 0.5967768456120115, 'D2': 0.4731226774677814, 'D5': 0.41842128302284926} (32s, fallbacks 0)
+[15:13:56] sum/consistency        mean code NMSE 1.4576 data {'D1': 1.8006065372324902, 'D2': 1.3132542078648923, 'D5': 1.2558140568403717} (74s, fallbacks 0)
+[15:14:22] Gauss-Newton: consistency 0.6230 -> 0.5397, val LOO 1.0608 -> 4.0752, converged fraction [1.0, 0.6666666666666666, 0.0, 0.0, 0.0, 0.0]
+[15:15:01] done

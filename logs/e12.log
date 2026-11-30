@@ -1,0 +1,12 @@
+[13:31:25] brain {'optimizer': 'adam', 'lr': 0.0015, 'seed': 0}: test NMSE 0.0010
+[13:32:04] brain {'optimizer': 'adam', 'lr': 0.004, 'seed': 1}: test NMSE 0.0008
+[13:32:43] brain {'optimizer': 'adamw', 'lr': 0.0015, 'seed': 2, 'weight_decay': 0.01}: test NMSE 0.0009
+[13:33:18] brain {'optimizer': 'rmsprop', 'lr': 0.0005, 'seed': 3}: test NMSE 0.0021
+[13:33:48] brain {'optimizer': 'momentum', 'lr': 0.02, 'seed': 4, 'momentum': 0.9}: test NMSE 0.0168
+[13:34:22] brain {'optimizer': 'nesterov', 'lr': 0.01, 'seed': 5, 'momentum': 0.95}: test NMSE 0.0170
+[13:35:04] brain {'optimizer': 'adagrad', 'lr': 0.01, 'seed': 6}: test NMSE 0.0032
+[13:35:46] brain {'optimizer': 'lion', 'lr': 0.0002, 'seed': 7}: test NMSE 0.0032
+[13:36:24] brain {'optimizer': 'sgd', 'lr': 0.05, 'seed': 8}: test NMSE 0.0283
+[13:37:20] brain {'optimizer': 'adam', 'lr': 0.0015, 'seed': 9}: test NMSE 0.0010
+[13:37:20] mean off-diagonal CKA 0.984, mean inter-brain R² 0.9884, holonomy {'composition_nmse_mean': 0.003609750788224171, 'composition_nmse_max': 0.010726282841960543, 'loop_nmse_mean': 0.009548379631149052, 'loop_nmse_max': 0.019542404038931767, 'triples': 200}
+[13:37:21] done

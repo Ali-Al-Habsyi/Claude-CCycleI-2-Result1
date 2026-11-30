@@ -1,0 +1,2 @@
+[14:38:15] {'permutations': 120, 'consistency_gradient_equivariance_max_error': 1.3877787807814457e-17, 'target_loss_change_stabiliser_max': 5.551115123125783e-17, 'target_loss_change_other_permutations_mean': 2.7755575615628914e-17, 'stabiliser_size': 24, 'learned_predictability_asymmetry_index': 0.10307228473117686}
+[14:38:16] done

@@ -1,0 +1,7 @@
+[13:34:44] linear: mean data NMSE 0.7891 (params 5440)
+[13:40:48] mlp: mean data NMSE 0.7555 (params 1505600)
+[14:02:30] resmlp: mean data NMSE 0.7556 (params 10706240)
+[14:07:03] gated: mean data NMSE 0.7555 (params 2888000)
+[14:08:17] lowrank: mean data NMSE 0.7576 (params 92480)
+[14:17:01] cnnrnn: mean data NMSE 0.7553 (params 2525120)
+[14:17:03] done

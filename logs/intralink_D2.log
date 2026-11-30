@@ -1,0 +1,14 @@
+[13:04:07] training intralink star5/D2
+[D2] step    250 train 0.01021 val 0.01274 lr 2.00e-03
+[D2] step    500 train 0.00155 val 0.00301 lr 1.95e-03
+[D2] step    750 train 0.00113 val 0.00272 lr 1.82e-03
+[D2] step   1000 train 0.00100 val 0.00195 lr 1.63e-03
+[D2] step   1250 train 0.00086 val 0.00178 lr 1.40e-03
+[D2] step   1500 train 0.00073 val 0.00160 lr 1.13e-03
+[D2] step   1750 train 0.00067 val 0.00149 lr 8.57e-04
+[D2] step   2000 train 0.00062 val 0.00139 lr 5.96e-04
+[D2] step   2250 train 0.00060 val 0.00134 lr 3.68e-04
+[D2] step   2500 train 0.00058 val 0.00130 lr 1.91e-04
+[D2] step   2750 train 0.00057 val 0.00128 lr 7.86e-05
+[D2] step   3000 train 0.00056 val 0.00128 lr 4.00e-05
+[13:18:14] done D2: 731921 parameters

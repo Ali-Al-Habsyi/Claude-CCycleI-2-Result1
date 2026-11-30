@@ -1,0 +1,90 @@
+{
+ "lenses": {
+  "learned (D1 intralink)": {
+   "entanglement_per_level": [
+    0.9012848207781874,
+    0.828037069515543,
+    0.8460657237257795
+   ],
+   "mean_stop_level": 3.0,
+   "maps_per_level": [
+    4,
+    16,
+    64
+   ],
+   "vision_entanglement_choice": {
+    "pair": [
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "loss": 0.36136504696565486
+   },
+   "state_dim": 126,
+   "state_to_latent_r2": 0.7693760868624147
+  },
+  "gabor": {
+   "entanglement_per_level": [
+    0.7279299303717004,
+    0.9441829678200959,
+    0.9899404239565532
+   ],
+   "mean_stop_level": 3.0,
+   "maps_per_level": [
+    4,
+    16,
+    64
+   ],
+   "vision_entanglement_choice": {
+    "pair": [
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      2
+     ]
+    ],
+    "loss": 0.12812592739163442
+   },
+   "state_dim": 126,
+   "state_to_latent_r2": 0.7436715433195311
+  },
+  "random": {
+   "entanglement_per_level": [
+    0.5486681348793387,
+    0.9185231228061553,
+    0.9920961145825776
+   ],
+   "mean_stop_level": 1.5,
+   "maps_per_level": [
+    4,
+    16,
+    64
+   ],
+   "vision_entanglement_choice": {
+    "pair": [
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      3
+     ]
+    ],
+    "loss": 0.16122743174109555
+   },
+   "state_dim": 126,
+   "state_to_latent_r2": 0.8473066906952069
+  }
+ },
+ "experiment": "e17_obscnn",
+ "timestamp": "2026-11-30 14:26:51"
+}

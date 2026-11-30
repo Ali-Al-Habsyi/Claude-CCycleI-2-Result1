@@ -1,0 +1,32 @@
+[15:13:34] D1 w=0.0: optimum 0.9629 ppo 0.9629 greedy 0.9629 sets ['D2', 'D3', 'D4', 'D5']
+[15:13:42] D1 w=0.01: optimum 0.9306 ppo 0.9184 greedy 0.9184 sets ['D2', 'D3', 'D4']
+[15:13:51] D1 w=0.03: optimum 0.8706 ppo 0.8384 greedy 0.8384 sets ['D2', 'D3', 'D4']
+[15:14:00] D1 w=0.06: optimum 0.7806 ppo 0.7806 greedy 0.7184 sets ['D2', 'D3', 'D4']
+[15:14:08] D1 w=0.12: optimum 0.6006 ppo 0.6006 greedy 0.4784 sets ['D2', 'D3', 'D4']
+[15:14:16] D2 w=0.0: optimum 0.9918 ppo 0.9917 greedy 0.9918 sets ['D1', 'D3', 'D4']
+[15:14:24] D2 w=0.01: optimum 0.9668 ppo 0.9668 greedy 0.9668 sets ['D1', 'D3', 'D4']
+[15:14:32] D2 w=0.03: optimum 0.9168 ppo 0.9168 greedy 0.9168 sets ['D1', 'D3', 'D4']
+[15:14:39] D2 w=0.06: optimum 0.8418 ppo 0.8418 greedy 0.8418 sets ['D1', 'D3', 'D4']
+[15:14:46] D2 w=0.12: optimum 0.6918 ppo 0.6918 greedy 0.6918 sets ['D1', 'D3', 'D4']
+[15:14:51] D3 w=0.0: optimum 0.9828 ppo 0.9828 greedy 0.9828 sets ['D1', 'D2', 'D4', 'D5']
+[15:14:55] D3 w=0.01: optimum 0.9526 ppo 0.9372 greedy 0.9526 sets ['D1', 'D2', 'D4']
+[15:14:59] D3 w=0.03: optimum 0.8926 ppo 0.8926 greedy 0.8926 sets ['D1', 'D2', 'D4']
+[15:15:03] D3 w=0.06: optimum 0.8026 ppo 0.8026 greedy 0.8026 sets ['D1', 'D2', 'D4']
+[15:15:07] D3 w=0.12: optimum 0.6226 ppo 0.6226 greedy 0.6226 sets ['D1', 'D2', 'D4']
+[15:15:11] D4 w=0.0: optimum 0.9970 ppo 0.9968 greedy 0.9970 sets ['D3', 'D5']
+[15:15:14] D4 w=0.01: optimum 0.9620 ppo 0.9616 greedy 0.9620 sets ['D3', 'D5']
+[15:15:18] D4 w=0.03: optimum 0.8920 ppo 0.8920 greedy 0.8920 sets ['D3', 'D5']
+[15:15:22] D4 w=0.06: optimum 0.7870 ppo 0.7866 greedy 0.7870 sets ['D3', 'D5']
+[15:15:26] D4 w=0.12: optimum 0.5770 ppo 0.5766 greedy 0.5770 sets ['D3', 'D5']
+[15:15:30] D5 w=0.0: optimum 0.9969 ppo 0.9968 greedy 0.9969 sets ['D3', 'D4']
+[15:15:34] D5 w=0.01: optimum 0.9819 ppo 0.9818 greedy 0.9819 sets ['D3', 'D4']
+[15:15:38] D5 w=0.03: optimum 0.9519 ppo 0.9518 greedy 0.9519 sets ['D3', 'D4']
+[15:15:42] D5 w=0.06: optimum 0.9069 ppo 0.9068 greedy 0.9069 sets ['D3', 'D4']
+[15:15:45] D5 w=0.12: optimum 0.8169 ppo 0.8169 greedy 0.8169 sets ['D3', 'D4']
+[15:15:55] Algorithm 1 with 4 exploring starts: chose ('D2', 'D3', 'D4'), objective 0.7806
+[15:15:56] Algorithm 1 with 6 exploring starts: chose ('D2', 'D3', 'D4'), objective 0.7806
+[15:15:56] Algorithm 1 with 8 exploring starts: chose ('D2', 'D5'), objective 0.7184
+[15:15:57] Algorithm 1 with 12 exploring starts: chose ('D2', 'D3', 'D4'), objective 0.7806
+[15:18:26] 12-node w=0.01: optimum 0.9426 ppo 0.9426 greedy 0.9426
+[15:18:30] 12-node w=0.03: optimum 0.8596 ppo 0.8596 greedy 0.8596
+[15:18:30] done

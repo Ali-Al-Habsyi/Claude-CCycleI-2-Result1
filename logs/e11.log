@@ -1,0 +1,25 @@
+[13:29:21] equilibrium reached after 17 Gauss–Seidel sweeps
+[13:29:33] structure: {'threshold': 0.03202657059955527, 'precision': 0.5, 'recall': 1.0, 'f1': 0.6666666666666666, 'shd': 11, 'auroc': 0.8038277511961722}
+/home/user/claude-ccyclei-2-result1/creation/autodiff/functional.py:222: RuntimeWarning: overflow encountered in multiply
+  inner = _SQRT_2_OVER_PI * (x + 0.044715 * x * x * x)
+/home/user/claude-ccyclei-2-result1/creation/autodiff/functional.py:544: RuntimeWarning: overflow encountered in matmul
+  out = x.data @ weight.data
+/home/user/claude-ccyclei-2-result1/creation/autodiff/functional.py:224: RuntimeWarning: invalid value encountered in multiply
+  out = 0.5 * x * (1.0 + t)
+/home/user/claude-ccyclei-2-result1/creation/autodiff/functional.py:544: RuntimeWarning: invalid value encountered in matmul
+  out = x.data @ weight.data
+[13:30:06] loop gain true {'mean': 0.5459655825956945, 'max': 0.5630253090711932}, fitted {'mean': 0.697896965172207, 'max': 0.7384874434469206}; DAG loop MMD 0.0011
+/home/user/claude-ccyclei-2-result1/creation/crossdl/functional_regression.py:215: RuntimeWarning: invalid value encountered in matmul
+  d2 = np.sum(Z ** 2, 1)[:, None] + np.sum(Z ** 2, 1)[None, :] - 2 * Z @ Z.T
+/home/user/claude-ccyclei-2-result1/creation/crossdl/functional_regression.py:218: RuntimeWarning: overflow encountered in exp
+  K = np.exp(-gamma * d2)
+[13:30:10] bootstrap MMD: {'structural loop (learned graph)': None, 'structural loop (true graph)': 0.004787481961386009, 'naive loop (full conditionals, fixed noise)': 0.11124393871775717, 'dependency-network Gibbs': 0.001115075626004769, 'independent marginals': 0.00476629664220074, 'diagonal Gaussian': 0.004925838806530969, 'real vs real (reference)': 0.0008704492862130486}
+[13:30:11] cyclic n=200: OLS error 0.0802
+[13:30:13] cyclic n=1000: OLS error 0.0557, FIML 0.0294
+[13:30:13] cyclic n=5000: OLS error 0.0489
+[13:30:23] cyclic n=20000: OLS error 0.0472, FIML 0.0055
+[13:30:23] DAG n=200: OLS error 0.0594
+[13:30:25] DAG n=1000: OLS error 0.0247, FIML 0.0247
+[13:30:25] DAG n=5000: OLS error 0.0119
+[13:30:35] DAG n=20000: OLS error 0.0049, FIML 0.0049
+[13:30:36] done

@@ -1,0 +1,6 @@
+[14:46:42] direct cross-ring links: data NMSE 0.7574 (mean floor 0.7133)
+[14:49:15] merge bridge-1: cross-ring NMSE 1.0586 hops 4.50 new links 2
+[14:50:53] merge bridge-3: cross-ring NMSE 0.9268 hops 2.62 new links 6
+[14:56:04] merge complete: cross-ring NMSE 0.7564 hops 1.00 new links 68
+[14:57:30] merge figure-eight: cross-ring NMSE 1.1282 hops 4.00 new links 0
+[14:57:30] done
